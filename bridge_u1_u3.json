@@ -1,0 +1,1731 @@
+{
+  "1.1": {
+    "goal": "Combine restrictions on final digits and digit sums.",
+    "examples": [
+      {
+        "q": "Find all digits d such that the 3-digit number \"52d\" (digits 5, 2, d in order; each letter is a digit from 0 to 9, and repeated letters mean the same digit) is divisible by 3 and 4.",
+        "hint": "Start with the divisibility rule for 4.",
+        "solution": "① The last two digits must be divisible by 4, so d=0,4,8. ② Only d=8 makes 7+d divisible by 3. Answer: 8.",
+        "trap": "Both conditions must hold."
+      },
+      {
+        "q": "Can the 6-digit number \"3a41a2\" (digits 3, a, 4, 1, a, 2 in order; each letter is a digit from 0 to 9, and repeated letters mean the same digit) be divisible by 11?",
+        "hint": "Compute the alternating digit sum.",
+        "solution": "① The alternating sum is 3-a+4-1+a-2=4. ② It does not depend on a and is not a multiple of 11, so this is impossible.",
+        "trap": "The unknown digits may cancel."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Find digit d such that the 3-digit number \"71d\" (digits 7, 1, d in order; each letter is a digit from 0 to 9, and repeated letters mean the same digit) is divisible by 6.",
+        "hint": "Check divisibility by both 2 and 3.",
+        "bigHint": "① d must be even. Complete the remaining steps and check your answer.",
+        "solution": "① d must be even. ② 8+d must be divisible by 3; the only even candidate is d=4. Answer: 4.",
+        "trap": "Checking divisibility by 3 alone is insufficient."
+      },
+      {
+        "level": 1,
+        "q": "Find the smallest digit d making the 3-digit number \"8d4\" (digits 8, d, 4 in order; each letter is a digit from 0 to 9, and repeated letters mean the same digit) divisible by 8.",
+        "hint": "First remove the multiple 800.",
+        "bigHint": "① 10×d+4 must be divisible by 8. Complete the remaining steps and check your answer.",
+        "solution": "① 10×d+4 must be divisible by 8. ② d=0,1 fail, while d=2 gives 24, so the smallest digit is 2.",
+        "trap": "The digit sum does not test divisibility by 8."
+      },
+      {
+        "level": 1,
+        "q": "A school has between 40 and 50 students, including both endpoints. They can stand in complete rows of 6 with nobody left over. List all possible student counts.",
+        "hint": "List even multiples of 3 in the stated range.",
+        "bigHint": "List even multiples of 3 in the stated range. The multiples of 6 are 42 and 48, so the information does not determine a unique count: either 42 or 48 works..",
+        "solution": "The multiples of 6 are 42 and 48, so the information does not determine a unique count: either 42 or 48 works.",
+        "trap": "Do not assume a word problem must have exactly one possible count."
+      },
+      {
+        "level": 2,
+        "q": "Let a and b each be a digit from 0 to 9. Find all pairs (a,b) for which the four-digit number \"4a2b\", with digits 4,a,2,b in that order, is divisible by both 5 and 9.",
+        "hint": "Consider b=0 and b=5 separately.",
+        "bigHint": "① If b=0, then 6+a is a multiple of 9, so a=3. Complete the remaining steps and check your answer.",
+        "solution": "① If b=0, then 6+a is a multiple of 9, so a=3. ② If b=5, then 11+a is a multiple of 9, so a=7. Answers: (3,0),(7,5).",
+        "trap": "Do not omit either case."
+      },
+      {
+        "level": 2,
+        "q": "How many integers from 100 through 199 are divisible by 4 but not 3?",
+        "hint": "Exclude multiples of 12.",
+        "bigHint": "① There are 25 multiples of 4 from 100 to 196. Complete the remaining steps and check your answer.",
+        "solution": "① There are 25 multiples of 4 from 100 to 196. ② There are 8 multiples of 12 from 108 to 192. Answer: 17.",
+        "trap": "Being divisible by both 3 and 4 is equivalent to being divisible by 12."
+      },
+      {
+        "level": 2,
+        "q": "A machine prints the integers from 1 through 60, including both endpoints. It marks a number if it is divisible by 3 or by 5. How many numbers get a mark?",
+        "hint": "Subtract numbers counted in both lists.",
+        "bigHint": "Subtract numbers counted in both lists. There are 20 multiples of 3 and 12 multiples of 5.",
+        "solution": "There are 20 multiples of 3 and 12 multiples of 5. The 4 multiples of 15 appear in both lists, so 20+12−4=28 numbers are marked.",
+        "trap": "Multiples of both divisors receive only one mark."
+      },
+      {
+        "level": 3,
+        "q": "Find the smallest four-digit multiple of 18 with distinct digits.",
+        "hint": "Check the digits of the smallest multiples of 18.",
+        "bigHint": "① The smallest four-digit multiple of 18 is 1008, which repeats 0. Complete the remaining steps and check your answer.",
+        "solution": "① The smallest four-digit multiple of 18 is 1008, which repeats 0. ② The next multiple, 1026, has distinct digits. Answer: 1026.",
+        "trap": "Divisibility is not the only restriction."
+      },
+      {
+        "level": 3,
+        "q": "Let a and b each be a digit from 0 to 9. Find all four-digit numbers \"6a3b\", with thousands digit 6, hundreds digit a, tens digit 3, and ones digit b, that are divisible by both 8 and 9.",
+        "hint": "Find a+b, then check the last three digits.",
+        "bigHint": "① 9+a+b is a multiple of 9, so a+b=0,9,18; b must also be even. Complete the remaining steps and check your answer.",
+        "solution": "① 9+a+b is a multiple of 9, so a+b=0,9,18; b must also be even. ② For sum 0, 6030 fails. For sum 9, the pairs (a,b) are (9,0),(7,2),(5,4),(3,6),(1,8); of 930,732,534,336,138, only 336 is divisible by 8. Sum 18 gives only (9,9), but b is odd. Answer: 6336.",
+        "trap": "Check both divisibility conditions."
+      },
+      {
+        "level": 3,
+        "q": "Arrange the digits 1, 2, 3, 4 exactly once each to form a four-digit number divisible by 4. How many arrangements work?",
+        "hint": "First list possible two-digit endings.",
+        "bigHint": "First list possible two-digit endings. The valid endings using different available digits are 12, 24, and 32.",
+        "solution": "The valid endings using different available digits are 12, 24, and 32. Each leaves two digits that can be arranged in 2 ways at the front. Thus 3 × 2=6 numbers work.",
+        "trap": "Divisibility by 4 depends on the ending, not the sum of all digits."
+      }
+    ]
+  },
+  "1.2": {
+    "goal": "Use prime factorization and parity to determine unknown values.",
+    "examples": [
+      {
+        "q": "Two primes sum to 31. Find their product.",
+        "hint": "An odd sum requires one even and one odd addend.",
+        "solution": "① One prime must be 2, the only even prime. ② The other is 29, so their product is 58.",
+        "trap": "1 is not prime."
+      },
+      {
+        "q": "Find the smallest positive integer k such that 84 × k is divisible by 90.",
+        "hint": "Compare prime exponents.",
+        "solution": "① 84=2²×3×7 and 90=2×3²×5. ② The missing factors are 3 and 5, so the least k is 15.",
+        "trap": "Do not supply factors already present."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A prime p divides 35 and p+2 is prime. Find p.",
+        "hint": "List the prime factors of 35.",
+        "bigHint": "① p is 5 or 7. Complete the remaining steps and check your answer.",
+        "solution": "① p is 5 or 7. ② 5+2=7 is prime, but 7+2=9 is not, so p=5.",
+        "trap": "Check the second condition."
+      },
+      {
+        "level": 1,
+        "q": "Is 143 prime? Explain the required stopping point.",
+        "hint": "√143 lies between 11 and 12.",
+        "bigHint": "① Test the primes 2,3,5,7,11. Complete the remaining steps and check your answer.",
+        "solution": "① Test the primes 2,3,5,7,11. ② 143=11×13, so it is composite.",
+        "trap": "Testing only 2,3,5 is insufficient."
+      },
+      {
+        "level": 1,
+        "q": "A positive integer has exactly two positive divisors, and it is even. What is the integer?",
+        "hint": "Use the definition of prime.",
+        "bigHint": "Use the definition of prime. Exactly two positive divisors means prime.",
+        "solution": "Exactly two positive divisors means prime. The only even prime is 2: any larger even integer also has divisor 2 besides 1 and itself. Answer: 2.",
+        "trap": "The integer 1 has only one positive divisor."
+      },
+      {
+        "level": 2,
+        "q": "Distinct primes p<q have p×q=221. Find p+q.",
+        "hint": "Test prime divisors up to √221.",
+        "bigHint": "① √221<15; testing primes through 13 gives 221=13×17. Complete the remaining steps and check your answer.",
+        "solution": "① √221<15; testing primes through 13 gives 221=13×17. ② p+q=30.",
+        "trap": "Both factors must be prime."
+      },
+      {
+        "level": 2,
+        "q": "The prime factorization of 72 is 2^a × 3^b, where a and b are nonnegative integers. How many prime factors does 72 have when repeated factors are counted separately?",
+        "hint": "Factor the number and read the exponents.",
+        "bigHint": "① 72=2³×3². Complete the remaining steps and check your answer.",
+        "solution": "① 72=2³×3². ② Counting repeated prime factors gives 3+2=5.",
+        "trap": "There are only 2 distinct prime factors."
+      },
+      {
+        "level": 2,
+        "q": "Two primes have product 202. Find their difference, larger minus smaller.",
+        "hint": "An even product has an even prime factor.",
+        "bigHint": "An even product has an even prime factor. The even prime is 2.",
+        "solution": "The even prime is 2. The other factor is 202÷2=101. Testing primes 2,3,5,7 shows 101 is prime. The difference is 101−2=99.",
+        "trap": "Check that the other factor is prime."
+      },
+      {
+        "level": 3,
+        "q": "Find every prime p such that p,p+2,p+4 are prime.",
+        "hint": "Consider residues modulo 3.",
+        "bigHint": "① One of the three numbers is divisible by 3 and prime, so that number must be 3. Complete the remaining steps and check your answer.",
+        "solution": "① One of the three numbers is divisible by 3 and prime, so that number must be 3. ② Since p is a positive prime, p can only be 3, giving 3,5,7.",
+        "trap": "Prove that the solution is unique."
+      },
+      {
+        "level": 3,
+        "q": "Can a positive integer n make n/2, n/3, and n/5 all integers while n/7 is prime? Explain.",
+        "hint": "Write n=7×p.",
+        "bigHint": "① The first three conditions imply that 30 divides n=7×p. Complete the remaining steps and check your answer.",
+        "solution": "① The first three conditions imply that 30 divides n=7×p. ② Since 7 and 30 are coprime, 30 must divide the prime p, which is impossible. No such n exists.",
+        "trap": "Do not assume a solution must exist."
+      },
+      {
+        "level": 3,
+        "q": "Find all positive integers n such that n+1 and n+2 are both prime.",
+        "hint": "One of two consecutive integers is even.",
+        "bigHint": "One of two consecutive integers is even. The even member must be 2.",
+        "solution": "The even member must be 2. If n+1=2, n=1 and the pair is 2,3, which works. If n+2=2, n=0, which is not positive. Thus n=1 only.",
+        "trap": "The positivity requirement excludes 0."
+      }
+    ]
+  },
+  "1.3": {
+    "goal": "Distinguish grouping from repeating cycles, and apply counting and coprimality conditions.",
+    "examples": [
+      {
+        "q": "Use all 42 red and 30 blue beads to fill the greatest possible number of bags. Every bag must contain the same number of red beads and the same number of blue beads. How many beads are in each bag?",
+        "hint": "Find the number of bags first.",
+        "solution": "① gcd(42,30)=6 bags. ② Each bag has 7 red and 5 blue beads, for a total of 12.",
+        "trap": "The greatest number of bags is not the number of beads per bag."
+      },
+      {
+        "q": "Bells ring every 8 and 12 minutes, together at 9:00. Count joint rings through 10:00 including endpoints.",
+        "hint": "The shared cycle is 24 minutes.",
+        "solution": "① The LCM is 24 minutes. ② The joint rings occur at 9:00,9:24,9:48: 3 times.",
+        "trap": "Include the starting time."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Find the smallest common multiple of 6 and 10 exceeding 100.",
+        "hint": "Common multiples are 30 apart.",
+        "bigHint": "① The LCM is 30. Complete the remaining steps and check your answer.",
+        "solution": "① The LCM is 30. ② 90 is too small; the next multiple is 120. Answer: 120.",
+        "trap": "30 does not meet the range restriction."
+      },
+      {
+        "level": 1,
+        "q": "Tile a rectangle measuring 24 cm by 36 cm with equal square tiles, with sides parallel to the rectangle sides, no gaps, overlaps, or cutting. Use the largest possible tiles. How many tiles are needed?",
+        "hint": "The side length must divide both rectangle dimensions.",
+        "bigHint": "① The greatest possible side length is 12. Complete the remaining steps and check your answer.",
+        "solution": "① The greatest possible side length is 12. ② 24/12×36/12=6 tiles.",
+        "trap": "The side length is not the tile count."
+      },
+      {
+        "level": 1,
+        "q": "For positive integers a and b, gcd(a,b)=9. Must a+b be divisible by 9? Explain.",
+        "hint": "Express each number as a multiple of the common divisor.",
+        "bigHint": "Express each number as a multiple of the common divisor. Both a and b are multiples of 9, so write a=9 × r and b=9 × s for positive integers r,s.",
+        "solution": "Both a and b are multiples of 9, so write a=9 × r and b=9 × s for positive integers r,s. Then a+b=9 × (r+s), which is divisible by 9. Yes.",
+        "trap": "A common divisor divides a sum, but need not equal the gcd of other expressions."
+      },
+      {
+        "level": 2,
+        "q": "Two positive integers have gcd 4, lcm 60, and sum 32. Find the integers.",
+        "hint": "Divide out the common factor 4, then use the sum and product.",
+        "bigHint": "Write the numbers as 4×x and 4×y. Then x+y=8 and x×y=15, and x and y are coprime. Find a factor pair satisfying both equations.",
+        "solution": "① Write the numbers as 4×x,4×y. Then x+y=8 and x×y=(4×60)/16=15, with x,y coprime. ② Of the positive factor pairs (1,15),(3,5) of 15, only (3,5) sums to 8 and is coprime. The original numbers are 12,20; check GCD 4 and LCM 60.",
+        "trap": "Always check the original conditions."
+      },
+      {
+        "level": 2,
+        "q": "Lamps flash every 9 and 15 seconds, together now. When is the fifth later joint flash?",
+        "hint": "The flash happening now is not a later flash.",
+        "bigHint": "① The shared cycle is 45 seconds. Complete the remaining steps and check your answer.",
+        "solution": "① The shared cycle is 45 seconds. ② The fifth later joint flash is after 5×45=225 seconds.",
+        "trap": "180 seconds counts one flash too early."
+      },
+      {
+        "level": 2,
+        "q": "Two runners start together at the start line of a circular track. Their constant lap times are 40 seconds and 60 seconds. How many full laps has the faster runner completed when they next reach the start line together?",
+        "hint": "Find the first common multiple of the lap times.",
+        "bigHint": "Find the first common multiple of the lap times. Their next joint return is after lcm(40,60)=120 seconds.",
+        "solution": "Their next joint return is after lcm(40,60)=120 seconds. The faster runner takes 40 seconds per lap, so completes 120÷40=3 laps.",
+        "trap": "Meeting elsewhere on the track is not the requested event."
+      },
+      {
+        "level": 3,
+        "q": "Find all unordered positive-integer pairs with gcd 6 and lcm 72.",
+        "hint": "After dividing by 6, the numbers must be coprime.",
+        "bigHint": "① Let a=6×x,b=6×y. Then x×y=12 and gcd(x,y)=1. Complete the remaining steps and check your answer.",
+        "solution": "① Let a=6×x,b=6×y. Then x×y=12 and gcd(x,y)=1. ② The coprime factor pairs are (1,12),(3,4). Answers: (6,72),(18,24).",
+        "trap": "(2,6) is not a coprime pair."
+      },
+      {
+        "level": 3,
+        "q": "Find all integers strictly between 100 and 200 that are divisible by both 12 and 18 but not by 8.",
+        "hint": "List multiples of 36 first.",
+        "bigHint": "① The candidates are 108,144,180. Complete the remaining steps and check your answer.",
+        "solution": "① The candidates are 108,144,180. ② 144 is divisible by 8, leaving 108 and 180.",
+        "trap": "Find every possible value."
+      },
+      {
+        "level": 3,
+        "q": "Find all unordered pairs of positive integers whose greatest common divisor equals their difference (larger minus smaller) and whose sum is 45.",
+        "hint": "If the difference is g, the numbers are g × t and g × (t+1).",
+        "bigHint": "If the difference is g, the numbers are g × t and g × (t+1). Write the smaller number as g × t.",
+        "solution": "Write the smaller number as g × t. Then the larger is g × (t+1), and g × (2 × t+1)=45. For t positive, odd factors 3,5,9,15,45 give pairs (15,30),(18,27),(20,25),(21,24),(22,23). Consecutive t and t+1 are coprime, so every pair has gcd g as required.",
+        "trap": "Do not include the pair (0,45), since both integers must be positive."
+      }
+    ]
+  },
+  "1.4": {
+    "goal": "Apply restrictions to divisor exponents and work backward to exponent patterns.",
+    "examples": [
+      {
+        "q": "How many positive divisors of 72 are odd?",
+        "hint": "The exponent of 2 must be 0.",
+        "solution": "① 72=2³×3². ② Only the exponent of 3 varies: 0,1,2, giving 3 divisors.",
+        "trap": "The total divisor count is not the odd divisor count."
+      },
+      {
+        "q": "How many proper positive divisors does 100 have?",
+        "hint": "Exclude the number itself, but keep 1.",
+        "solution": "① 100=2²×5² has 9 divisors. ② Excluding 100 leaves 8.",
+        "trap": "1 still counts."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "How many positive divisors of 48 are even?",
+        "hint": "Subtract the odd divisor count from the total.",
+        "bigHint": "① 48=2⁴×3 has 10 divisors. Complete the remaining steps and check your answer.",
+        "solution": "① 48=2⁴×3 has 10 divisors. ② The 2 odd divisors are 1,3, so the answer is 8.",
+        "trap": "An even divisor may contain more than one factor of 2."
+      },
+      {
+        "level": 1,
+        "q": "How many pairs of positive integers (a,b) satisfy a × b=81 and a≤b? Count each pair only once.",
+        "hint": "Do not count the square-root pair twice.",
+        "bigHint": "① 81 has 5 divisors. Complete the remaining steps and check your answer.",
+        "solution": "① 81 has 5 divisors. ② The pairs are (1,81),(3,27),(9,9): 3 pairs.",
+        "trap": "Do not simply divide 5 by 2."
+      },
+      {
+        "level": 1,
+        "q": "A positive integer is prime. How many of its positive divisors are smaller than the integer itself?",
+        "hint": "List the divisors of a prime.",
+        "bigHint": "List the divisors of a prime. The only positive divisors are 1 and the prime itself.",
+        "solution": "The only positive divisors are 1 and the prime itself. Only 1 is smaller. Answer: 1.",
+        "trap": "The number itself is a divisor but fails the size restriction."
+      },
+      {
+        "level": 2,
+        "q": "How many divisors of 180 are multiples of 6?",
+        "hint": "The exponents of both 2 and 3 must be at least 1.",
+        "bigHint": "① 180=2²×3²×5. Complete the remaining steps and check your answer.",
+        "solution": "① 180=2²×3²×5. ② The numbers of exponent choices are 2×2×2=8.",
+        "trap": "Count choices after applying the restrictions."
+      },
+      {
+        "level": 2,
+        "q": "How many divisors of 144 are less than 12?",
+        "hint": "Pair divisors around √144.",
+        "bigHint": "① 144 has (4+1)(2+1)=15 divisors. Complete the remaining steps and check your answer.",
+        "solution": "① 144 has (4+1)(2+1)=15 divisors. ② Apart from 12, the other 14 divisors form 7 pairs, each with one divisor below 12. Answer: 7.",
+        "trap": "12 itself does not count."
+      },
+      {
+        "level": 2,
+        "q": "How many positive divisors of 90 are not divisible by 3?",
+        "hint": "Remove all choices with a positive exponent of 3.",
+        "bigHint": "Remove all choices with a positive exponent of 3. Since 90=2 × 3² × 5, a divisor not divisible by 3 has 3-exponent 0.",
+        "solution": "Since 90=2 × 3² × 5, a divisor not divisible by 3 has 3-exponent 0. The exponents of 2 and 5 can each be 0 or 1, giving 2 × 2=4 divisors: 1,2,5,10.",
+        "trap": "Not divisible by 3 does not mean prime."
+      },
+      {
+        "level": 3,
+        "q": "Find the least positive integer with exactly 9 divisors.",
+        "hint": "The exponent patterns come from 9 and 3×3.",
+        "bigHint": "① The possible forms are p⁸ or p²q², for distinct primes p,q. Complete the remaining steps and check your answer.",
+        "solution": "① The possible forms are p⁸ or p²q², for distinct primes p,q. ② Their smallest values are 256 and 36, respectively. Answer: 36.",
+        "trap": "Consider more than just powers of one prime."
+      },
+      {
+        "level": 3,
+        "q": "Let a and b be positive integers. Find the smallest number of the form 2^a × 3^b that has exactly 12 positive divisors.",
+        "hint": "List solutions to (a+1)(b+1)=12.",
+        "bigHint": "① The exponent pairs are (1,5),(2,3),(3,2),(5,1). Complete the remaining steps and check your answer.",
+        "solution": "① The exponent pairs are (1,5),(2,3),(3,2),(5,1). ② Their values are 486,108,72,96, so the least is 72.",
+        "trap": "Compare every possible exponent pattern."
+      },
+      {
+        "level": 3,
+        "q": "A positive integer has exactly four positive divisors and is a perfect cube. What is the smallest such integer?",
+        "hint": "Compare the forms for four divisors.",
+        "bigHint": "Compare the forms for four divisors. Four divisors requires a prime cube p³ or a product p × q of distinct primes.",
+        "solution": "Four divisors requires a prime cube p³ or a product p × q of distinct primes. The second form is not a cube. The smallest prime cube is 2³=8, with divisors 1,2,4,8.",
+        "trap": "The cube condition rules out products of two distinct primes."
+      }
+    ]
+  },
+  "1.5": {
+    "goal": "Turn remainder conditions into expressions and finite candidate lists.",
+    "examples": [
+      {
+        "q": "An integer n leaves remainder 4 when divided by 7. Find the remainder when 3 × n + 2 is divided by 7.",
+        "hint": "Substitute the given remainder first.",
+        "solution": "① 3×n+2 is congruent to 3×4+2=14 modulo 7. ② The remainder modulo 7 is 0.",
+        "trap": "Reduce 14 to a standard remainder."
+      },
+      {
+        "q": "Find the least positive integer added to 350 to make a multiple of 9.",
+        "hint": "Find the remainder first.",
+        "solution": "① The digit sum is 8, so the remainder is 8. ② Add 1 to reach the next multiple. Answer: 1.",
+        "trap": "The amount added is not the original remainder."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "An integer n leaves remainder 2 when divided by 5. What remainder does n²+1 leave when divided by 5?",
+        "hint": "You can square the remainder.",
+        "bigHint": "① n²+1 is congruent to 2²+1=5 modulo 5. Complete the remaining steps and check your answer.",
+        "solution": "① n²+1 is congruent to 2²+1=5 modulo 5. ② The standard remainder is 0.",
+        "trap": "The answer cannot be 5."
+      },
+      {
+        "level": 1,
+        "q": "Find the standard remainder of 3-5×8 divided by 7.",
+        "hint": "Add a multiple of 7 to handle a negative number.",
+        "bigHint": "① The expression equals -37. Complete the remaining steps and check your answer.",
+        "solution": "① The expression equals -37. ② -37=7×(-6)+5, so the remainder is 5.",
+        "trap": "The standard remainder is nonnegative."
+      },
+      {
+        "level": 1,
+        "q": "An integer leaves remainder 3 when divided by 8. What is the remainder after adding 13 to it and dividing by 8?",
+        "hint": "Reduce the added amount or add the remainders.",
+        "bigHint": "Reduce the added amount or add the remainders. The new remainder equals that of 3+13=16 on division by 8, which is 0..",
+        "solution": "The new remainder equals that of 3+13=16 on division by 8, which is 0.",
+        "trap": "A remainder must be smaller than 8."
+      },
+      {
+        "level": 2,
+        "q": "Find the smallest positive integer n that leaves remainder 2 when divided by 5 and remainder 1 when divided by 3.",
+        "hint": "List numbers of the form 5×k+2.",
+        "bigHint": "① The first candidates are 2,7,12. Complete the remaining steps and check your answer.",
+        "solution": "① The first candidates are 2,7,12. ② 2 fails, while 7 leaves remainder 1 modulo 3. Answer: 7.",
+        "trap": "Do not add the two remainders."
+      },
+      {
+        "level": 2,
+        "q": "An integer n leaves remainder 5 when divided by 8. Find the smallest positive integer k for which n+k is divisible by 4.",
+        "hint": "First convert the condition to modulo 4.",
+        "bigHint": "① n=8×q+5 leaves remainder 1 modulo 4. Complete the remaining steps and check your answer.",
+        "solution": "① n=8×q+5 leaves remainder 1 modulo 4. ② Adding 3 makes it divisible by 4. Answer: 3.",
+        "trap": "The divisor is now 4."
+      },
+      {
+        "level": 2,
+        "q": "Today is Tuesday. What day of the week will it be 100 days after today?",
+        "hint": "A week has 7 days.",
+        "bigHint": "A week has 7 days. Since 100=14 × 7+2, move two days forward from Tuesday.",
+        "solution": "Since 100=14 × 7+2, move two days forward from Tuesday. The day will be Thursday.",
+        "trap": "Today counts as day 0 when asking how many days after today."
+      },
+      {
+        "level": 3,
+        "q": "How many integers from 1 through 150, including both endpoints, leave remainder 2 when divided by 5 and remainder 1 when divided by 3?",
+        "hint": "Solutions repeat every 15.",
+        "bigHint": "① The solutions have the form 7+15×k. Complete the remaining steps and check your answer.",
+        "solution": "① The solutions have the form 7+15×k. ② The range gives k=0 through 9, for 10 integers.",
+        "trap": "Include the first term when counting."
+      },
+      {
+        "level": 3,
+        "q": "An integer n leaves remainder 3 when divided by 7. List every possible remainder when n² is divided by 14.",
+        "hint": "Consider both parities.",
+        "bigHint": "① n is 3 or 10 modulo 14. Complete the remaining steps and check your answer.",
+        "solution": "① n is 3 or 10 modulo 14. ② Squaring gives remainders 9 or 2, both attainable. Answers: 2,9.",
+        "trap": "A residue modulo 7 does not determine a unique residue modulo 14."
+      },
+      {
+        "level": 3,
+        "q": "A positive integer n is less than 60 and leaves remainder 4 when divided by 6. What possible remainders can 2 × n leave when divided by 9?",
+        "hint": "List n in the bounded range.",
+        "bigHint": "List n in the bounded range. The values of n are 4,10,16,22,28,34,40,46,52,58.",
+        "solution": "The values of n are 4,10,16,22,28,34,40,46,52,58. Their doubled values have remainders 8,2,5,8,2,5,8,2,5,8 on division by 9. The possible remainders are 2,5,8.",
+        "trap": "A condition modulo 6 need not give a unique remainder modulo 9."
+      }
+    ]
+  },
+  "1.6": {
+    "goal": "Use exponent cycles for sums, differences, products, and reverse counting.",
+    "examples": [
+      {
+        "q": "Find the units digit of 7^12+2^12.",
+        "hint": "Find each units digit before adding.",
+        "solution": "① 12 is a multiple of 4, so the two units digits are 1 and 6. ② The sum has units digit 7.",
+        "trap": "Remainder 0 means the final entry in the cycle."
+      },
+      {
+        "q": "Find the units digit of 3^25-1.",
+        "hint": "The units-digit cycle for 3 has length 4.",
+        "solution": "① 25 leaves remainder 1 modulo 4, so the power ends in 3. ② Subtracting 1 gives units digit 2.",
+        "trap": "Subtracting 1 does not reduce the exponent."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Find the units digit of 8^17+1.",
+        "hint": "17 leaves remainder 1 modulo 4.",
+        "bigHint": "① The cycle for 8 is 8,4,2,6, so the power ends in 8. Complete the remaining steps and check your answer.",
+        "solution": "① The cycle for 8 is 8,4,2,6, so the power ends in 8. ② Adding 1 gives units digit 9.",
+        "trap": "Do not expand the large power."
+      },
+      {
+        "level": 1,
+        "q": "Find the units digit of 9^30+9^31.",
+        "hint": "One exponent is even and the other is odd.",
+        "bigHint": "① The units digits are 1 and 9. Complete the remaining steps and check your answer.",
+        "solution": "① The units digits are 1 and 9. ② Their sum is 10, with units digit 0.",
+        "trap": "Take the units digit again after adding."
+      },
+      {
+        "level": 1,
+        "q": "What is the units digit of the product of all integers from 1 through 12, including both endpoints?",
+        "hint": "Look for factors 2 and 5.",
+        "bigHint": "Look for factors 2 and 5. The product contains 2 × 5=10 as a factor, so its units digit is 0..",
+        "solution": "The product contains 2 × 5=10 as a factor, so its units digit is 0.",
+        "trap": "The entire product need not be computed."
+      },
+      {
+        "level": 2,
+        "q": "Find the units digit of 2^23×3^24.",
+        "hint": "Locate each exponent in its own cycle.",
+        "bigHint": "① 2²³ ends in 8 and 3²⁴ ends in 1. Complete the remaining steps and check your answer.",
+        "solution": "① 2²³ ends in 8 and 3²⁴ ends in 1. ② The product ends in 8.",
+        "trap": "You cannot combine exponents with different bases."
+      },
+      {
+        "level": 2,
+        "q": "Find the units digit of 6^40-7^40.",
+        "hint": "Every positive power of 6 ends in 6.",
+        "bigHint": "① The two units digits are 6 and 1. Complete the remaining steps and check your answer.",
+        "solution": "① The two units digits are 6 and 1. ② The difference ends in 5.",
+        "trap": "Powers of 6 do not have four different units digits."
+      },
+      {
+        "level": 2,
+        "q": "Find the units digit of 1^8+2^8+3^8+4^8.",
+        "hint": "Find the final digit of each power.",
+        "bigHint": "Find the final digit of each power. The four powers have units digits 1,6,1,6.",
+        "solution": "The four powers have units digits 1,6,1,6. Their sum ends like 14, so its units digit is 4.",
+        "trap": "Take the final digit again after adding."
+      },
+      {
+        "level": 3,
+        "q": "How many positive integers n from 1 through 50, including both endpoints, make the units digit of 3^n equal to 7?",
+        "hint": "Convert the requirement into a condition on n modulo 4.",
+        "bigHint": "① n≡3 mod4. Complete the remaining steps and check your answer.",
+        "solution": "① n≡3 mod4. ② The values 3,7,…,47 give (47-3)/4+1=12 possibilities.",
+        "trap": "50 is not the number of valid terms."
+      },
+      {
+        "level": 3,
+        "q": "Find the units digit of 7^(3^5).",
+        "hint": "Only find the exponent modulo 4.",
+        "bigHint": "① 3⁵ leaves remainder 3 modulo 4. Complete the remaining steps and check your answer.",
+        "solution": "① 3⁵ leaves remainder 3 modulo 4. ② The third entry in the four-term cycle for 7 is 3. Answer: 3.",
+        "trap": "An exponent tower is not multiplication."
+      },
+      {
+        "level": 3,
+        "q": "Find the smallest positive integer n such that 2^n and 3^n have the same units digit, or explain why none exists.",
+        "hint": "Compare the two four-term cycles at the same positions.",
+        "bigHint": "Compare the two four-term cycles at the same positions. The cycles for 2 and 3 are (2,4,8,6) and (3,9,7,1).",
+        "solution": "The cycles for 2 and 3 are (2,4,8,6) and (3,9,7,1). At each of the four matching positions the digits differ. Therefore no positive integer n works.",
+        "trap": "The exponents are equal, so compare matching cycle positions only."
+      }
+    ]
+  },
+  "1.7": {
+    "goal": "Use prime exponents and bounds between squares to establish existence and minimum values.",
+    "examples": [
+      {
+        "q": "Find the smallest positive integer k for which 108 × k is a perfect square.",
+        "hint": "Supply factors for the odd exponents.",
+        "solution": "① 108=2²×3³. ② Multiplying by 3 gives 324=18², so the least k is 3.",
+        "trap": "Do not multiply by every prime factor again."
+      },
+      {
+        "q": "Consecutive squares differ by 45. Find the smaller square.",
+        "hint": "Write the difference as 2×n+1.",
+        "solution": "① 2×n+1=45 gives n=22. ② The smaller square is 484.",
+        "trap": "22 is the square root, not the square."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Find the smallest positive integer k for which 20 × k is a perfect square.",
+        "hint": "Only a factor of 5 is missing.",
+        "bigHint": "① 20=2²×5. Complete the remaining steps and check your answer.",
+        "solution": "① 20=2²×5. ② Multiplying by 5 gives 100, so k=5.",
+        "trap": "The last digit cannot prove a number is a square."
+      },
+      {
+        "level": 1,
+        "q": "Is 1234 a square? Use consecutive-square bounds.",
+        "hint": "Check the squares of 35 and 36.",
+        "bigHint": "① 35²=1225 and 36²=1296. Complete the remaining steps and check your answer.",
+        "solution": "① 35²=1225 and 36²=1296. ② 1234 lies strictly between them, so it is not a square.",
+        "trap": "Ending in 4 is only a necessary condition."
+      },
+      {
+        "level": 1,
+        "q": "What is the smallest perfect square greater than 70?",
+        "hint": "Locate the neighboring integer squares.",
+        "bigHint": "Locate the neighboring integer squares. Since 8²=64 and 9²=81, the smallest perfect square above 70 is 81..",
+        "solution": "Since 8²=64 and 9²=81, the smallest perfect square above 70 is 81.",
+        "trap": "Greater than is a strict comparison."
+      },
+      {
+        "level": 2,
+        "q": "Find the smallest positive integer k for which 72 × k is a perfect cube.",
+        "hint": "Make every exponent a multiple of 3.",
+        "bigHint": "① 72=2³×3². Complete the remaining steps and check your answer.",
+        "solution": "① 72=2³×3². ② Multiplying by 3 gives 216=6³, so k=3.",
+        "trap": "The exponents must be multiples of 3, not merely even."
+      },
+      {
+        "level": 2,
+        "q": "How many squares lie strictly between 50 and 150?",
+        "hint": "Bound the square roots.",
+        "bigHint": "① The squares from 8²=64 through 12²=144 qualify; 7² and 13² are outside the range. Complete the remaining steps and check your answer.",
+        "solution": "① The squares from 8²=64 through 12²=144 qualify; 7² and 13² are outside the range. ② There are 12-8+1=5 squares.",
+        "trap": "Respect the strict bounds."
+      },
+      {
+        "level": 2,
+        "q": "How many positive integers smaller than 30 are both perfect squares and perfect cubes?",
+        "hint": "Such a number is a sixth power.",
+        "bigHint": "Such a number is a sixth power. The first positive sixth powers are 1^6=1 and 2^6=64.",
+        "solution": "The first positive sixth powers are 1^6=1 and 2^6=64. Only 1 is smaller than 30. Answer: 1.",
+        "trap": "The number 1 is both a square and a cube."
+      },
+      {
+        "level": 3,
+        "q": "Find the least positive integer divisible by 12 that is both a square and a cube.",
+        "hint": "Every prime exponent must be a multiple of 6.",
+        "bigHint": "① The number must contain 2 and 3, each with exponent at least 6. Complete the remaining steps and check your answer.",
+        "solution": "① The number must contain 2 and 3, each with exponent at least 6. ② The least value is 2⁶×3⁶=46656.",
+        "trap": "12⁶ is not the minimum."
+      },
+      {
+        "level": 3,
+        "q": "Can positive integer n satisfy (n+2)²-n²=65?",
+        "hint": "These are not consecutive squares.",
+        "bigHint": "① Expanding gives 4×n+4=65. Complete the remaining steps and check your answer.",
+        "solution": "① Expanding gives 4×n+4=65. ② n=61/4 is not an integer, so this is impossible.",
+        "trap": "The formula 2×n+1 does not apply."
+      },
+      {
+        "level": 3,
+        "q": "Find all positive integers n such that n² is 15 more than a perfect square.",
+        "hint": "Factor n²−m²=15 with a nonnegative integer m.",
+        "bigHint": "Factor n²−m²=15 with a nonnegative integer m. Write (n−m) × (n+m)=15.",
+        "solution": "Write (n−m) × (n+m)=15. The positive factor pairs are (1,15) and (3,5), giving n=8,m=7 and n=4,m=1. Thus n=4 or 8.",
+        "trap": "Use both factor pairs and require an integer midpoint."
+      }
+    ]
+  },
+  "1.8": {
+    "goal": "Combine conditions on consecutive integers, parity, digits, and ranges.",
+    "examples": [
+      {
+        "q": "Three consecutive integers sum to 84. Find their product.",
+        "hint": "The middle number is the average.",
+        "solution": "① The middle number is 28, so the numbers are 27,28,29. ② Their product is 21924.",
+        "trap": "The average is not the smallest number."
+      },
+      {
+        "q": "A two-digit number has digit sum 10 and increases by 36 when reversed. Find it. Each digit is from 0 to 9, and neither the original nor reversed number has a leading zero.",
+        "hint": "Let a be the tens digit and b the units digit.",
+        "solution": "① a+b=10 and b-a=4. ② Solving gives a=3,b=7, so the original number is 37.",
+        "trap": "Check which direction gives the increase."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Four consecutive integers sum to 58. Find the largest.",
+        "hint": "The average 14.5 lies between the two middle terms.",
+        "bigHint": "① The four numbers are 13,14,15,16. Complete the remaining steps and check your answer.",
+        "solution": "① The four numbers are 13,14,15,16. ② The largest is 16; their sum is 58.",
+        "trap": "An average need not be an integer."
+      },
+      {
+        "level": 1,
+        "q": "Can three odd integers sum to 40?",
+        "hint": "Check parity first.",
+        "bigHint": "① The sum of three odd numbers is odd. Complete the remaining steps and check your answer.",
+        "solution": "① The sum of three odd numbers is odd. ② 40 is even, so this is impossible.",
+        "trap": "There is no need to test numbers one by one."
+      },
+      {
+        "level": 1,
+        "q": "Two consecutive positive integers have sum 41. Find the even one.",
+        "hint": "The average lies halfway between the two integers.",
+        "bigHint": "The average lies halfway between the two integers. The integers are 20 and 21 because their sum is 41 and their difference is 1.",
+        "solution": "The integers are 20 and 21 because their sum is 41 and their difference is 1. The even one is 20.",
+        "trap": "The average 20.5 is not one of the integers."
+      },
+      {
+        "level": 2,
+        "q": "Find all positive integers n smaller than 40 that leave remainder 1 when divided by 4 and remainder 2 when divided by 5.",
+        "hint": "List only the candidates satisfying the condition modulo 5.",
+        "bigHint": "① They are 2,7,12,17,22,27,32,37. Complete the remaining steps and check your answer.",
+        "solution": "① They are 2,7,12,17,22,27,32,37. ② Checking modulo 4 leaves 17,37.",
+        "trap": "Find all solutions."
+      },
+      {
+        "level": 2,
+        "q": "Consecutive positive integers have product 156. Find their sum.",
+        "hint": "Try integers near the square root.",
+        "bigHint": "① 12×13=156; products of consecutive positive integers increase, so this is unique. Complete the remaining steps and check your answer.",
+        "solution": "① 12×13=156; products of consecutive positive integers increase, so this is unique. ② Their sum is 25.",
+        "trap": "The positivity condition excludes negative integers."
+      },
+      {
+        "level": 2,
+        "q": "Find all two-digit numbers whose tens digit is twice the ones digit. Each digit is from 0 to 9, and the tens digit is nonzero.",
+        "hint": "Write the ones digit as b.",
+        "bigHint": "Write the ones digit as b. The tens digit is 2 × b, so b must be 1,2,3,4 to keep the tens digit from 1 through 9.",
+        "solution": "The tens digit is 2 × b, so b must be 1,2,3,4 to keep the tens digit from 1 through 9. The numbers are 21,42,63,84.",
+        "trap": "A tens digit of 10 is not allowed."
+      },
+      {
+        "level": 3,
+        "q": "Find every two-digit number equal to 4 times its digit sum. Each digit is from 0 to 9 and the tens digit is nonzero.",
+        "hint": "Use place value to simplify.",
+        "bigHint": "① 10×a+b=4 × (a+b) gives b=2×a. Complete the remaining steps and check your answer.",
+        "solution": "① 10×a+b=4 × (a+b) gives b=2×a. ② a=1 through 4 gives 12,24,36,48.",
+        "trap": "The tens digit is nonzero and the units digit is at most 9."
+      },
+      {
+        "level": 3,
+        "q": "Five consecutive positive integers have product divisible by 120. Must their sum be divisible by 5?",
+        "hint": "Express the numbers using the middle term.",
+        "bigHint": "① Write them as n-2,n-1,n,n+1,n+2; their sum is 5×n. Complete the remaining steps and check your answer.",
+        "solution": "① Write them as n-2,n-1,n,n+1,n+2; their sum is 5×n. ② The sum is divisible by 5. The product condition is not needed for the proof.",
+        "trap": "Divisibility of a product alone does not imply divisibility of the sum."
+      },
+      {
+        "level": 3,
+        "q": "Five consecutive integers have sum 10. How many of the five integers are negative?",
+        "hint": "The middle integer is one fifth of the sum.",
+        "bigHint": "The middle integer is one fifth of the sum. The middle integer is 10÷5=2.",
+        "solution": "The middle integer is 10÷5=2. The integers are 0,1,2,3,4, so none are negative. Answer: 0.",
+        "trap": "Zero is neither positive nor negative."
+      }
+    ]
+  },
+  "2.1": {
+    "goal": "Connect fractions and decimals using changes to a whole, remaining fractions, and backward calculation.",
+    "examples": [
+      {
+        "q": "A bottle is 3/4 full. After 1/3 of its water is poured out, what fraction of the bottle is full?",
+        "hint": "One third of the water currently present is poured out.",
+        "solution": "① 2/3 of the current water remains. ② The fraction of the capacity filled is (3/4)(2/3)=1/2.",
+        "trap": "The fractions refer to different wholes."
+      },
+      {
+        "q": "Which is larger, 5/8 or 0.62, and by how much?",
+        "hint": "Use the same form for both numbers.",
+        "solution": "① 5/8=0.625. ② 0.625-0.62=0.005, so 5/8 is larger.",
+        "trap": "0.62 is not exactly 5/8."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A ribbon loses 1/4 of its length. What fraction of the original must be added to restore it?",
+        "hint": "The question uses the original length as the whole.",
+        "bigHint": "① 3/4 remains and 1/4 is missing. Complete the remaining steps and check your answer.",
+        "solution": "① 3/4 remains and 1/4 is missing. ② Add 1/4 of the original length, rather than 1/4 of the remaining length.",
+        "trap": "Identify the reference whole for the fraction being restored."
+      },
+      {
+        "level": 1,
+        "q": "Find a fraction halfway between 1/3 and 1/2.",
+        "hint": "The midpoint is the average.",
+        "bigHint": "① The sum is 5/6. Complete the remaining steps and check your answer.",
+        "solution": "① The sum is 5/6. ② Dividing by 2 gives 5/12; each endpoint is 1/12 away.",
+        "trap": "Do not average the numerators and denominators separately."
+      },
+      {
+        "level": 1,
+        "q": "A trail is 3/5 km long. Maya walks 1/4 km along it from one end. How many kilometers remain?",
+        "hint": "Subtract lengths using a common denominator.",
+        "bigHint": "Subtract lengths using a common denominator. The remaining distance is 3/5−1/4=12/20−5/20=7/20 km..",
+        "solution": "The remaining distance is 3/5−1/4=12/20−5/20=7/20 km.",
+        "trap": "Both fractions describe lengths in kilometers."
+      },
+      {
+        "level": 2,
+        "q": "A student spends 2/5 of her money, then 1/3 of the remainder. She has $18 left. How much did she start with?",
+        "hint": "Multiply the two remaining fractions.",
+        "bigHint": "① The final fraction is (3/5)(2/3)=2/5. Complete the remaining steps and check your answer.",
+        "solution": "① The final fraction is (3/5)(2/3)=2/5. ② The original amount is 18÷(2/5)=45 dollars.",
+        "trap": "The second expenditure is not 1/3 of the original amount."
+      },
+      {
+        "level": 2,
+        "q": "A tank is 0.4 full. Adding 9 liters makes it 0.7 full. Find its capacity.",
+        "hint": "The added amount corresponds to the change in the fraction filled.",
+        "bigHint": "① 0.3 of the capacity is 9 liters. Complete the remaining steps and check your answer.",
+        "solution": "① 0.3 of the capacity is 9 liters. ② The full capacity is 9/0.3=30 liters.",
+        "trap": "0.7 is not the increase in the filled fraction."
+      },
+      {
+        "level": 2,
+        "q": "A jug holds 2 liters when full. It is 3/4 full. How many 1/8-liter cups can be filled completely using all its water?",
+        "hint": "First find the actual amount of water.",
+        "bigHint": "First find the actual amount of water. The jug contains 2 × 3/4=3/2 liters.",
+        "solution": "The jug contains 2 × 3/4=3/2 liters. Dividing by 1/8 liter per cup gives (3/2)÷(1/8)=12 cups.",
+        "trap": "The cup size is in liters, not a fraction of the jug."
+      },
+      {
+        "level": 3,
+        "q": "Find every integer n with 1/3<n/20<1/2.",
+        "hint": "Convert to bounds on an integer.",
+        "bigHint": "① Multiplying by 20 gives 20/3<n<10. Complete the remaining steps and check your answer.",
+        "solution": "① Multiplying by 20 gives 20/3<n<10. ② The integers are n=7,8,9.",
+        "trap": "Exclude the endpoints."
+      },
+      {
+        "level": 3,
+        "q": "A fraction has numerator 3 less than its denominator. Adding 2 to each gives 4/5. Find the original fraction. The numerator and denominator are positive integers, and the denominator is nonzero.",
+        "hint": "Let d be the denominator and preserve the equal additions.",
+        "bigHint": "① (d-1)/(d+2)=4/5, so 5×d-5=4×d+8. Complete the remaining steps and check your answer.",
+        "solution": "① (d-1)/(d+2)=4/5, so 5×d-5=4×d+8. ② d=13, and the original fraction is 10/13.",
+        "trap": "Adding the same amount to numerator and denominator changes the fraction."
+      },
+      {
+        "level": 3,
+        "q": "A rope is cut into two pieces. The longer piece is 2/3 of the whole rope and is 5 meters longer than the shorter piece. Find the whole length.",
+        "hint": "Compare the two fractions of the original rope.",
+        "bigHint": "Compare the two fractions of the original rope. The shorter piece is 1/3 of the rope.",
+        "solution": "The shorter piece is 1/3 of the rope. Their difference is 1/3 of the whole, which equals 5 meters. The whole rope is 15 meters long.",
+        "trap": "The stated 2/3 refers to the whole rope."
+      }
+    ]
+  },
+  "2.2": {
+    "goal": "Identify unchanged quantities when ratios change, then recover the value of each part.",
+    "examples": [
+      {
+        "q": "Red and blue counters are in ratio 2:3. After adding 6 red, the ratio is 4:3. How many blue counters?",
+        "hint": "The number of blue items stays unchanged.",
+        "solution": "① Let the original quantities be 2×k,3×k. Then 2×k+6=4×k. ② k=3, so there are 9 blue items.",
+        "trap": "Use a consistent value for one part before and after the change."
+      },
+      {
+        "q": "Two positive numbers are in ratio 3:5 and differ by 14. Find their sum.",
+        "hint": "The difference represents two parts.",
+        "solution": "① 2 parts equal 14, so one part is 7. ② The sum is 8 parts, or 56.",
+        "trap": "14 is not the total."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A recipe uses flour:sugar=5:2. There are 35 g flour. How much sugar is needed?",
+        "hint": "Find the value of one part first.",
+        "bigHint": "① One part is 35/5=7 grams. Complete the remaining steps and check your answer.",
+        "solution": "① One part is 35/5=7 grams. ② Sugar is 2 parts, or 14 grams.",
+        "trap": "Match each quantity to its position in the ratio."
+      },
+      {
+        "level": 1,
+        "q": "A:B=2:3 and B:C=4:5. Find A:C. All quantities in the ratios are positive.",
+        "hint": "Make the B terms match.",
+        "bigHint": "① Scale the first ratio to 8:12 and the second to 12:15. Complete the remaining steps and check your answer.",
+        "solution": "① Scale the first ratio to 8:12 and the second to 12:15. ② A:C=8:15.",
+        "trap": "The answer is not simply 2:5."
+      },
+      {
+        "level": 1,
+        "q": "A box contains only red and blue counters in ratio red:blue=2:5. What fraction of all counters are blue?",
+        "hint": "Combine both parts of the ratio.",
+        "bigHint": "Combine both parts of the ratio. There are 2+5=7 total parts, of which 5 are blue.",
+        "solution": "There are 2+5=7 total parts, of which 5 are blue. The fraction is 5/7.",
+        "trap": "The total is 7 parts, not 2 parts."
+      },
+      {
+        "level": 2,
+        "q": "In a class boys:girls=3:4. Four boys join, making the ratio 1:1. Find the original class size.",
+        "hint": "The number of girls stays unchanged.",
+        "bigHint": "① The original quantities are 3×k,4×k. Then 3×k+4=4×k, so k=4. Complete the remaining steps and check your answer.",
+        "solution": "① The original quantities are 3×k,4×k. Then 3×k+4=4×k, so k=4. ② The original total is 7×k=28 students.",
+        "trap": "Do not include the 4 newcomers in the original total."
+      },
+      {
+        "level": 2,
+        "q": "A map uses 1 cm:4 km. A route is 6.5 cm on the map, but the actual walk is 20% longer than that route. Find the walk length.",
+        "hint": "Convert using the scale, then apply the increase.",
+        "bigHint": "① The route shown represents 26 kilometers. Complete the remaining steps and check your answer.",
+        "solution": "① The route shown represents 26 kilometers. ② The actual route is 26×1.2=31.2 kilometers.",
+        "trap": "Apply the percentage to the route length after converting to real units."
+      },
+      {
+        "level": 2,
+        "q": "A rectangle has perimeter 42 cm and length:width=4:3. Find its area.",
+        "hint": "Half the perimeter is length plus width.",
+        "bigHint": "Half the perimeter is length plus width. Length plus width is 21 cm, representing 7 parts.",
+        "solution": "Length plus width is 21 cm, representing 7 parts. One part is 3 cm, so the sides are 12 cm and 9 cm. The area is 108 square cm.",
+        "trap": "The perimeter is twice the sum of adjacent side lengths."
+      },
+      {
+        "level": 3,
+        "q": "Two boxes A and B contain counters in the ratio 2:3. Move exactly 5 counters from B to A, making A:B=3:2. Find the original total number of counters.",
+        "hint": "A transfer preserves the total.",
+        "bigHint": "① Start with 2×k,3×k; then (2×k+5)/(3×k-5)=3/2. Complete the remaining steps and check your answer.",
+        "solution": "① Start with 2×k,3×k; then (2×k+5)/(3×k-5)=3/2. ② 4×k+10=9×k-15 gives k=5, so the original total is 25.",
+        "trap": "One quantity increases by 5 while the other decreases by 5."
+      },
+      {
+        "level": 3,
+        "q": "A:B=3:4 and B:C=6:7. If A+B+C=175, find C. All quantities in the ratios are positive.",
+        "hint": "Match the middle terms before combining the ratios.",
+        "bigHint": "① The combined ratio is A:B:C=9:12:14, totaling 35 parts. Complete the remaining steps and check your answer.",
+        "solution": "① The combined ratio is A:B:C=9:12:14, totaling 35 parts. ② One part is 175/35=5, so C=14×5=70. A=45,B=60, and the sum is 175.",
+        "trap": "Match the B terms first; do not simply join the two ratios."
+      },
+      {
+        "level": 3,
+        "q": "A box contains only red and blue counters, with red:blue=3:2. Remove 6 red and 6 blue counters, leaving red:blue=2:1. How many counters were originally in the box?",
+        "hint": "Subtract the same count from both original quantities.",
+        "bigHint": "Subtract the same count from both original quantities. Write the original counts as 3 × k and 2 × k.",
+        "solution": "Write the original counts as 3 × k and 2 × k. Then (3 × k−6)/(2 × k−6)=2, giving 3 × k−6=4 × k−12, so k=6. The original total was 5 × 6=30 counters; 12 red and 6 blue remain.",
+        "trap": "Removing equal counts does not preserve a ratio."
+      }
+    ]
+  },
+  "2.3": {
+    "goal": "Identify percentage bases and use multiplicative factors for successive changes and reverse calculations.",
+    "examples": [
+      {
+        "q": "A price rises 20% then falls 20%. Is it restored? Find the net change.",
+        "hint": "Use 100 as the starting value.",
+        "solution": "① 100→120→96. ② The final value is 4% lower, so the original value is not restored.",
+        "trap": "The same percentage can use different bases."
+      },
+      {
+        "q": "A sale price is $72 after a 10% discount. Find the original price.",
+        "hint": "72 represents 90% of the original price.",
+        "solution": "① Let the original price be P; 0.9×P=72. ② P=80 dollars.",
+        "trap": "Adding 10% of 72 does not recover the original price."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A quantity increases from 40 to 50. Find the percent increase.",
+        "hint": "Divide the increase by the original value.",
+        "bigHint": "① The increase is 10. Complete the remaining steps and check your answer.",
+        "solution": "① The increase is 10. ② 10/40=25%.",
+        "trap": "The denominator is not 50."
+      },
+      {
+        "level": 1,
+        "q": "A price falls 25%. By what percent must the new price rise to restore it?",
+        "hint": "Use the change 100→75.",
+        "bigHint": "① The value must increase by 25 from 75. Complete the remaining steps and check your answer.",
+        "solution": "① The value must increase by 25 from 75. ② 25/75=1/3, so the required increase is 33 1/3%.",
+        "trap": "A 25% increase is insufficient to restore the original value."
+      },
+      {
+        "level": 1,
+        "q": "A store charges 8% sales tax on a $50 item. What is the total price, including tax?",
+        "hint": "Add the tax to the item price.",
+        "bigHint": "Add the tax to the item price. The tax is 0.08 × 50=$4.",
+        "solution": "The tax is 0.08 × 50=$4. The total is $50+$4=$54.",
+        "trap": "An 8% tax adds 8% of the original price."
+      },
+      {
+        "level": 2,
+        "q": "A shop marks an item 25% above cost, then gives 20% off the marked price. Find the profit percent.",
+        "hint": "Multiply the price factors.",
+        "bigHint": "① Selling price=cost×1.25×0.8=cost. Complete the remaining steps and check your answer.",
+        "solution": "① Selling price=cost×1.25×0.8=cost. ② The profit is 0 and the profit percentage is 0%.",
+        "trap": "Subtracting 20 from 25 to get 5 is incorrect."
+      },
+      {
+        "level": 2,
+        "q": "A club has 60 members, 40% girls. Ten girls join. What percent of the new club are girls?",
+        "hint": "Both the numerator and denominator change.",
+        "bigHint": "① Originally there are 24 girls; afterward there are 34 girls and 70 students. Complete the remaining steps and check your answer.",
+        "solution": "① Originally there are 24 girls; afterward there are 34 girls and 70 students. ② The proportion is 34/70=17/35=48 4/7%.",
+        "trap": "The new denominator is not 60."
+      },
+      {
+        "level": 2,
+        "q": "A student answers 18 of 24 questions correctly, with every question worth the same number of points. What percent of the total points did the student earn?",
+        "hint": "Form the fraction correct before converting.",
+        "bigHint": "Form the fraction correct before converting. The fraction is 18/24=3/4=0.75.",
+        "solution": "The fraction is 18/24=3/4=0.75. The student earned 75% of the points.",
+        "trap": "Use all 24 questions as the denominator."
+      },
+      {
+        "level": 3,
+        "q": "A rectangle's length grows 25%. What percent must its width decrease to preserve area?",
+        "hint": "The width factor must be the reciprocal of 1.25.",
+        "bigHint": "① The new width factor is 1/1.25=0.8. Complete the remaining steps and check your answer.",
+        "solution": "① The new width factor is 1/1.25=0.8. ② The width must decrease by 20%.",
+        "trap": "A 25% decrease does not preserve the area."
+      },
+      {
+        "level": 3,
+        "q": "A positive number is increased by p% and then decreased by p% of the increased value, giving a net 9% decrease from the original. Find the positive real number p.",
+        "hint": "Write both multiplicative factors.",
+        "bigHint": "① (1+p/100)(1-p/100)=0.91. Complete the remaining steps and check your answer.",
+        "solution": "① (1+p/100)(1-p/100)=0.91. ② (p/100)²=0.09, so the positive value is p=30.",
+        "trap": "The net change is not 0."
+      },
+      {
+        "level": 3,
+        "q": "A shop offers two discounts: 20% off followed by 10% off the reduced price, or one discount of 30% off. On a $200 item, how much cheaper is the better offer? Ignore tax.",
+        "hint": "Compare the two final prices.",
+        "bigHint": "Compare the two final prices. Successive discounts give 200 × 0.8 × 0.9=$144.",
+        "solution": "Successive discounts give 200 × 0.8 × 0.9=$144. One 30% discount gives 200 × 0.7=$140. The single 30% discount is $4 cheaper.",
+        "trap": "Successive discounts use different price bases."
+      }
+    ]
+  },
+  "2.4": {
+    "goal": "Use consistent units, conservation, relative speed, and time weights for rates and mixtures.",
+    "examples": [
+      {
+        "q": "A runner travels 6 km at 3 km/h and returns at 6 km/h. Find the average speed.",
+        "hint": "Find the total time first.",
+        "solution": "① The outward trip takes 2 hours and the return takes 1 hour; the total distance is 12 kilometers. ② The average speed is 12/3=4 kilometers per hour.",
+        "trap": "Do not use the arithmetic mean of the two speeds."
+      },
+      {
+        "q": "Mix 2 liters of 10% juice with 3 liters of 30% juice. Find the concentration. Percentages are by volume; assume the liquid is well mixed and volumes add without loss.",
+        "hint": "The amount of pure juice is conserved.",
+        "solution": "① There are 0.2+0.9=1.1 liters of pure juice. ② The total volume is 5 liters, so the concentration is 22%.",
+        "trap": "With unequal volumes, do not simply average 10 and 30."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A tap fills 1/4 tank per hour. A leak drains 1/10 tank per hour. How long to fill an empty tank together? Assume both rates stay constant until the tank is full.",
+        "hint": "Find the net rate first.",
+        "bigHint": "① The net rate is 1/4-1/10=3/20 of the tank per hour. Complete the remaining steps and check your answer.",
+        "solution": "① The net rate is 1/4-1/10=3/20 of the tank per hour. ② The time is 1÷(3/20)=20/3 hours.",
+        "trap": "Do not subtract the filling and draining times."
+      },
+      {
+        "level": 1,
+        "q": "A cyclist covers 15 km in 40 minutes. How far in 1 hour at the same speed?",
+        "hint": "Use the same time unit throughout.",
+        "bigHint": "① 40 minutes=2/3 hour. Complete the remaining steps and check your answer.",
+        "solution": "① 40 minutes=2/3 hour. ② The speed is 15÷(2/3)=22.5 kilometers per hour, so the distance in 1 hour is 22.5 kilometers.",
+        "trap": "40 minutes is not 0.4 hour."
+      },
+      {
+        "level": 1,
+        "q": "A machine makes 18 identical parts in 6 minutes at a constant rate. How many parts does it make in 15 minutes?",
+        "hint": "Find the rate per minute.",
+        "bigHint": "Find the rate per minute. The machine makes 18÷6=3 parts per minute.",
+        "solution": "The machine makes 18÷6=3 parts per minute. In 15 minutes it makes 3 × 15=45 parts.",
+        "trap": "Keep minutes as the time unit throughout."
+      },
+      {
+        "level": 2,
+        "q": "How much water must be added to 6 liters of 25% salt solution to make it 15% salt? Percentages are by volume; assume the liquid is well mixed and volumes add without loss.",
+        "hint": "The amount of salt stays unchanged.",
+        "bigHint": "① The amount of salt is 6×0.25=1.5 liters. Complete the remaining steps and check your answer.",
+        "solution": "① The amount of salt is 6×0.25=1.5 liters. ② The final volume is 1.5/0.15=10 liters, so add 4 liters of water.",
+        "trap": "The question asks for water added, not final volume."
+      },
+      {
+        "level": 2,
+        "q": "Two walkers start at the same time, 18 km apart on a straight road, and walk toward each other at constant speeds of 4 km/h and 5 km/h. How far has the slower walker traveled when they meet?",
+        "hint": "Find the meeting time first.",
+        "bigHint": "① The combined speed is 9, so the time is 18/9=2 hours. Complete the remaining steps and check your answer.",
+        "solution": "① The combined speed is 9, so the time is 18/9=2 hours. ② The slower traveler covers 4×2=8 kilometers.",
+        "trap": "18 is not the slower traveler's distance."
+      },
+      {
+        "level": 2,
+        "q": "Two workers can finish a job alone in 6 hours and 12 hours. At constant independent rates, how long do they need working together from the start?",
+        "hint": "Add fractions of the job completed per hour.",
+        "bigHint": "Add fractions of the job completed per hour. Their combined rate is 1/6+1/12=1/4 job per hour.",
+        "solution": "Their combined rate is 1/6+1/12=1/4 job per hour. One whole job takes 4 hours.",
+        "trap": "Add work rates, not completion times."
+      },
+      {
+        "level": 3,
+        "q": "A tank has 10 liters of 20% solution. Remove 2 liters of mixture and replace it with water. Find the new concentration. Percentages are by volume; assume the liquid is well mixed and volumes add without loss.",
+        "hint": "The liquid poured out contains salt too.",
+        "bigHint": "① Initially there are 2 liters of salt; removing 2 liters of solution removes 2×0.2=0.4 liter of salt, leaving 1.6 liters. Complete the remaining steps and check your answer.",
+        "solution": "① Initially there are 2 liters of salt; removing 2 liters of solution removes 2×0.2=0.4 liter of salt, leaving 1.6 liters. ② After adding water to restore 10 liters, the concentration is 16%.",
+        "trap": "The removed 2 liters are not pure water."
+      },
+      {
+        "level": 3,
+        "q": "A bus travels half its total time at 30 km/h and the other half at 50 km/h. Another bus travels half its distance at each speed. Which average speed is greater, and by how much?",
+        "hint": "Model equal times and equal distances separately.",
+        "bigHint": "① For equal times, the average speed is (30+50)/2=40. Complete the remaining steps and check your answer.",
+        "solution": "① For equal times, the average speed is (30+50)/2=40. ② For equal distances, it is 2/(1/30+1/50)=37.5. The first is greater by 2.5 kilometers per hour.",
+        "trap": "Equal-time and equal-distance averages differ."
+      },
+      {
+        "level": 3,
+        "q": "A 5-liter drink contains 40% juice by volume. Add another drink containing 10% juice until the mixture is 25% juice. How many liters are added? Assume both drinks are well mixed and volumes add without loss.",
+        "hint": "Balance the amount of pure juice.",
+        "bigHint": "Balance the amount of pure juice. If x liters are added, the juice amount is 2+0.1 × x and the total is 5+x.",
+        "solution": "If x liters are added, the juice amount is 2+0.1 × x and the total is 5+x. Thus 2+0.1 × x=0.25 × (5+x), so 0.75=0.15 × x and x=5 liters.",
+        "trap": "The added drink contains juice as well as water."
+      }
+    ]
+  },
+  "2.5": {
+    "goal": "Choose efficient arithmetic methods using distribution, pairing, and compensation.",
+    "examples": [
+      {
+        "q": "Compute 49×51 without long multiplication.",
+        "hint": "Use symmetry around 50.",
+        "solution": "① Apply the difference of squares: (50-1)(50+1)=50²-1. ② 2500-1=2499.",
+        "trap": "The expression is not 50²+1."
+      },
+      {
+        "q": "Find 1+3+5+...+39.",
+        "hint": "Count the terms, then pair them.",
+        "solution": "① There are 20 terms, and the first and last sum to 40. ② The sum is 20×40/2=400.",
+        "trap": "A final term of 39 does not mean there are 39 terms."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Compute 25×48 by regrouping.",
+        "hint": "Write 48 as 4×12.",
+        "bigHint": "① Regroup: 25×48=(25×4)×12. Complete the remaining steps and check your answer.",
+        "solution": "① Regroup: 25×48=(25×4)×12. ② First get 100, then 100×12=1200.",
+        "trap": "Regrouping does not change the product."
+      },
+      {
+        "level": 1,
+        "q": "Compute 999+998+997+996.",
+        "hint": "Round each term up to 1000.",
+        "bigHint": "① The four terms fall short of four 1000×s by 1+2+3+4=10. Complete the remaining steps and check your answer.",
+        "solution": "① The four terms fall short of four 1000×s by 1+2+3+4=10. ② 4000-10=3990.",
+        "trap": "Subtract the entire amount added during rounding."
+      },
+      {
+        "level": 1,
+        "q": "Compute 48+76+52+24 mentally.",
+        "hint": "Pair terms that sum to 100.",
+        "bigHint": "Pair terms that sum to 100. Since 48+52=100 and 76+24=100, the sum is 200..",
+        "solution": "Since 48+52=100 and 76+24=100, the sum is 200.",
+        "trap": "Regroup every term exactly once."
+      },
+      {
+        "level": 2,
+        "q": "Compute 37×64+37×36-370.",
+        "hint": "Factor out 37 first.",
+        "bigHint": "① The first two terms total 37×100=3700. Complete the remaining steps and check your answer.",
+        "solution": "① The first two terms total 37×100=3700. ② Subtract 370 to get 3330.",
+        "trap": "Do not omit the subtracted term."
+      },
+      {
+        "level": 2,
+        "q": "Find 12+15+18+...+60.",
+        "hint": "Count the arithmetic-sequence terms first.",
+        "bigHint": "① The term count is (60-12)/3+1=17. Complete the remaining steps and check your answer.",
+        "solution": "① The term count is (60-12)/3+1=17. ② The average is 36, so the sum is 17×36=612.",
+        "trap": "Include the +1 when counting terms."
+      },
+      {
+        "level": 2,
+        "q": "Compute (2/3) × (3/4) × (4/5) × (5/6).",
+        "hint": "Cancel equal factors in numerators and denominators.",
+        "bigHint": "Cancel equal factors in numerators and denominators. The factors 3,4,5 cancel between numerator and denominator.",
+        "solution": "The factors 3,4,5 cancel between numerator and denominator. The product is 2/6=1/3.",
+        "trap": "Cancellation applies to factors in a product."
+      },
+      {
+        "level": 3,
+        "q": "Find 1-2+3-4+...+99-100+101.",
+        "hint": "Pair the terms that form complete pairs.",
+        "bigHint": "① The first 100 terms form 50 pairs, each totaling -1, for a sum of -50. Complete the remaining steps and check your answer.",
+        "solution": "① The first 100 terms form 50 pairs, each totaling -1, for a sum of -50. ② Add the unpaired 101 to get 51.",
+        "trap": "The final term is unpaired."
+      },
+      {
+        "level": 3,
+        "q": "For a positive integer n, the sum of all integers from 1 through n is 210. Find the sum 2+4+...+2 × n, then find n.",
+        "hint": "The second sum is twice the first.",
+        "bigHint": "① The second sum is 2×210=420. Complete the remaining steps and check your answer.",
+        "solution": "① The second sum is 2×210=420. ② n(n+1)/2=210, so 20×21=420 and n=20.",
+        "trap": "No term-by-term addition is needed; either part can be solved first."
+      },
+      {
+        "level": 3,
+        "q": "Compute 1 × 2+2 × 3+3 × 4+4 × 5+5 × 6.",
+        "hint": "Group pairs with a shared factor, or compute the five small products.",
+        "bigHint": "Group pairs with a shared factor, or compute the five small products. The products are 2,6,12,20,30.",
+        "solution": "The products are 2,6,12,20,30. Group 2+30=32 and 12+20=32, then add 6: the total is 70.",
+        "trap": "Multiply before adding."
+      }
+    ]
+  },
+  "3.1": {
+    "goal": "Simplify using algebraic structure and recover expressions from sums, differences, and products.",
+    "examples": [
+      {
+        "q": "Real numbers x and y satisfy x+y=10 and x × y=21. Find x²+y².",
+        "hint": "Expand the square of the sum.",
+        "solution": "① (x+y)²=x²+y²+2xy. ② The desired value is 100-42=58.",
+        "trap": "Do not omit the cross term."
+      },
+      {
+        "q": "For a real number a, simplify (a+3)²−(a−3)² without expanding every term.",
+        "hint": "Use the difference of squares.",
+        "solution": "① The two bracketed expressions have difference 6 and sum 2×a. ② Their product is 12×a.",
+        "trap": "A difference of squares is not the square of a difference."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Real numbers x and y satisfy x−y=4. Find 3 × x−3 × y+7.",
+        "hint": "Factor out the common coefficient.",
+        "bigHint": "① 3×x-3×y=3 × (x-y)=12. Complete the remaining steps and check your answer.",
+        "solution": "① 3×x-3×y=3 × (x-y)=12. ② Adding 7 gives 19.",
+        "trap": "You do not need x and y separately."
+      },
+      {
+        "level": 1,
+        "q": "For a nonzero real number t, t+1/t=5. Find t²+1/t².",
+        "hint": "The cross term is always 2.",
+        "bigHint": "① Squaring gives t²+2+1/t²=25. Complete the remaining steps and check your answer.",
+        "solution": "① Squaring gives t²+2+1/t²=25. ② The desired value is 23.",
+        "trap": "The original expression implicitly requires t≠0."
+      },
+      {
+        "level": 1,
+        "q": "Simplify 5 × (x+2)−5 × x for real x.",
+        "hint": "Distribute before collecting terms.",
+        "bigHint": "Distribute before collecting terms. The expression is 5 × x+10−5 × x=10 for every real x..",
+        "solution": "The expression is 5 × x+10−5 × x=10 for every real x.",
+        "trap": "The variable can cancel even when its value is unknown."
+      },
+      {
+        "level": 2,
+        "q": "Real numbers a and b satisfy a+b=12 and a−b=4. Find a²−b².",
+        "hint": "Use the difference of squares.",
+        "bigHint": "① a²-b²=(a+b)(a-b). Complete the remaining steps and check your answer.",
+        "solution": "① a²-b²=(a+b)(a-b). ② Substitute the given sum and difference: 12×4=48.",
+        "trap": "There is no need to find the two numbers first."
+      },
+      {
+        "level": 2,
+        "q": "A square has positive side length x cm. Increasing the side length to x+2 cm increases its area by 28 square cm. Find x.",
+        "hint": "Keep the cross term when calculating the area change.",
+        "bigHint": "① (x+2)²-x²=4×x+4=28. Complete the remaining steps and check your answer.",
+        "solution": "① (x+2)²-x²=4×x+4=28. ② x=6; check that 64-36=28.",
+        "trap": "The increase in area is not 2²."
+      },
+      {
+        "level": 2,
+        "q": "Real numbers a and b satisfy a+b=8 and a × b=12. Find (a+1) × (b+1).",
+        "hint": "Expand and group the given sum and product.",
+        "bigHint": "Expand and group the given sum and product. The expression is a × b+a+b+1=12+8+1=21..",
+        "solution": "The expression is a × b+a+b+1=12+8+1=21.",
+        "trap": "Use the whole sum a+b rather than finding each number."
+      },
+      {
+        "level": 3,
+        "q": "Real numbers x and y satisfy x+y=7 and x²+y²=29. Find (x−y)².",
+        "hint": "Recover x × y first.",
+        "bigHint": "① Expanding the square of the sum gives 49=29+2xy, so x × y=10. Complete the remaining steps and check your answer.",
+        "solution": "① Expanding the square of the sum gives 49=29+2xy, so x × y=10. ② The square of the difference is the sum of the squares minus twice the product: (x-y)²=29-20=9.",
+        "trap": "The square of a sum is not the sum of the squares."
+      },
+      {
+        "level": 3,
+        "q": "For real x,y with x+y=10, what is the least possible x²+y²? Explain.",
+        "hint": "The square of a difference is nonnegative.",
+        "bigHint": "① x²+y²=((x+y)²+(x-y)²)/2≥50. Complete the remaining steps and check your answer.",
+        "solution": "① x²+y²=((x+y)²+(x-y)²)/2≥50. ② Equality is attained at x=y=5, so the minimum is 50.",
+        "trap": "Show that the proposed minimum can be attained."
+      },
+      {
+        "level": 3,
+        "q": "A square has positive side length s cm. Increasing its side by 3 cm increases its perimeter by 12 cm. Does this determine its original area?",
+        "hint": "Write the perimeter change in terms of s.",
+        "bigHint": "Write the perimeter change in terms of s. The change is 4 × (s+3)−4 × s=12 for every positive s.",
+        "solution": "The change is 4 × (s+3)−4 × s=12 for every positive s. For example, s=1 and s=2 give different areas, 1 and 4 square cm. The original area cannot be determined.",
+        "trap": "A true equation may give no information about the unknown."
+      }
+    ]
+  },
+  "3.2": {
+    "goal": "Translate words and parentheses into linear equations and check contextual restrictions.",
+    "examples": [
+      {
+        "q": "A number is tripled, then 8 is subtracted, giving the same result as adding 10 to it. Find the number.",
+        "hint": "Set the two calculation processes equal.",
+        "solution": "① 3×x-8=x+10, so 2×x=18. ② x=9; both sides equal 19.",
+        "trap": "Preserve the order of operations."
+      },
+      {
+        "q": "A $5 fee plus $3 per ticket totals $26. How many tickets?",
+        "hint": "Count the fixed fee only once.",
+        "solution": "① Let n be the ticket count. Then 5+3×n=26; subtracting the fixed fee gives 3×n=21. ② Divide by the price 3 per ticket to get n=7 tickets.",
+        "trap": "Do not simply divide 26 by 3."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Half a number plus 7 equals 19. Find the number.",
+        "hint": "Undo the addition first.",
+        "bigHint": "① x/2=12. Complete the remaining steps and check your answer.",
+        "solution": "① x/2=12. ② x=24; check that 12+7=19.",
+        "trap": "The expression is not 19/2+7."
+      },
+      {
+        "level": 1,
+        "q": "Find the real number x satisfying 4 × (x−2)=2 × x+10.",
+        "hint": "Handle the parentheses first.",
+        "bigHint": "① Distribute to get 4×x-8=2×x+10. Complete the remaining steps and check your answer.",
+        "solution": "① Distribute to get 4×x-8=2×x+10. ② Rearrange to get 2×x=18, so x=9; substitution gives 28 on both sides.",
+        "trap": "Multiply -2 by 4 as well."
+      },
+      {
+        "level": 1,
+        "q": "A balance has three identical blocks and a 2-gram weight on one side, and an 11-gram weight on the other. It balances. What is the mass of one block?",
+        "hint": "Remove the fixed 2 grams first.",
+        "bigHint": "Remove the fixed 2 grams first. Three blocks have mass 11−2=9 grams.",
+        "solution": "Three blocks have mass 11−2=9 grams. One block has mass 9÷3=3 grams.",
+        "trap": "Divide the remaining mass, not the entire 11 grams."
+      },
+      {
+        "level": 2,
+        "q": "Three consecutive even integers sum to 78. Find the largest.",
+        "hint": "The step size is 2.",
+        "bigHint": "① Let the numbers be x,x+2,x+4. Then 3×x+6=78, so x=24. Complete the remaining steps and check your answer.",
+        "solution": "① Let the numbers be x,x+2,x+4. Then 3×x+6=78, so x=24. ② The largest is 28.",
+        "trap": "Consecutive even integers do not differ by 1."
+      },
+      {
+        "level": 2,
+        "q": "A taxi charges $4 plus $2.50 per kilometer. A rider has $24. How many whole kilometers can be paid for?",
+        "hint": "Subtract the fixed fee first.",
+        "bigHint": "① 20 dollars remain for distance, and 20/2.5=8. Complete the remaining steps and check your answer.",
+        "solution": "① 20 dollars remain for distance, and 20/2.5=8. ② The rider can pay for 8 whole kilometers, for a bill of exactly 24 dollars.",
+        "trap": "Do not omit or double-count the fixed fee."
+      },
+      {
+        "level": 2,
+        "q": "A book has 120 pages. Lee reads the same number of pages each day for 5 days and then has 35 pages left unread. How many pages did Lee read per day?",
+        "hint": "Subtract unread pages to find the number read.",
+        "bigHint": "Subtract unread pages to find the number read. Lee read 120−35=85 pages in 5 days, so read 85÷5=17 pages per day..",
+        "solution": "Lee read 120−35=85 pages in 5 days, so read 85÷5=17 pages per day.",
+        "trap": "The 35 pages are unread, not pages read on the last day."
+      },
+      {
+        "level": 3,
+        "q": "A mother is 3 times her child's age. In 8 years she will be twice the child's age. Find their current ages.",
+        "hint": "The age difference stays fixed, but the ratio changes.",
+        "bigHint": "① Let the child's age be x and the mother's 3×x; then 3×x+8=2 × (x+8). Complete the remaining steps and check your answer.",
+        "solution": "① Let the child's age be x and the mother's 3×x; then 3×x+8=2 × (x+8). ② x=8 and the mother is 24; their future ages are 16 and 32.",
+        "trap": "Add 8 to both ages in the future."
+      },
+      {
+        "level": 3,
+        "q": "A student solves (x−1)/3=(x+5)/5 and claims x=5. Is the claim correct? Find the actual real solution x.",
+        "hint": "Keep the parentheses when cross-multiplying.",
+        "bigHint": "① 5 × (x-1)=3 × (x+5), so 2×x=20 and x=10. Complete the remaining steps and check your answer.",
+        "solution": "① 5 × (x-1)=3 × (x+5), so 2×x=20 and x=10. ② Substitution gives 3 on both sides; at x=5 the sides are 4/3 and 2, which are unequal.",
+        "trap": "Multiply the constants inside the parentheses too."
+      },
+      {
+        "level": 3,
+        "q": "A rectangle has perimeter 52 cm. Its length is 4 cm less than twice its width. Find its length and width.",
+        "hint": "Half the perimeter is the sum of length and width.",
+        "bigHint": "Let w be the positive width in centimeters. The length is 2 × w−4, so w+2 × w−4=26.",
+        "solution": "Let the width be w cm and the length be 2 × w−4 cm. Half the perimeter is 26 cm, so 3 × w−4=26. Thus w=10 cm and the length is 16 cm. Check: 2 × (10+16)=52 cm.",
+        "trap": "Use half the perimeter for the sum of two adjacent side lengths."
+      }
+    ]
+  },
+  "3.3": {
+    "goal": "Use elimination and integer restrictions to solve quantity and price problems with two unknowns.",
+    "examples": [
+      {
+        "q": "Three pens and two notebooks cost $16. One pen and two notebooks cost $10. Find each price.",
+        "hint": "Subtract to eliminate the notebooks.",
+        "solution": "① Subtracting the equations gives 2×p=6, so p=3. ② 3+2×n=10 gives n=3.5 dollars.",
+        "trap": "Equal quantities can be eliminated together."
+      },
+      {
+        "q": "Two numbers sum to 35 and differ by 9. Find their product.",
+        "hint": "Find the numbers from their sum and difference.",
+        "solution": "① The larger number is (35+9)/2=22 and the smaller is 13. ② Their product is 286.",
+        "trap": "35 and 9 are not the two numbers being sought."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "There are 10 coins, all nickels and dimes, worth 75 cents. How many dimes?",
+        "hint": "First suppose all coins are nickels.",
+        "bigHint": "① Ten nickels are worth 50 cents, which is 25 cents short. Complete the remaining steps and check your answer.",
+        "solution": "① Ten nickels are worth 50 cents, which is 25 cents short. ② Each replacement with a dime adds 5 cents, so there are 5 dimes.",
+        "trap": "Keep the total number of coins unchanged."
+      },
+      {
+        "level": 1,
+        "q": "Two adult and one child tickets cost $23. One adult and one child cost $14. Find the child price.",
+        "hint": "Subtract to find the adult ticket price.",
+        "bigHint": "① An adult ticket costs 23-14=9 dollars. Complete the remaining steps and check your answer.",
+        "solution": "① An adult ticket costs 23-14=9 dollars. ② A child ticket costs 14-9=5 dollars.",
+        "trap": "Do not divide 23 by 3."
+      },
+      {
+        "level": 1,
+        "q": "Two bags together hold 17 marbles. The first holds 3 more than the second. How many marbles does the second hold?",
+        "hint": "Remove the extra 3 before sharing equally.",
+        "bigHint": "Remove the extra 3 before sharing equally. After setting aside the 3 extra marbles, 14 remain split equally.",
+        "solution": "After setting aside the 3 extra marbles, 14 remain split equally. The second bag holds 7 marbles, and the first holds 10.",
+        "trap": "The question asks for the smaller count."
+      },
+      {
+        "level": 2,
+        "q": "A farm has 18 chickens and rabbits in total and 50 legs. How many rabbits?",
+        "hint": "Use an all-chicken baseline.",
+        "bigHint": "① 18 chickens would have 36 legs, so there are 14 extra legs. Complete the remaining steps and check your answer.",
+        "solution": "① 18 chickens would have 36 legs, so there are 14 extra legs. ② Each rabbit adds 2 legs, so there are 7 rabbits and 11 chickens.",
+        "trap": "Animal counts and leg counts use different units."
+      },
+      {
+        "level": 2,
+        "q": "Real numbers A and B satisfy A+B=20 and 2 × A+3 × B=48. Find 3 × A+2 × B.",
+        "hint": "Use elimination or the total quantity.",
+        "bigHint": "① Subtract twice the first equation from the second to get B=8, then A=12. Complete the remaining steps and check your answer.",
+        "solution": "① Subtract twice the first equation from the second to get B=8, then A=12. ② 3×A+2×B=36+16=52.",
+        "trap": "The requested coefficients are in a different order."
+      },
+      {
+        "level": 2,
+        "q": "Two positive real numbers satisfy a+b=12 and 2 × a+2 × b=24. Can their individual values be determined uniquely?",
+        "hint": "Compare the second equation with twice the first.",
+        "bigHint": "Compare the second equation with twice the first. The second equation is just twice the first.",
+        "solution": "The second equation is just twice the first. Both (a,b)=(1,11) and (2,10) satisfy them, so individual values cannot be determined uniquely.",
+        "trap": "Two written equations may contain only one independent condition."
+      },
+      {
+        "level": 3,
+        "q": "A shop sells small boxes of 4 pencils and large boxes of 7 pencils. It sells 12 boxes containing 66 pencils. How many of each size?",
+        "hint": "Satisfy both the box count and the pencil count.",
+        "bigHint": "① s+l=12 and 4×s+7×l=66. Complete the remaining steps and check your answer.",
+        "solution": "① s+l=12 and 4×s+7×l=66. ② Subtract 4 times the first equation to get 3×l=18, so l=6,s=6; check 24+42=66.",
+        "trap": "The average number of pencils is not a box size."
+      },
+      {
+        "level": 3,
+        "q": "A jar contains only 5-cent and 12-cent tokens, exactly 20 tokens worth 170 cents. Is this possible?",
+        "hint": "The integer requirement matters.",
+        "bigHint": "① Let x be the number of 12-cent tokens. Then 5 × (20-x)+12×x=170. Complete the remaining steps and check your answer.",
+        "solution": "① Let x be the number of 12-cent tokens. Then 5 × (20-x)+12×x=170. ② 7×x=70 gives x=10, so this is possible with 10 tokens of each kind.",
+        "trap": "The equation's solution must also be a nonnegative integer."
+      },
+      {
+        "level": 3,
+        "q": "Sam buys 2 apples and 3 pears for $3.80. Alex buys 3 apples and 2 pears for $3.70. Each type has one fixed price. How much do 1 apple and 1 pear cost together?",
+        "hint": "Add the two purchases.",
+        "bigHint": "Add the two purchases. Together they buy 5 apples and 5 pears for $7.50.",
+        "solution": "Together they buy 5 apples and 5 pears for $7.50. One apple and one pear therefore cost 7.50÷5=$1.50 together.",
+        "trap": "Separate individual prices are not needed."
+      }
+    ]
+  },
+  "3.4": {
+    "goal": "Handle strict bounds, inequality reversal with negative factors, and integer counts.",
+    "examples": [
+      {
+        "q": "How many positive integers satisfy 3×x+2<20?",
+        "hint": "Solve the strict inequality first.",
+        "solution": "① 3×x<18, so x<6. ② The positive integers are 1 through 5: 5 values.",
+        "trap": "x=6 is excluded."
+      },
+      {
+        "q": "Find all real numbers x satisfying −2 × x+5≥13.",
+        "hint": "Reverse the inequality when dividing by a negative number.",
+        "solution": "① -2×x≥8. ② Dividing by -2 gives x≤-4.",
+        "trap": "The inequality sign must reverse."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Find the greatest integer x with 4×x≤27.",
+        "hint": "Find the real-number bound, then choose an integer.",
+        "bigHint": "① x≤27/4=6.75. Complete the remaining steps and check your answer.",
+        "solution": "① x≤27/4=6.75. ② The greatest integer is 6.",
+        "trap": "Do not round to 7."
+      },
+      {
+        "level": 1,
+        "q": "Find the positive integers satisfying 2<x≤6.",
+        "hint": "Check each endpoint separately.",
+        "bigHint": "① 2 is strictly excluded, while 6 is included. Complete the remaining steps and check your answer.",
+        "solution": "① 2 is strictly excluded, while 6 is included. ② The answers are 3,4,5,6.",
+        "trap": "The endpoints have different inclusion rules."
+      },
+      {
+        "level": 1,
+        "q": "List all nonnegative integers n satisfying n<4.",
+        "hint": "Nonnegative includes zero.",
+        "bigHint": "Nonnegative includes zero. The nonnegative integers less than 4 are 0,1,2,3..",
+        "solution": "The nonnegative integers less than 4 are 0,1,2,3.",
+        "trap": "The strict upper bound excludes 4."
+      },
+      {
+        "level": 2,
+        "q": "A trip costs $7 plus $4 per stop. A budget is $30. Find the maximum whole number of stops.",
+        "hint": "A budget means the cost cannot exceed the limit.",
+        "bigHint": "① 7+4×n≤30, so n≤23/4=5.75. Complete the remaining steps and check your answer.",
+        "solution": "① 7+4×n≤30, so n≤23/4=5.75. ② The maximum is 5 stops, costing 27; 6 stops cost 31 and exceed the budget.",
+        "trap": "Round down to a whole number."
+      },
+      {
+        "level": 2,
+        "q": "Find all integers x with -3<2×x+1≤7.",
+        "hint": "Subtract from all three parts, then divide.",
+        "bigHint": "① -4<2×x≤6, so -2<x≤3. Complete the remaining steps and check your answer.",
+        "solution": "① -4<2×x≤6, so -2<x≤3. ② The integers are -1,0,1,2,3.",
+        "trap": "The lower bound -2 is excluded."
+      },
+      {
+        "level": 2,
+        "q": "How many integers x satisfy x²<10?",
+        "hint": "Find the largest allowed absolute value.",
+        "bigHint": "Find the largest allowed absolute value. Since 3²=9<10 but 4²=16>10, the allowed integers are −3,−2,−1,0,1,2,3.",
+        "solution": "Since 3²=9<10 but 4²=16>10, the allowed integers are −3,−2,−1,0,1,2,3. There are 7.",
+        "trap": "Negative integers can have small positive squares too."
+      },
+      {
+        "level": 3,
+        "q": "A rectangle has integer side lengths x and x+3 and perimeter less than 30. What is its greatest possible area?",
+        "hint": "First bound the positive integer x.",
+        "bigHint": "① 2×x+2 × (x+3)<30, so x<6 and hence x≤5. Complete the remaining steps and check your answer.",
+        "solution": "① 2×x+2 × (x+3)<30, so x<6 and hence x≤5. ② x(x+3) increases for positive x, so the greatest area is 5×8=40.",
+        "trap": "The strict bound excludes x=6."
+      },
+      {
+        "level": 3,
+        "q": "Find all integers x satisfying 3-2×x<9 and 4×x+1≤17.",
+        "hint": "Solve separately, then take the intersection.",
+        "bigHint": "① The first inequality gives x>-3 and the second gives x≤4. Complete the remaining steps and check your answer.",
+        "solution": "① The first inequality gives x>-3 and the second gives x≤4. ② The integers are -2,-1,0,1,2,3,4.",
+        "trap": "Reverse the sign when dividing by a negative number, and require both conditions."
+      },
+      {
+        "level": 3,
+        "q": "Find all integers x whose distance from 2 on the number line is less than 3 and that also satisfy x≥1.",
+        "hint": "First find the open interval centered at 2.",
+        "bigHint": "First find the open interval centered at 2. Distance less than 3 gives −1<x<5.",
+        "solution": "Distance less than 3 gives −1<x<5. Combining with x≥1 leaves the integers 1,2,3,4.",
+        "trap": "Distance exactly 3 is excluded."
+      }
+    ]
+  },
+  "3.5": {
+    "goal": "Find roots by factoring, then apply positive-integer or geometric restrictions.",
+    "examples": [
+      {
+        "q": "Find all real numbers x satisfying x²−5 × x+6=0 and x>2.",
+        "hint": "Find two numbers with sum -5 and product 6.",
+        "solution": "① Factor as (x-2)(x-3)=0, giving roots 2 and 3. ② The condition x>2 excludes 2, leaving x=3; substitution checks.",
+        "trap": "If a product is 0, either factor may be 0."
+      },
+      {
+        "q": "A rectangle has area 48 and length 2 more than width. Find its perimeter.",
+        "hint": "Let the width be x.",
+        "solution": "① x(x+2)=48, so (x+8)(x-6)=0. ② The width is 6 and length 8; discard the negative root. The perimeter is 28.",
+        "trap": "Geometric side lengths must be positive."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Find all real solutions x to x²=7 × x.",
+        "hint": "Move everything to one side, then factor out the common factor.",
+        "bigHint": "① x(x-7)=0. Complete the remaining steps and check your answer.",
+        "solution": "① x(x-7)=0. ② x=0 or 7.",
+        "trap": "Dividing by x directly loses the solution 0."
+      },
+      {
+        "level": 1,
+        "q": "Find all real roots of (x−2)²=9, then find the sum of only the positive roots.",
+        "hint": "Take both square roots, then select the positive roots.",
+        "bigHint": "x-2=3 or x-2=-3. Solve each equation for x, then include only roots greater than 0 in the final sum.",
+        "solution": "① x-2=±3 gives all roots x=5 and x=-1. ② Only 5 is positive, so the sum of the positive roots is 5.",
+        "trap": "Do not omit the negative square root or include a negative root in the positive-root sum."
+      },
+      {
+        "level": 1,
+        "q": "Find all real numbers x such that (x+4) × (x−1)=0.",
+        "hint": "At least one factor must equal zero.",
+        "bigHint": "At least one factor must equal zero. Either x+4=0 or x−1=0, giving x=−4 or x=1..",
+        "solution": "Either x+4=0 or x−1=0, giving x=−4 or x=1.",
+        "trap": "Either factor can be zero."
+      },
+      {
+        "level": 2,
+        "q": "Find positive integer n with n²+n=72.",
+        "hint": "Look for consecutive factors.",
+        "bigHint": "① n²+n-72=(n+9)(n-8)=0. Complete the remaining steps and check your answer.",
+        "solution": "① n²+n-72=(n+9)(n-8)=0. ② The roots are 8 and -9; the positive integer solution is n=8.",
+        "trap": "The problem's restriction excludes the negative root."
+      },
+      {
+        "level": 2,
+        "q": "Real numbers x and y satisfy x+y=9 and x × y=20. Find the two numbers; either order is allowed.",
+        "hint": "The two numbers are roots of the same quadratic.",
+        "bigHint": "① t²-9×t+20=(t-4)(t-5). Complete the remaining steps and check your answer.",
+        "solution": "① t²-9×t+20=(t-4)(t-5). ② The numbers are 4 and 5, in either order.",
+        "trap": "Do not guess a pair using the sum alone."
+      },
+      {
+        "level": 2,
+        "q": "A positive integer is 12 less than its square. Find the integer.",
+        "hint": "Write n²−n=12.",
+        "bigHint": "Write n²−n=12. Factoring gives n²−n−12=(n−4) × (n+3)=0.",
+        "solution": "Factoring gives n²−n−12=(n−4) × (n+3)=0. The roots are 4 and −3. Only 4 is positive.",
+        "trap": "Discard the negative root only after considering it."
+      },
+      {
+        "level": 3,
+        "q": "Find all ordered integer pairs (x,y) such that x+y=10 and x × y=21.",
+        "hint": "Find the roots, then form the ordered pairs.",
+        "bigHint": "① t²-10×t+21=(t-3)(t-7). Complete the remaining steps and check your answer.",
+        "solution": "① t²-10×t+21=(t-3)(t-7). ② The ordered pairs are (3,7),(7,3).",
+        "trap": "List both orders for ordered pairs."
+      },
+      {
+        "level": 3,
+        "q": "A positive integer n makes n²+6×n+9 a square. Find all such n and explain.",
+        "hint": "Recognize the perfect square first.",
+        "bigHint": "① n²+6×n+9=(n+3)². Complete the remaining steps and check your answer.",
+        "solution": "① n²+6×n+9=(n+3)². ② Every positive integer n works; the answer is not a finite list.",
+        "trap": "Do not mistake an identity for an equation with finitely many roots."
+      },
+      {
+        "level": 3,
+        "q": "A rectangle has positive integer side lengths and area 24 square cm. Its perimeter is 20 cm. Find its side lengths.",
+        "hint": "The side lengths have sum 10 and product 24.",
+        "bigHint": "The side lengths have sum 10 and product 24. Positive factor pairs of 24 are (1,24),(2,12),(3,8),(4,6).",
+        "solution": "Positive factor pairs of 24 are (1,24),(2,12),(3,8),(4,6). Only 4+6=10. The side lengths are 4 cm and 6 cm.",
+        "trap": "A perimeter of 20 means the adjacent sides sum to 10."
+      }
+    ]
+  },
+  "3.6": {
+    "goal": "Connect function rules, coordinate differences, and composition order, and check whether inputs exist for a given output.",
+    "examples": [
+      {
+        "q": "For every real input x, f(x)=2 × x−3. Find f(f(4)).",
+        "hint": "Work from the inside outward.",
+        "solution": "① First evaluate the inner function: f(4)=2×4-3=5. ② Use 5 as the outer input: f(5)=2×5-3=7.",
+        "trap": "Composition does not mean f(4)²."
+      },
+      {
+        "q": "A line passes through (1,5) and (4,11). Find its y-value at x=7.",
+        "hint": "Find the increase per unit first.",
+        "solution": "① The slope is (11-5)/(4-1)=2, so the rule is y=2×x+3. ② x=7 gives 17.",
+        "trap": "Keep corresponding horizontal and vertical changes aligned."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "For every real input x, f(x)=3 × x+1. Find the input x for which f(x)=16.",
+        "hint": "Work backward to find the input.",
+        "bigHint": "① Substitute the target output 16 to get 3×x+1=16. Complete the remaining steps and check your answer.",
+        "solution": "① Substitute the target output 16 to get 3×x+1=16. ② Subtract 1, then divide by 3 to get x=5; check f(5)=16.",
+        "trap": "16 is the output, not the input."
+      },
+      {
+        "level": 1,
+        "q": "Reflect point (-3,4) across the y-axis, then across the x-axis. Find the result.",
+        "hint": "Change the sign of one coordinate at a time.",
+        "bigHint": "① Reflection across the y-axis gives (3,4). Complete the remaining steps and check your answer.",
+        "solution": "① Reflection across the y-axis gives (3,4). ② Reflection across the x-axis then gives (3,-4).",
+        "trap": "The coordinate that changes differs from the name of the reflection axis."
+      },
+      {
+        "level": 1,
+        "q": "For every real x, f(x)=5−2 × x. Find f(0) and f(3).",
+        "hint": "Substitute each input separately.",
+        "bigHint": "Substitute each input separately. Substitution gives f(0)=5−0=5 and f(3)=5−6=−1..",
+        "solution": "Substitution gives f(0)=5−0=5 and f(3)=5−6=−1.",
+        "trap": "Outputs can be negative."
+      },
+      {
+        "level": 2,
+        "q": "f(x)=x²-1. Find all integer inputs with output 8.",
+        "hint": "The output equation may have two roots.",
+        "bigHint": "① x²-1=8, so x²=9. Complete the remaining steps and check your answer.",
+        "solution": "① x²-1=8, so x²=9. ② x=3 or -3.",
+        "trap": "A function need not have a unique input for each output."
+      },
+      {
+        "level": 2,
+        "q": "A horizontal line through (2,-3) meets the y-axis. Find the meeting point and its distance from the origin.",
+        "hint": "A horizontal line keeps y unchanged.",
+        "bigHint": "① At the y-axis, x=0, so the point is (0,-3). Complete the remaining steps and check your answer.",
+        "solution": "① At the y-axis, x=0, so the point is (0,-3). ② Its distance from the origin is the absolute value of -3, which is 3.",
+        "trap": "Distance is nonnegative."
+      },
+      {
+        "level": 2,
+        "q": "A point starts at (−2,1). Move it 5 units right and then 4 units down. What are its final coordinates?",
+        "hint": "Horizontal movement changes x; vertical movement changes y.",
+        "bigHint": "Horizontal movement changes x; vertical movement changes y. The new x-coordinate is −2+5=3, and the new y-coordinate is 1−4=−3.",
+        "solution": "The new x-coordinate is −2+5=3, and the new y-coordinate is 1−4=−3. The final point is (3,−3).",
+        "trap": "Right and down affect different coordinates."
+      },
+      {
+        "level": 3,
+        "q": "f(x)=2×x+1 and g(x)=x-3. Find all real x with f(g(x))=g(f(x)).",
+        "hint": "Expand each composition in the correct order.",
+        "bigHint": "① f(g(x))=2×x-5, while g(f(x))=2×x-2. Complete the remaining steps and check your answer.",
+        "solution": "① f(g(x))=2×x-5, while g(f(x))=2×x-2. ② Equality would require -5=-2, which is impossible, so there is no solution.",
+        "trap": "Function composition is generally not commutative."
+      },
+      {
+        "level": 3,
+        "q": "For a real number a, points A=(a,2) and B=(5,2) are 7 units apart. Find all possible a, then identify those that put A to the left of the y-axis.",
+        "hint": "Distance is an absolute value.",
+        "bigHint": "① The absolute value of a-5 equals 7, so a=12 or -2. Complete the remaining steps and check your answer.",
+        "solution": "① The absolute value of a-5 equals 7, so a=12 or -2. ② Being left of the y-axis requires a<0, leaving only a=-2.",
+        "trap": "Solving only a-5=7 misses the other side."
+      },
+      {
+        "level": 3,
+        "q": "For real inputs, f(x)=x+2 and g(x)=3 × x. Find all real x for which f(g(x))=g(f(x))−4.",
+        "hint": "Evaluate the two compositions before comparing.",
+        "bigHint": "Evaluate the two compositions before comparing. The left side is 3 × x+2.",
+        "solution": "The left side is 3 × x+2. The right side is 3 × (x+2)−4=3 × x+2. They agree for every real x, so every real input works.",
+        "trap": "An identity can have infinitely many solutions."
+      }
+    ]
+  }
+}

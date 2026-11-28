@@ -1,0 +1,1475 @@
+{
+  "lessons": {
+    "6.1": {
+      "id": "6.1",
+      "title": "Basic probability",
+      "coverage": "Favorable / total outcomes",
+      "learningTarget": "For equally likely outcomes, probability = favorable outcomes / total outcomes. Build the sample space deliberately: two distinct dice have 36 ordered outcomes, not 21. The probability must be between 0 and 1. Odds against an event compare unfavorable:favorable; they are not probability.",
+      "why": "In an equally likely finite sample space, probability is the proportion of outcomes that satisfy the condition.",
+      "recognitionCue": "Dice, spinners, marbles and equally likely choices.",
+      "examples": [
+        {
+          "q": "Example 1. A fair six-sided die numbered 1 through 6 is rolled. What is the probability the result is even?",
+          "sol": "3 favorable faces 2,4,6 out of 6 →1/2."
+        },
+        {
+          "q": "Example 2. Two fair six-sided dice numbered 1 through 6 are rolled independently. What is the probability their sum is 7?",
+          "sol": "Six ordered pairs out of 36 →1/6."
+        },
+        {
+          "q": "Example 3. A fair six-sided die numbered 1 through 6 is rolled. What are the odds against rolling a 3?",
+          "sol": "Five unfavorable faces to one favorable: 5:1; probability of 3 is 1/6."
+        }
+      ],
+      "practice": {
+        "easy": "A marble is drawn uniformly at random from a bag containing exactly 3 red and 2 blue marbles. What is the probability it is red?",
+        "medium": "Two fair six-sided dice, numbered 1 through 6, are rolled independently. What is the probability both results are even?",
+        "challenge": "Two fair six-sided dice, numbered 1 through 6, are rolled independently. What is the probability their product is odd?"
+      },
+      "answers": {
+        "easy": "3/5.",
+        "medium": "3×3=9 of 36 →1/4.",
+        "challenge": "Both dice odd: 3×3=9/36=1/4."
+      },
+      "commonMistake": "“Odds against 5:1” means five failures to one success, not probability 5/6 of success."
+    },
+    "6.2": {
+      "id": "6.2",
+      "title": "Dependent and independent events",
+      "coverage": "Replacement and non-replacement",
+      "learningTarget": "For a sequence of events, multiply the probability of the first event by the probability of the second given the first. Independent events leave one another’s probabilities unchanged. Uniform draws with replacement and remixing are independent if nothing else changes the bag. Without replacement, update the remaining counts. If either order is allowed, add red-then-blue and blue-then-red.",
+      "why": "For sequences, P(A then B)=P(A)×P(B given A). Independence is a special case in which P(B given A)=P(B).",
+      "recognitionCue": "Several draws, “with replacement,” or “in any order.”",
+      "examples": [
+        {
+          "q": "Example 1. A bag has 3 red and 2 blue counters. Two are drawn uniformly, one at a time, without replacement. What is the probability both are red?",
+          "sol": "(3/5)×(2/4)=3/10."
+        },
+        {
+          "q": "Example 2. A bag has 3 red and 2 blue counters. Two are drawn uniformly, one at a time, without replacement. What is the probability one is red and one blue, in either order?",
+          "sol": "(3/5)(2/4)+(2/5)(3/4)=3/10+3/10=3/5."
+        },
+        {
+          "q": "Example 3. A bag has 3 red and 2 blue counters. Two draws are made uniformly with replacement, mixing the bag after replacement. What is the probability both are red?",
+          "sol": "(3/5)²=9/25."
+        }
+      ],
+      "practice": {
+        "easy": "A fair coin is tossed twice independently. What is the probability both tosses show heads?",
+        "medium": "A bag contains exactly 4 red marbles and 1 blue marble. Two marbles are drawn uniformly, one at a time, without replacement. What is the probability both are red?",
+        "challenge": "A bag contains exactly 3 red and 2 blue marbles. Two are drawn uniformly, one at a time, without replacement. What is the probability the colors differ, in either order?"
+      },
+      "answers": {
+        "easy": "1/2×1/2=1/4.",
+        "medium": "4/5×3/4=3/5.",
+        "challenge": "3/5×2/4+2/5×3/4=3/5."
+      },
+      "commonMistake": "Without replacement, never reuse the original denominator on the second draw."
+    },
+    "6.3": {
+      "id": "6.3",
+      "title": "At least one / exactly one",
+      "coverage": "Complements; case splits",
+      "learningTarget": "For \"at least one,\" subtract the probability of no successes from 1. For \"exactly one,\" count each possible success position. With n independent trials each having success probability p, this is n×p×(1−p)^(n−1), where n is a positive integer and 0≤p≤1. For exactly two successes, choose their two positions first, then multiply the success and failure probabilities.",
+      "why": "Exactly-one events are disjoint position cases; at-least-one is the complement of none. The binomial coefficient counts possible success positions.",
+      "recognitionCue": "The words “at least,” “exactly,” and “none.”",
+      "examples": [
+        {
+          "q": "Example 1. A fair coin is tossed three times independently. What is the probability of at least one head?",
+          "sol": "1−P(all tails)=1−1/8=7/8."
+        },
+        {
+          "q": "Example 2. A fair coin is tossed three times independently. What is the probability of exactly one head?",
+          "sol": "C(3,1)(1/2)^3=3/8."
+        },
+        {
+          "q": "Example 3. A fair six-sided die numbered 1 through 6 is rolled four times independently. What is the probability of exactly one 6?",
+          "sol": "C(4,1)(1/6)(5/6)^3=4×125/1296=125/324."
+        }
+      ],
+      "practice": {
+        "easy": "A fair coin is tossed twice independently. What is the probability of exactly one head?",
+        "medium": "A fair six-sided die numbered 1 through 6 is rolled three times independently. What is the probability no roll shows 6?",
+        "challenge": "A player plays three independent games, winning each with probability 1/3. What is the probability of exactly two wins?"
+      },
+      "answers": {
+        "easy": "HT,TH are 2 of 4: 1/2.",
+        "medium": "(5/6)^3=125/216.",
+        "challenge": "C(3,2)(1/3)²(2/3)=2/9."
+      },
+      "commonMistake": "At least one and exactly one are very different events."
+    },
+    "6.4": {
+      "id": "6.4",
+      "title": "Geometric and conditional probability",
+      "coverage": "Areas; restricted sample spaces",
+      "learningTarget": "Geometric probability is favorable area divided by total area when a point is chosen uniformly over a region. Conditional probability restricts the universe: P(A|B)=P(A∩B)/P(B) when P(B)>0. First decide what outcomes remain possible AFTER the given information.",
+      "why": "Uniform geometric selection makes likelihood proportional to area; conditioning changes the sample space to B only.",
+      "recognitionCue": "“Given that,” uniformly selected area, shaded probability.",
+      "examples": [
+        {
+          "q": "Example 1. A point is chosen uniformly over a 10-by-6 rectangle. A 3-by-4 subrectangle lies entirely inside it. What is the probability the point lies in the subrectangle?",
+          "sol": "Favorable area 12, total 60 →1/5."
+        },
+        {
+          "q": "Example 2. A fair six-sided die numbered 1 through 6 is rolled. Given that the result is even, what is the probability it is greater than 3?",
+          "sol": "Even outcomes {2,4,6}; favorable {4,6}: 2/3."
+        },
+        {
+          "q": "Example 3. A fair coin is tossed twice independently. Given that at least one toss shows heads, what is the probability both show heads?",
+          "sol": "Allowed HH,HT,TH; only HH favorable →1/3."
+        }
+      ],
+      "practice": {
+        "easy": "A point is chosen uniformly over the area of a square of side length 4. What is the probability it lies inside a concentric square of side length 2, with parallel sides?",
+        "medium": "A fair six-sided die numbered 1 through 6 is rolled. Given that the result is greater than 2, what is the probability it is even?",
+        "challenge": "Two fair six-sided dice numbered 1 through 6 are rolled independently. Given that their sum is 7, what is the probability at least one die shows 3?"
+      },
+      "answers": {
+        "easy": "4/16=1/4.",
+        "medium": "Allowed 3,4,5,6; even 4,6 →1/2.",
+        "challenge": "Six ordered pairs sum 7; (3,4),(4,3) favorable: 2/6=1/3."
+      },
+      "commonMistake": "Conditional questions use a new denominator; never divide by all original outcomes after conditioning."
+    },
+    "7.1": {
+      "id": "7.1",
+      "title": "Arithmetic and geometric sequences",
+      "coverage": "Differences; ratios; nth term",
+      "learningTarget": "An arithmetic sequence adds a constant difference d. Its nth term is aₙ=a₁+(n−1)×d. A geometric sequence multiplies by a constant ratio r. Its nth term is aₙ=a₁×r^(n−1). Here a₁ is the first term and n is a positive integer. Count gaps: term 10 is nine steps after term 1.",
+      "why": "Each transition contributes one common difference or one ratio factor, and there are n−1 transitions between term 1 and term n.",
+      "recognitionCue": "“nth term,” repeated multiplication, and stepping backward.",
+      "examples": [
+        {
+          "q": "Example 1. An arithmetic sequence begins 100, 93, 86. Find its tenth term.",
+          "sol": "Common difference −7, so a₁₀=100−9×7=37."
+        },
+        {
+          "q": "Example 2. A geometric sequence begins 3, 6, 12. Find its seventh term.",
+          "sol": "Common ratio 2, so 3×2^6=192."
+        },
+        {
+          "q": "Example 3. An arithmetic sequence has first term 8 and fifth term 20. What is its common difference?",
+          "sol": "Four gaps carry total 12, so d=3."
+        }
+      ],
+      "practice": {
+        "easy": "An arithmetic sequence begins 2, 5, 8. What is its eighth term?",
+        "medium": "A geometric sequence begins 5, 15, 45. What is its fifth term?",
+        "challenge": "In an arithmetic sequence, the fourth term is 17 and the tenth is 41. What is the first term?"
+      },
+      "answers": {
+        "easy": "2+7×3=23.",
+        "medium": "5×3^4=405.",
+        "challenge": "Six gaps give d=(41−17)/6=4; a₁=17−3×4=5."
+      },
+      "commonMistake": "Use addition for arithmetic sequences, multiplication for geometric sequences."
+    },
+    "7.2": {
+      "id": "7.2",
+      "title": "Summation tricks",
+      "coverage": "Pairing; triangular numbers",
+      "learningTarget": "For a positive integer n, pair first with last to obtain 1+2+...+n=n×(n+1)/2. For any arithmetic sequence, sum=number of terms × (first term+last term)/2. The nth triangular number is the sum 1 through n. For repeating signs, group complete blocks and check whether any terms remain.",
+      "why": "Pairing front and back produces equal sums; if there are n terms, average term=(first+last)/2.",
+      "recognitionCue": "Long consecutive sums and regularly spaced lists.",
+      "examples": [
+        {
+          "q": "Example 1. Find the sum of all integers from 1 through 100, including both endpoints.",
+          "sol": "100×101/2=5050."
+        },
+        {
+          "q": "Example 2. Find 5+8+11+...+35, where the terms increase by 3.",
+          "sol": "There are (35−5)/3+1=11 terms; 11×(5+35)/2=220."
+        },
+        {
+          "q": "Example 3. Compute 1+2−3+4+5−6+7+8−9 by grouping terms.",
+          "sol": "Group (1+2−3)+(4+5−6)+(7+8−9)=0+3+6=9."
+        }
+      ],
+      "practice": {
+        "easy": "Find the sum of all integers from 1 through 20, including both endpoints.",
+        "medium": "Find 7+10+13+...+34, where each term is 3 more than the previous term.",
+        "challenge": "Find the sum of all odd integers from 1 through 39, including both endpoints."
+      },
+      "answers": {
+        "easy": "20×21/2=210.",
+        "medium": "10 terms; 10×(7+34)/2=205.",
+        "challenge": "20 odd numbers; sum first 20 odd numbers =20²=400."
+      },
+      "commonMistake": "The number of terms is (last−first)/step+1, not just the number of gaps."
+    },
+    "7.3": {
+      "id": "7.3",
+      "title": "Cyclic patterns",
+      "coverage": "Periodicity and repeating digits",
+      "learningTarget": "If a process repeats every k steps, compute the requested index modulo k. List a complete cycle and identify whether a remainder of 0 means the last cycle position. For calendar questions, use mod 7; for clocks, use mod 12 or 24; for digits use the actual cycle length.",
+      "why": "Repeating states form equivalence classes by index mod period: positions separated by whole periods show the same state.",
+      "recognitionCue": "Cycles, weekdays, digital patterns, and clock arithmetic.",
+      "examples": [
+        {
+          "q": "Example 1. The block ABCD repeats, beginning with A at position 1. What is the letter at position 103?",
+          "sol": "103 mod 4=3 →C."
+        },
+        {
+          "q": "Example 2. What weekday is 100 days after a Monday? The next day is Tuesday, one day after.",
+          "sol": "100 mod 7=2 →Wednesday."
+        },
+        {
+          "q": "Example 3. What is the ones digit of 4^2027?",
+          "sol": "4,6 repeats; odd exponent means 4."
+        }
+      ],
+      "practice": {
+        "easy": "The three-letter block RBG repeats, beginning with R at position 1. Which letter is at position 14?",
+        "medium": "A 12-hour clock shows 9 o’clock. What time will it show 50 hours later? No AM/PM label is required.",
+        "challenge": "A robot faces north, east, south, west in a repeating cycle, facing north at step 1. Which direction does it face at step 2026?"
+      },
+      "answers": {
+        "easy": "14 mod3=2 →B.",
+        "medium": "50 mod12=2; 11 o’clock.",
+        "challenge": "2026 mod4=2 →E."
+      },
+      "commonMistake": "Check whether the starting state is at step 0 or step 1 before applying modulo."
+    },
+    "7.4": {
+      "id": "7.4",
+      "title": "Recursive and visual patterns",
+      "coverage": "Fibonacci-type and growing figures",
+      "learningTarget": "A recursive rule gives each term from earlier terms. Write enough terms to spot changes, but never extrapolate an unproven pattern. For visual figures, count additions between stages, derive a formula, then test it on small stages. Fibonacci-type rules add the two preceding terms.",
+      "why": "A recurrence defines local changes; a closed formula is valuable only if checked against the initial conditions.",
+      "recognitionCue": "Growing figures and sequences defined in words.",
+      "examples": [
+        {
+          "q": "Example 1. A sequence starts 1, 1. Each later term is the sum of the previous two. What is the seventh term?",
+          "sol": "Terms 1,1,2,3,5,8,13; seventh 13."
+        },
+        {
+          "q": "Example 2. A straight row contains n unit squares, where n is a positive integer. Adjacent squares share a full side. Using one matchstick per unit edge and counting shared edges once, how many matchsticks are used?",
+          "sol": "First square 4 sticks; each next shares one edge, adding 3. Total 4+3 × (n−1)=3 × n+1."
+        },
+        {
+          "q": "Example 3. A sequence has first term 2. To obtain each next term, double the previous term and add 1. What is its fourth term?",
+          "sol": "2→5→11→23."
+        }
+      ],
+      "practice": {
+        "easy": "A sequence begins 1, 2. Each later term is the sum of the previous two terms. What is the fifth term?",
+        "medium": "Eight unit squares form a straight row, sharing full sides. Each unit edge uses one matchstick, including shared interior edges only once. How many sticks are used?",
+        "challenge": "A sequence has first term a₁=3. For every integer n≥2, aₙ=2×aₙ₋₁−1. Find a₅."
+      },
+      "answers": {
+        "easy": "8, sum previous two.",
+        "medium": "3×8+1=25.",
+        "challenge": "3→5→9→17→33."
+      },
+      "commonMistake": "Some sequences fit many possible rules; use the explicitly stated recurrence."
+    },
+    "8.1": {
+      "id": "8.1",
+      "title": "Speed, distance, time",
+      "coverage": "Relative speed; meeting",
+      "learningTarget": "Distance=rate×time. For two objects moving toward each other, closing rate is sum of speeds; same direction, relative speed is difference. Convert units consistently. For travel involving several legs, average speed is TOTAL distance divided by TOTAL time—not the average of listed speeds.",
+      "why": "Each traveler covers speed×time; when moving toward one another their distances add to the initial gap.",
+      "recognitionCue": "Meeting, chase, and round-trip questions.",
+      "examples": [
+        {
+          "q": "Example 1. Two cyclists start at the same time, 75 miles apart, and ride directly toward each other at constant speeds of 10 and 15 miles per hour. When do they meet?",
+          "sol": "Closing speed 25 mph; time 75/25=3 hours."
+        },
+        {
+          "q": "Example 2. A runner at a constant 8 miles per hour chases a walker at a constant 5 miles per hour along the same straight route. At the start of the chase, the walker is 12 miles ahead. When does the runner catch the walker?",
+          "sol": "Relative speed 3 mph; 12/3=4 hours."
+        },
+        {
+          "q": "Example 3. A driver travels 60 miles at a constant 30 miles per hour, then another 60 miles at 60 miles per hour, without stopping. What is the average speed over the whole trip?",
+          "sol": "Total 120 miles, times 2+1=3 h, average 40 mph."
+        }
+      ],
+      "practice": {
+        "easy": "A traveler moves 90 miles at a constant 45 miles per hour without stopping. How long does the trip take?",
+        "medium": "Two cars start at the same time 180 miles apart and drive directly toward each other at constant speeds of 40 and 50 miles per hour. After how many hours do they meet?",
+        "challenge": "A traveler goes 100 miles at 50 miles per hour, then returns 100 miles at 25 miles per hour, without stops. What is the average speed for the whole trip?"
+      },
+      "answers": {
+        "easy": "2 hours.",
+        "medium": "180/(40+50)=2 hours.",
+        "challenge": "Time 2+4=6 hours; 200/6=33⅓ mph."
+      },
+      "commonMistake": "Average speed is not the arithmetic mean of two rates unless the time intervals are equal."
+    },
+    "8.2": {
+      "id": "8.2",
+      "title": "Work and productivity",
+      "coverage": "Combined rates",
+      "learningTarget": "Convert productivity to “jobs per unit time.” If A finishes in a hours, A works at 1/a job per hour. Add rates for workers operating simultaneously. If one worker joins or leaves, split time into phases. Ensure tasks are genuinely additive before combining rates.",
+      "why": "Work completed over time t is rate×t; combined independent contributions add to 1 complete job.",
+      "recognitionCue": "Two workers, filling/draining, shared productivity.",
+      "examples": [
+        {
+          "q": "Example 1. A can paint a room alone in 4 hours, and B can paint it alone in 6 hours. They start together, work at constant rates, and their work adds without interference. How long until the room is painted?",
+          "sol": "Combined rate 1/4+1/6=5/12 job/h; time 12/5=2.4 h."
+        },
+        {
+          "q": "Example 2. A pipe fills an empty tank in 3 hours, and a drain empties a full tank in 6 hours, at constant rates. Starting empty, both operate. How long until the tank is full?",
+          "sol": "Net rate 1/3−1/6=1/6 tank/h; 6 h to fill."
+        },
+        {
+          "q": "Example 3. Two machines each make 15 parts per hour at constant rates. Both operate for 3 hours without stopping. How many parts do they make in total?",
+          "sol": "Rate 30 parts/h; output 90 parts."
+        }
+      ],
+      "practice": {
+        "easy": "A machine produces 12 widgets per hour at a constant rate. How many does it produce in 5 hours with no stops?",
+        "medium": "Workers A and B can finish the same job alone in 5 hours and 10 hours, respectively. They work together from the start at constant rates that add. How long does the job take?",
+        "challenge": "A pump fills an empty tank in 4 hours and a drain empties a full tank in 8 hours, both at constant rates. Starting empty, both operate for 2 hours. What fraction of the tank is full?"
+      },
+      "answers": {
+        "easy": "60 widgets.",
+        "medium": "Rate 1/5+1/10=3/10, time 10/3 h.",
+        "challenge": "Net 1/4−1/8=1/8 per h; after 2 h tank 1/4 full."
+      },
+      "commonMistake": "Adding times (4+6) does not give combined completion time; add rates."
+    },
+    "8.3": {
+      "id": "8.3",
+      "title": "Ages, money, schedules",
+      "coverage": "Modeling with equations",
+      "learningTarget": "Choose a variable tied to what the question requests. For ages use a common timeline: everyone ages by the same number of years. For money track purchase counts×unit price. For schedules convert to minutes and handle crossing noon or midnight before subtracting.",
+      "why": "Equation modeling works because the story describes conservation of people, money, or elapsed time, and consistent units preserve equality.",
+      "recognitionCue": "Money, ages, elapsed time, practical scheduling.",
+      "examples": [
+        {
+          "q": "Example 1. Amy is twice as old as Ben now. In 5 years, their ages will sum to 43. How old is each person now?",
+          "sol": "Let Ben=x, Amy=2 × x; after 5 sum 3 × x+10=43, x=11, Amy=22."
+        },
+        {
+          "q": "Example 2. Three pencils and two pens cost $13 in total. Every pencil costs $1, and every pen has the same price. What is the price of one pen?",
+          "sol": "3+2 × p=13 → p=$5."
+        },
+        {
+          "q": "Example 3. A movie starts at 10:45 AM and lasts 2 hours 35 minutes. On the same day, what time does it end?",
+          "sol": "10:45+2:35=1:20 PM."
+        }
+      ],
+      "practice": {
+        "easy": "Sam is 4 years older than Mia, who is 12 years old. How old is Sam?",
+        "medium": "Two tickets cost $17 in total. One costs $2 more than the other. What is each price?",
+        "challenge": "A parent is three times as old as their child now. In 12 years, the parent will be twice the child’s age then. How old is the child now?"
+      },
+      "answers": {
+        "easy": "16.",
+        "medium": "x+(x+2)=17 → x=$7.50 and $9.50.",
+        "challenge": "3 × x+12=2 × (x+12) → x=12."
+      },
+      "commonMistake": "Ages do not preserve their ratio over time; both people add the same number of years."
+    },
+    "8.4": {
+      "id": "8.4",
+      "title": "Logic and data",
+      "coverage": "Tables; Venn diagrams; graphs",
+      "learningTarget": "Use Venn diagrams to separate “only A,” “only B,” “both,” and “neither.” For data, read the labels, units, scale, and whether each threshold is “at least.” For logic, write a small table of cases and eliminate contradictions instead of guessing.",
+      "why": "Two overlapping sets satisfy |A∪B|=|A|+|B|−|A∩B|. A data threshold may describe a cumulative count; exact range counts require subtraction.",
+      "recognitionCue": "Venn diagrams, threshold tables and deduction puzzles.",
+      "examples": [
+        {
+          "q": "Example 1. A class has 20 students. Of these, 12 like math, 9 like science, and 5 like both. How many like neither subject?",
+          "sol": "Union=12+9−5=16, so neither=4."
+        },
+        {
+          "q": "Example 2. Test scores are integers. Of the students, 13 scored at least 90 and 27 scored at least 85. How many scored from 85 through 89 inclusive?",
+          "sol": "27−13=14."
+        },
+        {
+          "q": "Example 3. Exactly one of A and B makes a true statement. A says, \"B is lying.\" B says, \"Both of us are lying.\" Who makes the true statement?",
+          "sol": "B cannot truthfully say both lie; B lies and A tells truth."
+        }
+      ],
+      "practice": {
+        "easy": "In a group, 10 people own bikes, 8 own scooters, and 4 own both. How many own at least one of a bike and a scooter?",
+        "medium": "In a group with integer test scores, 18 students scored at least 80 and 7 scored at least 90. How many scored from 80 through 89, including both endpoints?",
+        "challenge": "In a class of 30 students, 17 play chess, 16 play soccer, and 8 play both. How many play neither?"
+      },
+      "answers": {
+        "easy": "10+8−4=14.",
+        "medium": "18−7=11.",
+        "challenge": "Union=17+16−8=25; neither=5."
+      },
+      "commonMistake": "Cumulative data “at least 90” is included inside “at least 80”; do not add such counts."
+    },
+    "9.1": {
+      "id": "9.1",
+      "title": "Working backward",
+      "coverage": "Reverse operations",
+      "learningTarget": "For operations performed in sequence, undo them in REVERSE order with inverse operations. If you double then add 7, work backward by subtracting 7 then halving. Draw a reversible flowchart to avoid reversing in the wrong order.",
+      "why": "Each reversible function can be undone; the inverse of a composition reverses operation order.",
+      "recognitionCue": "“After these operations, the result is...”",
+      "examples": [
+        {
+          "q": "Example 1. A number n is multiplied by 3 and then increased by 8, giving 35. Find n.",
+          "sol": "35−8=27; divide by 3 gives n=9."
+        },
+        {
+          "q": "Example 2. A number is divided by 2 and then decreased by 6, giving 11. What was the starting number?",
+          "sol": "11+6=17; double =34."
+        },
+        {
+          "q": "Example 3. Mia spends one third of her money and has $40 left. How much did she have initially?",
+          "sol": "Remaining 2/3 of original=40, so original 40×3/2=$60."
+        }
+      ],
+      "practice": {
+        "easy": "A number is doubled, then increased by 5, giving 19. What was the number?",
+        "medium": "A number is increased by 4, then the result is tripled, giving 45. What was the number?",
+        "challenge": "A number is decreased by 25% of itself, then increased by 8, giving 38. What was the original number?"
+      },
+      "answers": {
+        "easy": "(19−5)/2=7.",
+        "medium": "45/3−4=11.",
+        "challenge": "38−8=30; 0.75 × x=30 → x=40."
+      },
+      "commonMistake": "Inverse operations must be undone from last to first, including parentheses."
+    },
+    "9.2": {
+      "id": "9.2",
+      "title": "Invariants and parity",
+      "coverage": "What remains unchanged",
+      "learningTarget": "An invariant is a property that stays unchanged under every legal move; parity and color classes are common invariants. If each move flips parity, parity after k moves depends on whether k is even/odd. Use invariants to prove impossibility, not merely to guess based on small examples.",
+      "why": "A legal move preserves an invariant when the before-and-after values are equal; then an impossible target with a different invariant can never occur.",
+      "recognitionCue": "Repeated moves, parity impossibility and tiling.",
+      "examples": [
+        {
+          "q": "Example 1. Squares on a number line are labeled with integers. A checker starts at square 2 and each move adds 2 to its position. Can it reach square 9?",
+          "sol": "Adding 2 preserves even parity; odd 9 is impossible."
+        },
+        {
+          "q": "Example 2. A light starts off and switches to the other state on every button press. Is it on or off after 101 presses?",
+          "sol": "Odd number of flips → on."
+        },
+        {
+          "q": "Example 3. A board displays 6 initially. Each move increases its displayed total by 4. Can it ever display 25? Explain.",
+          "sol": "Always 6 mod4 =2, while 25 mod4 =1; impossible."
+        }
+      ],
+      "practice": {
+        "easy": "Start at 12 and repeatedly add 6. Can any number reached be odd? Explain.",
+        "medium": "Start at 3. Each move adds exactly 5. Can 22 be reached after a nonnegative whole number of moves? Explain.",
+        "challenge": "Two integers have an even sum. Each move adds 1 to each integer. Can their sum ever become odd? Explain."
+      },
+      "answers": {
+        "easy": "No, even+even remains even.",
+        "medium": "22−3=19 not divisible by 5, so no.",
+        "challenge": "Each move increases sum by 2, so parity stays even; impossible."
+      },
+      "commonMistake": "A repeated observation is not a proof; state exactly why each legal move preserves the property."
+    },
+    "9.3": {
+      "id": "9.3",
+      "title": "Pigeonhole principle",
+      "coverage": "Guaranteed repetition",
+      "learningTarget": "Pigeonhole principle: if more objects than boxes are assigned to boxes, at least one box has multiple objects. To GUARANTEE at least k objects in one box among n boxes, worst case allows k−1 per box; then need n(k−1)+1 objects. Define the boxes explicitly.",
+      "why": "If every box held at most k−1 objects, total could not exceed n(k−1); one more object forces a box with k.",
+      "recognitionCue": "“Must,” “guaranteed,” and worst-case draws.",
+      "examples": [
+        {
+          "q": "Example 1. Among 13 people, must at least two have birthdays in the same calendar month? Explain.",
+          "sol": "At least two share a month."
+        },
+        {
+          "q": "Example 2. A drawer contains socks in exactly 3 colors, with at least 4 socks of each color. Draw without replacement without looking. What is the fewest draws guaranteeing 4 socks of one color?",
+          "sol": "Worst 3 of each color=9, next draw 10 guarantees 4."
+        },
+        {
+          "q": "Example 3. Among 8 integers, must two leave the same remainder on division by 7? Explain.",
+          "sol": "Only 7 possible remainders 0–6; yes."
+        }
+      ],
+      "practice": {
+        "easy": "What is the smallest number of people that guarantees at least two were born on the same weekday?",
+        "medium": "A bag has marbles of four colors, at least three of each. Draw without replacement without looking. What is the smallest number of draws guaranteeing at least three marbles of one color?",
+        "challenge": "Choose 11 distinct integers from 1 through 20 inclusive. Prove that two chosen integers sum to 21."
+      },
+      "answers": {
+        "easy": "8 people for 7 weekdays.",
+        "medium": "4×2+1=9.",
+        "challenge": "Pair (1,20),...,(10,11) gives 10 boxes; 11 selected forces both numbers from a pair."
+      },
+      "commonMistake": "Pigeonhole provides a minimum guarantee; it does not assert WHICH box is crowded."
+    },
+    "9.4": {
+      "id": "9.4",
+      "title": "Symmetry and extremal reasoning",
+      "coverage": "Reduce cases; extremes",
+      "learningTarget": "Symmetry reduces equivalent cases: reflect, rotate, or pair outcomes without changing the property. An extremal argument starts with smallest or largest legal possibility and proves nothing better is attainable. Bounding can rule out all but a few cases, avoiding brute force.",
+      "why": "Symmetries map solutions to solutions bijectively. To prove an optimum, construct a candidate and show every solution meets its lower or upper bound.",
+      "recognitionCue": "Symmetric figures, optimization, minimum/maximum.",
+      "examples": [
+        {
+          "q": "Example 1. A square is split into four equal quadrants. In each quadrant, exactly half the area is shaded, using rotated copies of the same shading. What fraction of the whole square is shaded?",
+          "sol": "Each quadrant contributes half its area: overall 1/2."
+        },
+        {
+          "q": "Example 2. What is the smallest positive integer divisible by both 6 and 8?",
+          "sol": "Any candidate must be common multiple; LCM=24 achieves lower bound."
+        },
+        {
+          "q": "Example 3. Positive integers x and y satisfy x+y=10. What is the largest possible value of x×y?",
+          "sol": "(1,9)=9,(2,8)=16,...,(5,5)=25; max 25, supported by (x−5)²≥0."
+        }
+      ],
+      "practice": {
+        "easy": "A regular pentagon has no labels or markings. Starting at 0°, count the orientations at multiples of 72° before 360° that match its original shape. How many are there?",
+        "medium": "Positive integers a and b satisfy a+b=12. What is the largest possible value of a×b? Explain why it cannot be larger.",
+        "challenge": "For real x, what is the smallest possible value of (x−4)²+7? State when it occurs."
+      },
+      "answers": {
+        "easy": "360/72=5.",
+        "medium": "Equal pair 6×6=36.",
+        "challenge": "Square ≥0; minimum 7 when x=4."
+      },
+      "commonMistake": "An example showing a good value is not enough; also show why no better value exists."
+    },
+    "9.5": {
+      "id": "9.5",
+      "title": "Clever transformations",
+      "coverage": "Auxiliary lines; substitutions; rearrangements",
+      "learningTarget": "Transform the representation without changing the answer: add an auxiliary line to split a shape, replace a complex area with a large shape minus a small one, or substitute t=x+y in an equation. For very large expressions, seek factoring, telescoping, or canceling pairs before calculating.",
+      "why": "Equivalent transformations preserve quantity but reveal simpler subproblems or hidden structure.",
+      "recognitionCue": "Unwieldy calculations and composite diagrams.",
+      "examples": [
+        {
+          "q": "Example 1. A right triangle has perpendicular legs of lengths 9 and 12. Find its area in square units.",
+          "sol": "Draw a rectangle 9×12; the triangle is half: 54."
+        },
+        {
+          "q": "Example 2. Compute 51²−49² by factoring.",
+          "sol": "Factor as (51−49)(51+49)=2×100=200."
+        },
+        {
+          "q": "Example 3. For real numbers x and y, (x+y)²=100 and x+y>0. Find x+y.",
+          "sol": "Let t=x+y; t²=100 and t>0 gives t=10."
+        },
+        {
+          "q": "Example 4. Compute 1/(2×3)+1/(3×4)+1/(4×5) by rewriting each term as a difference.",
+          "sol": "Write 1/[n(n+1)] as 1/n−1/(n+1). Everything between cancels, leaving 1/2−1/5=3/10."
+        }
+      ],
+      "practice": {
+        "easy": "Compute 101×99 by rewriting the factors around a common center.",
+        "medium": "A 12-by-8 rectangle has a 4-by-3 rectangle removed entirely from one corner. What is the remaining area, in square units?",
+        "challenge": "Compute 1/(2×3)+1/(3×4)+1/(4×5) by rewriting terms as differences."
+      },
+      "answers": {
+        "easy": "(100+1)(100−1)=9999.",
+        "medium": "96−12=84.",
+        "challenge": "1/(n(n+1))=1/n−1/(n+1); telescope 1/2−1/5=3/10."
+      },
+      "commonMistake": "An auxiliary line must create geometrically justified parts, not arbitrary assumed angles or lengths."
+    },
+    "10.1": {
+      "id": "10.1",
+      "title": "Diagnostic test",
+      "coverage": "Identify strengths and weaknesses",
+      "learningTarget": "Use a cold diagnostic before reviewing formulas. Score by question number and TOPIC, not only raw total. For each error classify: missing concept, recognition, setup, arithmetic, reading, or time. Choose three highest-impact weaknesses for the coming weeks.",
+      "why": "A diagnostic identifies what the student can independently retrieve under time pressure; practice scores after teaching often overstate readiness.",
+      "recognitionCue": "The first practice session and mid-course checkpoints.",
+      "examples": [
+        {
+          "q": "Example 1. A student scores 15/25 but misses 5 geometry, 3 counting, 2 number theory. Where begin?",
+          "sol": "Geometry has the biggest observed gap, but inspect whether errors are concept or time driven."
+        },
+        {
+          "q": "Example 2. Student misses #4 due to rushed reading. What remedy?",
+          "sol": "Add a deliberate underline-givens-and-goal habit, not an extra algebra lecture."
+        },
+        {
+          "q": "Example 3. Diagnostic is 25 questions in 40 minutes. How much average time per question?",
+          "sol": "40/25=1.6 minutes =96 seconds, though hard problems should receive more only after easy ones."
+        }
+      ],
+      "practice": {
+        "easy": "Name two causes of an incorrect answer other than not understanding the mathematical concept.",
+        "medium": "A student scores 18 out of 25 and spends 9 minutes on one problem answered incorrectly. What pacing habit should be tried first?",
+        "challenge": "A student misses 4 geometry questions and 4 number-theory questions. What evidence should guide which topic to review first?"
+      },
+      "answers": {
+        "easy": "E.g. arithmetic and reading.",
+        "medium": "Use skip-and-return to protect time for other accessible questions.",
+        "challenge": "Review error causes and expected recoverable points; topic tally alone cannot decide."
+      },
+      "commonMistake": "Do not treat a single mock score as a stable prediction; look for repeated patterns."
+    },
+    "10.2": {
+      "id": "10.2",
+      "title": "Pacing",
+      "coverage": "40 minutes / 25 questions; skip and return",
+      "learningTarget": "Use a two-pass strategy: answer clear questions immediately; mark longer ones and move on. Suggested checkpoints: approximately #10 by 12 minutes and #20 by 27 minutes, adjusting to student pace; reserve the final minutes for blanks and answer-sheet checks. The contest is 25 questions in 40 minutes.",
+      "why": "Time spent chasing one hard problem has opportunity cost: it can prevent several easier questions from being attempted.",
+      "recognitionCue": "Timed practice, especially questions near the end of an exam.",
+      "examples": [
+        {
+          "q": "Example 1. After 25 minutes a student solved 15 questions. Average time per solved question?",
+          "sol": "25/15≈1.67 minutes, leaving 15 minutes for the remainder."
+        },
+        {
+          "q": "Example 2. A student has 5 minutes and 4 blanks. Best immediate step?",
+          "sol": "Attempt the quickest-looking blanks first and check that answers are recorded correctly."
+        },
+        {
+          "q": "Example 3. Student spends 7 minutes on #19 during first pass. Better?",
+          "sol": "Mark and skip when progress stalls, then return after other accessible questions."
+        }
+      ],
+      "practice": {
+        "easy": "How many seconds are in a 40-minute test?",
+        "medium": "A practice test has 25 questions and a 40-minute limit. What is the average available time per question, in seconds?",
+        "challenge": "At minute 28 of a 40-minute practice test, 19 questions are finished and 6 are unattempted. Before setting aside checking time, what is the average remaining time per unattempted question?"
+      },
+      "answers": {
+        "easy": "2400 seconds.",
+        "medium": "96 seconds.",
+        "challenge": "12 minutes/6=2 minutes, before checking time."
+      },
+      "commonMistake": "Checkpoint times are coaching heuristics, not official AMC rules."
+    },
+    "10.3": {
+      "id": "10.3",
+      "title": "Error log",
+      "coverage": "Classify concept, arithmetic and reading errors",
+      "learningTarget": "Every wrong or guessed answer enters an error log with columns: date, source item, topic, why wrong, corrected solution, recognition cue, and redo date. Redo without looking at the solution after 2–3 days and again after a week. Separate a correct guess from demonstrated mastery.",
+      "why": "Retrieval practice and spaced correction test whether the student can independently apply a method later, not merely follow a fresh explanation.",
+      "recognitionCue": "Post-quiz review and spaced practice planning.",
+      "examples": [
+        {
+          "q": "Example 1. A student writes “careless mistake.” Improve the log.",
+          "sol": "Write “used denominator 5 on second without-replacement draw; denominator should be 4.”"
+        },
+        {
+          "q": "Example 2. A student solves after seeing hint. Mark as mastered?",
+          "sol": "No; mark “hint needed” and schedule unaided redo."
+        },
+        {
+          "q": "Example 3. Student mistakes permutations for combinations. Add cue?",
+          "sol": "Ask “Would swapping two chosen people create a different outcome?” before choosing P or C."
+        }
+      ],
+      "practice": {
+        "easy": "Name three useful columns in a log of errors from practice problems.",
+        "medium": "A student repeats the same mathematical error on an unaided attempt two days after a correction. What should the next repair step include?",
+        "challenge": "Classify these three errors: using an unchanged denominator after a draw without replacement; choosing a formula that does not model the question; leaving questions blank because time ran out."
+      },
+      "answers": {
+        "easy": "Source item, mistake type, redo date (among others).",
+        "medium": "Re-teach causal concept and use a fresh variant before another delayed redo.",
+        "challenge": "Setup/probability model; concept/recognition; pacing/time."
+      },
+      "commonMistake": "A neat answer copied from a solution is not evidence the error has been repaired."
+    },
+    "10.4": {
+      "id": "10.4",
+      "title": "Mixed-topic drills",
+      "coverage": "Recognize techniques without topic labels",
+      "learningTarget": "After topic drills, remove topic labels so students must choose the method. Before calculation ask them to state the cue and why competing methods are wrong. Mix geometry, counting, number theory, and algebra; include deliberately similar-looking questions requiring different tools.",
+      "why": "Interleaving forces problem recognition, while blocked drills can be solved by copying the topic named at the top of the page.",
+      "recognitionCue": "Mixed drills and choosing between neighboring techniques.",
+      "examples": [
+        {
+          "q": "Example 1. “Choose 3 of 8.” Which method?",
+          "sol": "Combination C(8,3): order does not matter."
+        },
+        {
+          "q": "Example 2. “Arrange 3 of 8 in a line.” Which method?",
+          "sol": "Permutation P(8,3): order matters."
+        },
+        {
+          "q": "Example 3. “Last digit of 7^2026.” Which method?",
+          "sol": "Power cycle modulo 10, not multiplying a huge power."
+        }
+      ],
+      "practice": {
+        "easy": "For two successive random draws without replacement, what probability method tracks how the first draw changes the second?",
+        "medium": "Which method finds the number of positive divisors of 360?",
+        "challenge": "A drawer contains socks in exactly five colors, with at least three socks of every color. What method finds the fewest blind draws without replacement that guarantee three socks of one color?"
+      },
+      "answers": {
+        "easy": "Multiply conditional probabilities, adjusting denominator.",
+        "medium": "Prime factorize and multiply (exponent+1).",
+        "challenge": "Pigeonhole worst case: 5×2+1=11."
+      },
+      "commonMistake": "If students can only solve problems after being told the unit, they are not exam-ready."
+    },
+    "10.5": {
+      "id": "10.5",
+      "title": "Full mock exams",
+      "coverage": "Timed past AMC 8 papers; review",
+      "learningTarget": "Preserve full historical tests unseen until mock day. Simulate 25 multiple-choice questions and 40 minutes, with no hints or topic labels. After grading, review missed AND guessed items, update the error log, and repeat one full mock after targeted reteaching. Do not reuse a paper as a clean measure after students have seen solutions.",
+      "why": "Timed simulation measures speed, attention and independent method recognition together; exposing questions beforehand changes what the score means.",
+      "recognitionCue": "Final two weeks and independent timed practice.",
+      "examples": [
+        {
+          "q": "Example 1. A mock yields 19 correct, 3 wrong, 3 blank. Raw AMC 8 score?",
+          "sol": "19 correct; there is no negative marking."
+        },
+        {
+          "q": "Example 2. Two students each score 18; one finishes in 30 minutes, one in 40. Same next step?",
+          "sol": "No: review accuracy vs pacing and problem-selection differences."
+        },
+        {
+          "q": "Example 3. Student takes a mock twice and jumps from 15 to 23. What does the second score establish?",
+          "sol": "Knowledge of that paper may inflate it; use an unseen parallel paper to gauge transfer."
+        }
+      ],
+      "practice": {
+        "easy": "How many questions are in the 25-question practice mock used in this lesson?",
+        "medium": "What time limit is used for the full practice mock in this lesson?",
+        "challenge": "After a mock, a student has 4 incorrect answers, 2 correct answers obtained by guessing, and 3 blank answers. How many items should receive follow-up, and why?"
+      },
+      "answers": {
+        "easy": "25.",
+        "medium": "40 minutes.",
+        "challenge": "All 9; guessing and blanks expose uncertainty, not just marked errors."
+      },
+      "commonMistake": "Never claim an already practiced paper is an untouched diagnostic."
+    }
+  },
+  "labs": {
+    "NT-11": {
+      "id": "NT-11",
+      "title": "Power remainders beyond the ones digit",
+      "studentsWill": "Use small remainder cycles modulo 5 and 7 and distinguish cycle length from modulus.",
+      "warmup": {
+        "ask": "For a repeating power-remainder sequence, why do we divide the exponent by the cycle length rather than by the divisor?",
+        "instruction": "Insist students write a short cycle table; cycle lengths vary. The 5¹⁰⁰ problem encourages using length 6 for the 5-cycle, versus length 3 for powers of 2."
+      },
+      "methods": [
+        {
+          "name": "Method A Build the complete power cycle modulo n",
+          "teach": "For powers a^k modulo n, a is an integer, n is an integer greater than 1, and k is a positive integer. Multiply the previous remainder by a and reduce to a remainder from 0 through n−1. Record which exponent produced each remainder. For the bases 2, 3, and 5 used here with the stated moduli, the cycle returns to its first entry. In general there can be a nonrepeating beginning: stop when any remainder repeats, then separate that beginning from the cycle.",
+          "why": "The next residue depends only on the current residue, so a repeated state forces the subsequent pattern to repeat.",
+          "example": {
+            "q": "Find the remainder when 2¹⁰⁰ is divided by 7.",
+            "sol": "Powers give 2,4,1,2,4,1,...; length is 3. Since 100 mod3=1, choose first entry 2."
+          },
+          "mistake": "A 3-step cycle requires exponent mod 3, not mod 7 and not mod 4."
+        },
+        {
+          "name": "Method B Use the right length for each modulus",
+          "teach": "Modulo 5, powers of 3 cycle [3,4,2,1] (length 4). Modulo 7, powers of 5 cycle [5,4,6,2,3,1] (length 6). Derive rather than memorize a cycle.",
+          "why": "Each term follows by multiply-then-reduce; the cycle length arises from that particular base/modulus pair.",
+          "example": {
+            "q": "Find the remainder when 3⁵¹ is divided by 5.",
+            "sol": "Cycle [3,4,2,1] has length 4. 51 mod4=3, so choose 2."
+          },
+          "mistake": "Do not assume that the modulus itself equals the cycle length."
+        },
+        {
+          "name": "Method C Use exponent blocks or known return-to-one points",
+          "teach": "Suppose a is an integer, n>1 and m>0 are integers, and a^m leaves remainder 1 when divided by n. For a nonnegative integer exponent e, write e=q×m+r, where q is a nonnegative integer and 0≤r<m. Then (a^m)^q contributes remainder 1, so a^e has the same remainder as a^r. If r=0, the remainder is 1.",
+          "why": "Exponent rules convert a^(qm+r) to (a^m)^q a^r; modulo n you can replace the first factor with 1.",
+          "example": {
+            "q": "Find the remainder when 5²⁰ is divided by 7.",
+            "sol": "5⁶ mod7=1. Write 20=3×6+2. Thus 5²⁰ ≡ 5² ≡25≡4 (mod7)."
+          },
+          "mistake": "Never divide exponents by the modulus automatically; first establish a valid returning power."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "List the remainders when 2¹, 2², and 2³ are each divided by 7."
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "What is the remainder when 3³ is divided by 5?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "What is the remainder when 5² is divided by 7?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "What is the remainder when 2¹⁰⁰ is divided by 7?"
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "What is the remainder when 3⁵¹ is divided by 5?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "What is the remainder when 5²⁰ is divided by 7?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "What is the remainder when 2²⁰²⁶ is divided by 7?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "What is the remainder when 3²⁰²⁶ is divided by 5?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "What is the remainder when (5¹⁰⁰+2¹⁰⁰) is divided by 7?"
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "2, 4, 1 — Reduce 2,4,8 modulo7."
+        },
+        {
+          "n": "02",
+          "a": "2 — 3³=27, remainder2; [3,4,2,1] position3."
+        },
+        {
+          "n": "03",
+          "a": "4 — 25 mod7=4."
+        },
+        {
+          "n": "04",
+          "a": "2 — Cycle length3, 100 mod3=1 → first residue2."
+        },
+        {
+          "n": "05",
+          "a": "2 — Cycle [3,4,2,1], 51 mod4=3 →2."
+        },
+        {
+          "n": "06",
+          "a": "4 — 5⁶≡1, 20=18+2, so 5²≡4."
+        },
+        {
+          "n": "07",
+          "a": "2 — 2^n mod7 repeats [2,4,1]. 2026 mod3=1, so answer2."
+        },
+        {
+          "n": "08",
+          "a": "4 — 2026 mod4=2, second residue is4."
+        },
+        {
+          "n": "09",
+          "a": "4 — 5¹⁰⁰ mod7 follows length6, 100 mod6=4 →2; 2¹⁰⁰ mod7 follows length3, 100 mod3=1→2; sum4."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "2000 AMC 8 — Problem 14",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2000/problem/14"
+        },
+        {
+          "text": "2011 AMC 8 — Problem 22",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2011/problem/22"
+        },
+        {
+          "text": "2012 AMC 8 — Problem 12",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2012/problem/12"
+        }
+      ]
+    },
+    "NT-12": {
+      "id": "NT-12",
+      "title": "Parity: odd, even, and invariants",
+      "studentsWill": "Use parity to prove impossibility, simplify products, and track operations without computing exact values.",
+      "warmup": {
+        "ask": "What kinds of changes preserve parity? Which changes flip it?",
+        "instruction": "Have students explain impossible targets without enumerating states. For n(n+1)(n+2), distinguish product divisible by 6 from each individual factor being divisible by 6."
+      },
+      "methods": [
+        {
+          "name": "Method A Addition and multiplication parity",
+          "teach": "An even integer has the form 2×k and an odd integer has the form 2×k+1, where k is an integer. Odd+odd is even; odd+even is odd. A product of integers is odd exactly when every factor is odd. An even factor makes the product even.",
+          "why": "These rules follow by expanding products/sums of 2 × k and 2 × k+1; every even multiple contains factor 2.",
+          "example": {
+            "q": "Can three odd integers have an even sum?",
+            "sol": "(2 × a+1)+(2 × b+1)+(2 × c+1)=2 × (a+b+c+1)+1, which is odd. So no."
+          },
+          "mistake": "“Odd × even is odd” is incorrect; any even factor makes the product even."
+        },
+        {
+          "name": "Method B Consecutive integers contain parity structure",
+          "teach": "Among any two consecutive integers, exactly one is even. Hence the product of two consecutive integers is even. Among three consecutive integers, at least one is divisible by 3 as well.",
+          "why": "Consecutive numbers alternate parity and cycle through residues modulo3; this forces divisibility independent of starting point.",
+          "example": {
+            "q": "Why is n(n+1)(n+2) divisible by 6 for every integer n?",
+            "sol": "Among the three consecutive integers, at least one is even and one is divisible by 3. Thus their product has factors 2 and 3 and is divisible by 6."
+          },
+          "mistake": "The even and multiple-of-3 factors may be the same integer (e.g., 6)."
+        },
+        {
+          "name": "Method C Parity invariants and impossible outcomes",
+          "teach": "An invariant is a property preserved by every allowed move. Adding an even integer preserves parity (odd or even). Adding an odd integer flips parity. To prove a target impossible, state the property, show why every move preserves it, and show the target has a different value of that property.",
+          "why": "An even change leaves parity unchanged because n+2 × k has the same remainder modulo 2 as n.",
+          "example": {
+            "q": "Starting from 17, you repeatedly add 6 or subtract 4. Can you reach 100?",
+            "sol": "Both operations change the number by even amounts; starting at odd 17, every reachable number remains odd. 100 is even: impossible."
+          },
+          "mistake": "This proves impossibility, but parity alone does not prove every odd target is reachable."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Is the sum of 7, 9, and 11 odd or even?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "Is 37×48 odd or even?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "Is the product 19×20 even? Explain without multiplying it out."
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "For every integer n, is n×(n+1) even? Explain."
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "If you start at 13 and repeatedly add 8, can you reach 50?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "Can five odd integers have an even sum? Explain."
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "For every integer n, is n×(n+1)×(n+2) divisible by 6? Explain."
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "Starting from 2, you may add 4 or subtract 6. Can you reach 9?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "A product has an odd positive number of factors, and every factor is an odd integer. Can the product be even? Explain."
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "Odd — Odd+odd=even; plus odd=odd."
+        },
+        {
+          "n": "02",
+          "a": "Even — One factor is even, so product is even."
+        },
+        {
+          "n": "03",
+          "a": "Yes — They are consecutive; 20 is even."
+        },
+        {
+          "n": "04",
+          "a": "Yes — Exactly one consecutive factor is even."
+        },
+        {
+          "n": "05",
+          "a": "No — Odd number plus even changes remains odd; 50 is even."
+        },
+        {
+          "n": "06",
+          "a": "No — An odd count of odd addends has odd sum."
+        },
+        {
+          "n": "07",
+          "a": "Yes — Among 3 consecutive numbers one is multiple of3 and at least one is even."
+        },
+        {
+          "n": "08",
+          "a": "No — Both moves preserve even parity; 9 is odd."
+        },
+        {
+          "n": "09",
+          "a": "No — Product of odd integers remains odd, regardless of count."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "2004 AMC 8 — Problem 21",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2004/problem/21"
+        },
+        {
+          "text": "2015 AMC 8 — Problem 7",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2015/problem/7"
+        },
+        {
+          "text": "2024 AMC 8 — Problem 7",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2024/problem/7"
+        }
+      ]
+    },
+    "NT-13": {
+      "id": "NT-13",
+      "title": "Consecutive integers, sums, and patterns",
+      "studentsWill": "Spot factors in consecutive products; use pairings and triangular numbers to compute series quickly.",
+      "warmup": {
+        "ask": "Why do three consecutive integers sum to a multiple of 3?",
+        "instruction": "Use physical dot diagrams to establish triangular sums. For a 4-term sequence, explicitly show why the mean can be half-integral."
+      },
+      "methods": [
+        {
+          "name": "Method A Express consecutive integers with n",
+          "teach": "For any integer n, three consecutive integers are n, n+1, n+2. Their sum is 3×n+3=3×(n+1), so it is divisible by 3. The middle integer equals the average.",
+          "why": "The sum of symmetric terms around the middle is twice the middle term; averaging preserves that center.",
+          "example": {
+            "q": "Three consecutive positive integers have sum 72. Find them.",
+            "sol": "72/3=24 is the middle term, so the integers are 23, 24, 25."
+          },
+          "mistake": "For four consecutive numbers the mean can end in .5; do not assume the center is always an integer."
+        },
+        {
+          "name": "Method B Pair arithmetic sequences",
+          "teach": "For equally spaced terms, average of first and last equals the mean of all terms. Sum = number of terms × (first+last)/2.",
+          "why": "Pair the first and last, second and next-to-last; every pair has the same sum.",
+          "example": {
+            "q": "Find 4+7+10+...+31.",
+            "sol": "Difference3. Terms count (31−4)/3+1=10. Each pair sums to35; 10×35/2=175."
+          },
+          "mistake": "Count terms as (last−first)/step + 1, not (last−first)/step."
+        },
+        {
+          "name": "Method C Triangular numbers and guaranteed factors",
+          "teach": "For a positive integer n, 1+2+...+n=n×(n+1)/2. The result is an integer because one of n and n+1 is even. Products of consecutive integers also force some prime factors: among two consecutive integers one is even; among three consecutive integers one is divisible by 3.",
+          "why": "Two copies of the staircase 1+...+n form an n-by-(n+1) rectangle; dividing by 2 gives the formula.",
+          "example": {
+            "q": "Find 1+2+...+40.",
+            "sol": "40×41/2 = 20×41=820. Cut the even factor 40 in half before multiplying."
+          },
+          "mistake": "The triangular-number formula adds every integer from 1 to n; for a different start/step, use the arithmetic-series formula."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Three consecutive integers sum to 36. Find the middle one."
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "Find 1+2+3+4+5."
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "How many terms are in the list 3, 6, 9, ..., 30, which increases by 3 and includes both endpoints?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "Find five consecutive integers with sum 110."
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "Find 6+10+14+...+42, where the terms increase by 4 and include both endpoints."
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "Find 1+2+...+75."
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "Four consecutive integers have sum 98. Find them."
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "Find the sum of all odd integers from 1 through 39, including both endpoints."
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "What is the smallest positive integer n for which 1+2+...+n is greater than 100?"
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "12 — Middle term is the average 36/3=12."
+        },
+        {
+          "n": "02",
+          "a": "15 — 5×6/2=15."
+        },
+        {
+          "n": "03",
+          "a": "10 — (30−3)/3+1=10."
+        },
+        {
+          "n": "04",
+          "a": "20, 21, 22, 23, 24 — Middle is 110/5=22; two neighbors on each side."
+        },
+        {
+          "n": "05",
+          "a": "240 — Number of terms (42−6)/4+1=10; sum=10 × (6+42)/2=240."
+        },
+        {
+          "n": "06",
+          "a": "2850 — 75×76/2=75×38=2850."
+        },
+        {
+          "n": "07",
+          "a": "23, 24, 25, 26 — Mean 24.5; center between 24 and25, so integers 23–26."
+        },
+        {
+          "n": "08",
+          "a": "400 — There are 20 odds; 1+3+...+39=20²=400 (or 20×(1+39)/2)."
+        },
+        {
+          "n": "09",
+          "a": "14 — n=13 gives 91; n=14 gives 105."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "1998 AMC 8 — Problem 23",
+          "url": "https://live.poshenloh.com/past-contests/amc8/1998/problem/23"
+        },
+        {
+          "text": "2012 AMC 8 — Problem 14",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2012/problem/14"
+        },
+        {
+          "text": "2024 AMC 8 — Problem 4",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2024/problem/4"
+        }
+      ]
+    },
+    "NT-14": {
+      "id": "NT-14",
+      "title": "Perfect squares: endings and differences",
+      "studentsWill": "Recognize impossible square endings, use modular square restrictions, and exploit differences of neighboring squares.",
+      "warmup": {
+        "ask": "Is every number ending in 9 a perfect square? Give a counterexample.",
+        "instruction": "Teach “necessary” versus “sufficient”: a forbidden last digit rules squares OUT, but an allowed digit cannot rule them IN."
+      },
+      "methods": [
+        {
+          "name": "Method A Possible last digits of squares",
+          "teach": "Square each possible last digit 0–9. The only square endings are 0,1,4,5,6,9. Therefore a number ending 2,3,7,8 cannot be a perfect square.",
+          "why": "The last digit of n² depends only on n modulo 10, so this 10-case table covers every integer.",
+          "example": {
+            "q": "Can 12,347 be a perfect square?",
+            "sol": "No. Its last digit is 7, but no integer square ends in 7."
+          },
+          "mistake": "A permitted ending does NOT prove the number is a square (e.g., 26 is not a square)."
+        },
+        {
+          "name": "Method B Squares modulo 4 and neighboring-square gaps",
+          "teach": "An integer square has remainder 0 or 1 on division by 4: even integers give remainder 0, odd integers give remainder 1. For a nonnegative integer n, consecutive squares n² and (n+1)² differ by (n+1)²−n²=2×n+1, always odd.",
+          "why": "Even n=2 × k gives n²=4 × k²; odd n=2 × k+1 gives n²=4 × k(k+1)+1.",
+          "example": {
+            "q": "Could 123 be a perfect square?",
+            "sol": "123 mod4=3, but a perfect square can be only 0 or1 mod4. So 123 cannot be a square."
+          },
+          "mistake": "Modulo 4 is a necessary test, not a full square test."
+        },
+        {
+          "name": "Method C Make a product a square with prime parity",
+          "teach": "To make a positive integer N into a perfect square by multiplying it by a positive integer k, factor N into primes. Every exponent in a square is even. Include one copy of each prime whose exponent in N is odd; their product is the smallest possible k.",
+          "why": "Squaring doubles all exponents: (p^a)²=p^(2 × a). Conversely an integer square cannot contain an odd prime exponent.",
+          "example": {
+            "q": "What smallest positive integer multiplies 180 into a perfect square?",
+            "sol": "180=2²×3²×5. Only the exponent of 5 is odd, so multiply by 5: 180×5=900=30²."
+          },
+          "mistake": "Do not conclude “square” from its last digit alone; factorization can prove the condition."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Can an integer ending in 8 be a perfect square?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "What is the remainder when 15² is divided by 4?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "Is 81 a perfect square?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "Can 502 be a perfect square?"
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "What is the difference 21²−20²?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "What is the smallest positive integer k such that 45×k is a perfect square?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "Can an integer that leaves remainder 2 on division by 4 be a perfect square? Explain."
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "What is the smallest positive integer k such that 150×k is a perfect square?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "The squares of two consecutive positive integers differ by 51. What are the two squares?"
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "No — 8 is not in {0,1,4,5,6,9}."
+        },
+        {
+          "n": "02",
+          "a": "1 — 15 is odd, so square≡1 mod4."
+        },
+        {
+          "n": "03",
+          "a": "Yes — 81=9²."
+        },
+        {
+          "n": "04",
+          "a": "No — Ends in2, which no square can do."
+        },
+        {
+          "n": "05",
+          "a": "41 — (20+1)²−20²=2×20+1=41."
+        },
+        {
+          "n": "06",
+          "a": "5 — 45=3²×5, so multiply by5 to make 225."
+        },
+        {
+          "n": "07",
+          "a": "No — Every integer square is 0 or1 modulo4."
+        },
+        {
+          "n": "08",
+          "a": "6 — 150=2×3×5²; multiply by 2×3=6 gives 900."
+        },
+        {
+          "n": "09",
+          "a": "625 and 676 — 2 × n+1=51 gives n=25; 25²=625 and26²=676."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "2002 AMC 8 — Problem 11",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2002/problem/11"
+        },
+        {
+          "text": "2009 AMC 8 — Problem 17",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2009/problem/17"
+        },
+        {
+          "text": "2017 AMC 8 — Problem 11",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2017/problem/11"
+        }
+      ]
+    },
+    "NT-15": {
+      "id": "NT-15",
+      "title": "Digit puzzles and simultaneous remainders",
+      "studentsWill": "Translate digit statements into algebra and solve two remainder conditions by a short structured search.",
+      "warmup": {
+        "ask": "If x satisfies both modular conditions, why does x+15 also satisfy them when the divisors are 3 and 5?",
+        "instruction": "Explicitly teach why reverse-digit difference has a factor 9 before students attempt it. The 18-divisibility question illustrates that 2 and 9 work together."
+      },
+      "methods": [
+        {
+          "name": "Method A Digit reversal algebra",
+          "teach": "Let a be a tens digit from 1 through 9, and b a ones digit from 0 through 9. The numeral \"ab\" means the value 10×a+b, not a×b. Reversing the digits gives 10×b+a; if b=0, the reversal is read as the one-digit value a. The reversed value minus the original is 9×(b−a), a multiple of 9.",
+          "why": "Subtract (10×a+b) from (10×b+a). The result is 9×b−9×a=9×(b−a). The factor 9 comes from the difference between tens and ones place values.",
+          "example": {
+            "q": "A two-digit number increases by 36 when digits are reversed. How far apart are the digits?",
+            "sol": "9(b−a)=36, so b−a=4. The ones digit exceeds tens digit by 4."
+          },
+          "mistake": "Check the direction of the change: “reversed increases” means reversed minus original."
+        },
+        {
+          "name": "Method B Combine digit sum, leading-zero, and divisibility constraints",
+          "teach": "Write the digit sum as a congruence, filter digits 0–9, and respect the first-digit nonzero rule. Combine a last-digit restriction with a digit-sum restriction when both apply.",
+          "why": "Divisibility-by-9 looks at all digits; divisibility-by-2 or5 limits the final digit. The conditions must be satisfied simultaneously.",
+          "example": {
+            "q": "Find all digits x from 0 through 9 for which the four-digit numeral \"34x2\" is divisible by 18. Here x fills one digit place; its value is 3000+400+10×x+2.",
+            "sol": "18=2×9. Every candidate ends in 2, so it is even. Its digit sum is 3+4+x+2=9+x. This is divisible by 9 exactly when x=0 or x=9. The numerals 3402 and 3492 both work."
+          },
+          "mistake": "A missing digit puzzle can have multiple valid digits. The question wording controls whether to report all."
+        },
+        {
+          "name": "Method C Two remainder conditions: enumerate one pattern",
+          "teach": "Seek integers x that leave remainder 2 on division by 3 and remainder 3 on division by 5. First list the nonnegative candidates 3,8,13,18,... that satisfy the second condition, then test the first. The first match is 8, and every match differs from 8 by a multiple of 15. Thus all integer solutions are x=8+15×k for integers k; positive solutions use k≥0.",
+          "why": "Any common solution to these two conditions must reappear after a number divisible by both 3 and 5 is added, so the solution period is15.",
+          "example": {
+            "q": "Find the smallest positive x leaving remainder2 on division by3 and remainder3 on division by5.",
+            "sol": "Numbers leaving remainder3 mod5 are3,8,13,18,... . Remainders mod3 are0,2,1,0,... . The first matching number is8. All solutions are8+15 × k for integers k."
+          },
+          "mistake": "Do not add remainders 2+3; different divisors require simultaneous testing."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Let a be a digit from 1 through 9 and b a digit from 0 through 9. The numeral \"ab\" has value 10×a+b. What expression gives its value after reversing its digits? If b=0, read the result as a one-digit number."
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "Find the digit x from 0 through 9 for which the three-digit numeral \"52x\", with value 500+20+x, is divisible by 9."
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "Find the smallest positive integer x that leaves remainder 2 on division by 3 and remainder 3 on division by 5."
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "A two-digit number has two nonzero digits with sum 11. Reversing its digits increases its value by 27. What is the original number?"
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "Find all digits x from 0 through 9 for which the four-digit numeral \"34x2\", with value 3000+400+10×x+2, is divisible by 18."
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "Find the smallest positive integer x that leaves remainder 1 on division by 4 and remainder 2 on division by 3."
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "How many integers x from 1 through 100, including both endpoints, leave remainder 2 on division by 3 and remainder 3 on division by 5?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "A two-digit number with nonzero digits is 45 less than the value obtained by reversing its digits. Its digit sum is 11. Find the original number."
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "Find the smallest three-digit positive integer that is divisible by both 5 and 9 and has three different digits."
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "10×b+a. Swapping tens and ones gives b in the tens place and a in the ones place; b=0 gives just a."
+        },
+        {
+          "n": "02",
+          "a": "2 — Digit sum 7+x=9 requires x=2."
+        },
+        {
+          "n": "03",
+          "a": "8 — Check 3,8,...; 8 mod3=2."
+        },
+        {
+          "n": "04",
+          "a": "47 — b−a=27/9=3 and a+b=11 gives a=4,b=7."
+        },
+        {
+          "n": "05",
+          "a": "0 or 9 — Ends even; digit sum 9+x divisible by9 for x=0,9."
+        },
+        {
+          "n": "06",
+          "a": "5 — Candidates 1,5,9,...; 5 mod3=2."
+        },
+        {
+          "n": "07",
+          "a": "7 — Solutions x=8+15 × k; k=0,...,6 gives 7."
+        },
+        {
+          "n": "08",
+          "a": "38 — b−a=5; a+b=11→a=3,b=8, giving38."
+        },
+        {
+          "n": "09",
+          "a": "135. A number divisible by both 5 and 9 is a multiple of 45. The first three-digit candidates are 135,180,... because 90 is still two-digit. The digits of 135 are distinct, so 135 is smallest."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "2014 AMC 8 — Problem 21",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2014/problem/21"
+        },
+        {
+          "text": "2018 AMC 8 — Problem 21",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2018/problem/21"
+        },
+        {
+          "text": "2024 AMC 8 — Problem 16",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2024/problem/16"
+        }
+      ]
+    }
+  },
+  "review": {
+    "lessonIds": [
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "8.1",
+      "8.2",
+      "8.3",
+      "8.4",
+      "9.1",
+      "9.2",
+      "9.3",
+      "9.4",
+      "9.5",
+      "10.1",
+      "10.2",
+      "10.3",
+      "10.4",
+      "10.5"
+    ],
+    "labIds": [
+      "NT-11",
+      "NT-12",
+      "NT-13",
+      "NT-14",
+      "NT-15"
+    ],
+    "notes": [
+      "Audited every base lesson field for Units 6–10 and every lab field for NT-11 through NT-15. Bridge content is maintained separately.",
+      "Made fairness, independence, replacement, integer domains, inclusive endpoints, geometric containment, and digit-place notation explicit where needed.",
+      "Corrected the overly general power-cycle instruction: some bases have a nonrepeating beginning before a cycle.",
+      "Bridge additions are original exercises; historical references summarize structural connections without reproducing contest stems or assigning unsupported difficulty ratings."
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+services:
+  amc8:
+    build: .
+    image: amc8-site
+    container_name: amc8-site
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    volumes:
+      # 只读挂载项目目录：运行 build.py 重建 index.html 后刷新浏览器即可，无需重建镜像
+      - ./:/app:ro

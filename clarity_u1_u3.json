@@ -1,0 +1,1369 @@
+{
+  "lessons": {
+    "1.1": {
+      "id": "1.1",
+      "title": "Divisibility rules",
+      "coverage": "2, 3, 4, 5, 6, 8, 9, 11; fast tests",
+      "learningTarget": "Choose a test based on the divisor, not on the size of the number. For 2, 5, 10 inspect the final digit; for 4 inspect the last two; for 8 the last three. For 3 and 9 add the digits. For 6 check both 2 and 3. For 11 alternate adding and subtracting digits; the difference must be a multiple of 11.",
+      "why": "10 is divisible by 2 and 5; 100 by 4; 1000 by 8. Thus all earlier place-value blocks disappear in the relevant division. Because 10 leaves remainder 1 on division by 3 or 9, each decimal place contributes its digit. Because 10 leaves remainder -1 on division by 11, alternating signs arise.",
+      "recognitionCue": "A long number paired with a small divisor often signals a place-value shortcut.",
+      "examples": [
+        {
+          "q": "Example 1. Find the remainder when 827 is divided by 5.",
+          "sol": "Write 827 = 820 + 7. The first part is divisible by 5, and 7 = 5 + 2, so the remainder is 2."
+        },
+        {
+          "q": "Example 2. Find the remainder of 2026 divided by 9.",
+          "sol": "Digit sum 2+0+2+6=10. Reduce 10 to 1 modulo 9. Answer: 1."
+        },
+        {
+          "q": "Example 3. Which are divisible by 11: 341, 462, 484?",
+          "sol": "Alternate digits: 3−4+1=0; 4−6+2=0; 4−8+4=0. All three are divisible by 11."
+        }
+      ],
+      "practice": {
+        "easy": "What remainder does 7,438 leave when divided by 5?",
+        "medium": "Is 53,624 divisible by 8 and by 9?",
+        "challenge": "Let x be a digit from 0 to 9. Find x so that the three-digit number \"4x2\", with hundreds digit 4, tens digit x, and ones digit 2, is divisible by 9."
+      },
+      "answers": {
+        "easy": "Last digit 8 leaves remainder 3.",
+        "medium": "Last three digits 624=8×78: yes for 8. Digit sum 20: no for 9.",
+        "challenge": "4+x+2=6+x must equal 9 for a digit x, so x=3."
+      },
+      "commonMistake": "Never use the digit-sum test for 7, or the last-digit test for 9."
+    },
+    "1.2": {
+      "id": "1.2",
+      "title": "Primes and factorization",
+      "coverage": "Square-root stopping rule; trial division",
+      "learningTarget": "A prime is an integer greater than 1 with exactly two positive divisors. To test an integer n greater than 1 for primality, try prime divisors no larger than √n. If n=a × b for integers a,b greater than 1, at least one factor is no larger than √n. To find a prime factorization, divide repeatedly by the smallest available prime divisor.",
+      "why": "The square-root stopping rule follows because two factors larger than √n would have product larger than n. Unique prime factorization turns arbitrary products into manageable exponent counts.",
+      "recognitionCue": "Prime/composite questions, factor trees, and large-number divisibility.",
+      "examples": [
+        {
+          "q": "Example 1. Is 101 prime?",
+          "sol": "√101 is a little more than 10. Test primes 2,3,5,7; none divide 101, so 101 is prime."
+        },
+        {
+          "q": "Example 2. Prime factorize 756.",
+          "sol": "756=2×378=2²×189=2²×3³×7."
+        },
+        {
+          "q": "Example 3. Is 119 prime?",
+          "sol": "√119≈10.9; test 2,3,5,7. Since 119=7×17, it is composite."
+        }
+      ],
+      "practice": {
+        "easy": "Prime factorize 84.",
+        "medium": "Is 127 prime?",
+        "challenge": "Find the smallest prime factor of 323."
+      },
+      "answers": {
+        "easy": "84=2²×3×7.",
+        "medium": "√127≈11.3; test 2,3,5,7,11. None divide, so prime.",
+        "challenge": "Check primes 2,3,5,7,11,13,17. 323=17×19; answer 17."
+      },
+      "commonMistake": "Do not stop at the closest perfect square above n; test primes ≤√n, whether √n is an integer or not."
+    },
+    "1.3": {
+      "id": "1.3",
+      "title": "Factors and multiples",
+      "coverage": "GCD, LCM, prime exponents",
+      "learningTarget": "GCD takes the LOWER exponent of each prime shared by the numbers; LCM takes the HIGHER exponent of every prime appearing. For two positive integers, gcd(a,b)×lcm(a,b)=a×b. Use GCD for largest identical groups; LCM for first synchronized repeat.",
+      "why": "A common divisor cannot use more of a prime than either number has. A common multiple must use enough of every prime to contain both numbers.",
+      "recognitionCue": "Equal grouping → GCD; meeting cycles → LCM.",
+      "examples": [
+        {
+          "q": "Example 1. Find GCD and LCM of 36 and 60.",
+          "sol": "36=2²×3² and 60=2²×3×5. GCD=2²×3=12; LCM=2²×3²×5=180."
+        },
+        {
+          "q": "Example 2. Two lights flash together now. One flashes every 12 seconds and the other every 18 seconds. How many seconds pass before their next joint flash?",
+          "sol": "LCM(12,18)=36 seconds."
+        },
+        {
+          "q": "Example 3. Two ribbons are 48 cm and 72 cm long. Cut both into pieces of the same length, with no waste. What is the greatest possible length of each piece?",
+          "sol": "GCD(48,72)=24 cm."
+        }
+      ],
+      "practice": {
+        "easy": "Find gcd(24,40).",
+        "medium": "Find lcm(18,30).",
+        "challenge": "Positive integers a and b satisfy gcd(a,b)=6 and lcm(a,b)=90. If a=18, find b."
+      },
+      "answers": {
+        "easy": "8.",
+        "medium": "18=2×3², 30=2×3×5, so LCM=90.",
+        "challenge": "a×b=gcd×lcm=540; b=540/18=30."
+      },
+      "commonMistake": "GCD and LCM are not interchangeable: the story tells you whether to divide into groups or wait for repeats."
+    },
+    "1.4": {
+      "id": "1.4",
+      "title": "Counting divisors",
+      "coverage": "Exponent-plus-one formula; divisor pairs",
+      "learningTarget": "For a positive integer n whose prime factorization is p^a × q^b × ... (distinct primes p,q,... and nonnegative integer exponents), each positive divisor chooses an exponent from 0 through a for p, 0 through b for q, and so on. The number of positive divisors is (a+1) × (b+1) × ... . A positive perfect square has even prime exponents; its divisor pairs have one unpaired middle divisor, its square root.",
+      "why": "Each choice of exponent produces exactly one divisor by unique factorization. The one unpaired square-root divisor explains why a square has an odd number of divisors.",
+      "recognitionCue": "“How many factors?” and “odd number of factors?”",
+      "examples": [
+        {
+          "q": "Example 1. How many positive divisors does 100 have?",
+          "sol": "100=2²×5²; count (2+1)(2+1)=9, not 7."
+        },
+        {
+          "q": "Example 2. How many positive divisors does 72 have?",
+          "sol": "72=2³×3²; count 4×3=12."
+        },
+        {
+          "q": "Example 3. Which number has exactly 3 positive divisors: 12, 16, 25?",
+          "sol": "A number with 3 divisors is the square of a prime. 25=5² has 1,5,25."
+        }
+      ],
+      "practice": {
+        "easy": "Count positive divisors of 36.",
+        "medium": "Count positive divisors of 120.",
+        "challenge": "Find the smallest positive integer with exactly 6 positive divisors."
+      },
+      "answers": {
+        "easy": "36=2²×3², so 3×3=9.",
+        "medium": "120=2³×3×5; 4×2×2=16.",
+        "challenge": "Patterns p⁵ or p²q; smallest is 2²×3=12, giving 6."
+      },
+      "commonMistake": "Exponent-plus-one counts positive divisors—not the sum of divisors or number of prime factors."
+    },
+    "1.5": {
+      "id": "1.5",
+      "title": "Remainders",
+      "coverage": "Modular arithmetic; negative remainders",
+      "learningTarget": "For division of an integer by a positive integer d, the standard remainder r satisfies 0≤r<d. Replace large integers by their remainders before adding, subtracting, or multiplying. If the result is negative, add d until it is nonnegative; if it is at least d, subtract d until it is less than d.",
+      "why": "If a=k×d+r, the k×d term vanishes modulo d. Thus a+b and r_a+r_b have equal remainders; the same is true for products. “−2 mod 11” means the representative 9, since −2+11=9.",
+      "recognitionCue": "Sums/products of huge numbers; “least added/removed” questions.",
+      "examples": [
+        {
+          "q": "Example 1. Find the remainder when the sum 827+346+159 is divided by 5.",
+          "sol": "Last digit remainders are 2+1+4=7; 7 mod 5 =2."
+        },
+        {
+          "q": "Example 2. Find the standard nonnegative remainder when −2 is divided by 11.",
+          "sol": "Add 11 to −2 to get 9. The standard remainder is 9, not −2."
+        },
+        {
+          "q": "Example 3. What is the smallest nonnegative integer that must be subtracted from 2026 to leave a multiple of 9?",
+          "sol": "Digit sum 10 gives remainder 1, so subtract 1."
+        }
+      ],
+      "practice": {
+        "easy": "Find the remainder when the sum 68+79+92 is divided by 5.",
+        "medium": "Find the remainder when the product 34 × 27 is divided by 5.",
+        "challenge": "Find the smallest positive integer x for which 104+x is divisible by 9."
+      },
+      "answers": {
+        "easy": "3+4+2=9 leaves remainder 4.",
+        "medium": "4×2=8, remainder 3.",
+        "challenge": "104 has digit sum 5, remainder 5; add 4."
+      },
+      "commonMistake": "Negative remainder notation is often ambiguous in informal speech: AMC answers use the nonnegative representative unless stated otherwise."
+    },
+    "1.6": {
+      "id": "1.6",
+      "title": "Last digits",
+      "coverage": "Power cycles; units digits",
+      "learningTarget": "For last digits of powers, compute powers until their final digits repeat. For 7: 7,9,3,1 is a cycle of length 4. Divide the exponent by 4; a remainder of 0 means the fourth cycle position, not the zero-th. The same principle applies modulo divisors other than 10 if explicitly taught.",
+      "why": "There are only finitely many possible remainders, so repeated multiplication eventually cycles. For units digits of 7, the cycle starts immediately.",
+      "recognitionCue": "Enormous exponents coupled to ones digits or repeating patterns.",
+      "examples": [
+        {
+          "q": "Example 1. Find the units digit of 7^2026.",
+          "sol": "2026 mod 4=2; use the second cycle digit in 7,9,3,1 → 9."
+        },
+        {
+          "q": "Example 2. Find the units digit of 2^100.",
+          "sol": "2,4,8,6 repeats. 100 mod 4=0, so fourth digit 6."
+        },
+        {
+          "q": "Example 3. Find units digit of 9^57.",
+          "sol": "9,1 alternates. Odd exponent →9."
+        }
+      ],
+      "practice": {
+        "easy": "Find ones digit of 3^5.",
+        "medium": "Find ones digit of 8^42.",
+        "challenge": "Find units digit of 7^99+3^99."
+      },
+      "answers": {
+        "easy": "3,9,7,1 repeating; fifth position 3.",
+        "medium": "8,4,2,6; 42 mod 4=2 →4.",
+        "challenge": "7-cycle index3→3; 3-cycle index3→7; sum ends in 0."
+      },
+      "commonMistake": "When exponent mod cycle length =0, pick the LAST digit of the cycle."
+    },
+    "1.7": {
+      "id": "1.7",
+      "title": "Squares and cubes",
+      "coverage": "Square endings; exponent parity",
+      "learningTarget": "A perfect square is a nonnegative integer squared. Its units digit is only 0,1,4,5,6,9. In prime factorization every exponent must be even. Consecutive squares differ by consecutive odd numbers: (n+1)²−n²=2×n+1. For a perfect cube, prime exponents are multiples of 3.",
+      "why": "Squaring the ten possible final digits yields the six allowed square endings. In prime form n² doubles every exponent; the square-gap identity follows from expansion.",
+      "recognitionCue": "Square root bounds, exponent parity, and consecutive-square differences.",
+      "examples": [
+        {
+          "q": "Example 1. Is 2026 a perfect square?",
+          "sol": "It ends in 6, which is possible, but 45²=2025 and 46²=2116; 2026 is not a square."
+        },
+        {
+          "q": "Example 2. Find smallest positive integer multiplying 72 into a square.",
+          "sol": "72=2³×3²; one factor 2 makes all exponents even, so multiply by 2."
+        },
+        {
+          "q": "Example 3. Find 21²−20² without squaring.",
+          "sol": "Use (21−20)(21+20)=41."
+        }
+      ],
+      "practice": {
+        "easy": "Could an integer ending in 7 be a square?",
+        "medium": "What is the smallest positive integer that can multiply 18 to make a perfect square?",
+        "challenge": "Find integer n if (n+1)²−n²=73."
+      },
+      "answers": {
+        "easy": "No: square endings exclude 7.",
+        "medium": "18=2×3²; multiply by 2.",
+        "challenge": "2×n+1=73, so n=36."
+      },
+      "commonMistake": "An allowed last digit is necessary but NOT sufficient to be a perfect square."
+    },
+    "1.8": {
+      "id": "1.8",
+      "title": "Integer constraints",
+      "coverage": "Consecutive integers; parity; remainder conditions",
+      "learningTarget": "Consecutive integers alternate odd/even; among any k consecutive integers, exactly one is divisible by k. Sum of consecutive integers can be paired. Translate remainder conditions as n=dq+r with 0≤r<d; use listing of possibilities when the range is small. Digit puzzles use place value: a two-digit number is 10×a+b. Here k is a positive integer. In a two-digit numeral with tens digit a and ones digit b, a is from 1 to 9, b is from 0 to 9, and the value is 10 × a + b.",
+      "why": "The residues 0,1,...,k−1 appear exactly once in each run of k consecutive integers. Writing digits by place value converts word puzzles into equations.",
+      "recognitionCue": "Consecutive runs, digit swaps, and simultaneous remainder conditions.",
+      "examples": [
+        {
+          "q": "Example 1. Find sum 21+22+...+39.",
+          "sol": "There are 19 terms; pair first+last=60; sum=19×60/2=570."
+        },
+        {
+          "q": "Example 2. Reversing the digits of a two-digit number gives another two-digit number that is 27 smaller. What is the original tens digit minus its ones digit? Each digit is from 0 to 9; both leading digits are nonzero.",
+          "sol": "10×a+b−(10×b+a)=9 × (a−b)=27; a−b=3."
+        },
+        {
+          "q": "Example 3. Find the smallest integer n greater than 20 that leaves remainder 1 when divided by 4 and remainder 2 when divided by 3.",
+          "sol": "Check 21,25,29,... (1 mod4): 29 leaves 2 mod3; answer 29."
+        }
+      ],
+      "practice": {
+        "easy": "How many even integers occur from 31 through 40 inclusive?",
+        "medium": "Find the sum of all integers from 1 through 40, including both endpoints.",
+        "challenge": "Find the smallest positive integer n that leaves remainder 2 when divided by 5 and remainder 1 when divided by 3."
+      },
+      "answers": {
+        "easy": "32,34,36,38,40: five.",
+        "medium": "40×41/2=820.",
+        "challenge": "2,7,12,17,...; 7 leaves remainder 1 mod3."
+      },
+      "commonMistake": "In “consecutive integers” problems count gaps: 19 terms from 21 to 39, not 18."
+    },
+    "2.1": {
+      "id": "2.1",
+      "title": "Fractions and decimals",
+      "coverage": "Complex fractions; repeating decimals",
+      "learningTarget": "A complex fraction is division: (a/b)/(c/d)=(a/b)×(d/c). Simplify before multiplying. A repeating decimal can be turned into a fraction by aligning the repetition: if x=0.2727..., then 100×x−x=27. When comparing fractions, use common denominators or cross multiplication. In the division formula b, c, and d must be nonzero. A repeating decimal shown with ... repeats the displayed block forever.",
+      "why": "Multiplying by the reciprocal undoes division. Subtracting two shifted versions of a repeating decimal cancels the repeating tail.",
+      "recognitionCue": "Stacked fractions and a visible repeating block.",
+      "examples": [
+        {
+          "q": "Example 1. Simplify (3/4)/(9/10).",
+          "sol": "(3/4)×(10/9)=30/36=5/6."
+        },
+        {
+          "q": "Example 2. Convert 0.363636... to a fraction.",
+          "sol": "Let x=0.3636... . Then 100×x−x=36, so 99×x=36 and x=4/11."
+        },
+        {
+          "q": "Example 3. Which is larger, 5/8 or 7/12?",
+          "sol": "Compare 5×12=60 and 7×8=56; 5/8 is larger."
+        }
+      ],
+      "practice": {
+        "easy": "Simplify (2/3)/(4/5).",
+        "medium": "Convert 0.181818... to a fraction.",
+        "challenge": "Compute 1/(1/2+1/3)."
+      },
+      "answers": {
+        "easy": "2/3×5/4=5/6.",
+        "medium": "18/99=2/11.",
+        "challenge": "Denominator=5/6; reciprocal=6/5."
+      },
+      "commonMistake": "Never multiply the two denominators directly when dividing fractions; invert the SECOND fraction."
+    },
+    "2.2": {
+      "id": "2.2",
+      "title": "Ratios and proportions",
+      "coverage": "Part-to-whole; scaling",
+      "learningTarget": "A ratio a:b compares PARTS; total is a+b parts. To share a total T, multiply by a/(a+b) or b/(a+b). In a proportion, scale both parts by the same factor. If a fixed total is redistributed among more people, preserve the total before dividing.",
+      "why": "A ratio is a pair of quantities of the form ak and bk; their combined total is (a+b)k. The scaling factor k must be common.",
+      "recognitionCue": "Sharing, scaling, class composition, and constant-total redistribution.",
+      "examples": [
+        {
+          "q": "Example 1. Split 72 in the ratio 5:7.",
+          "sol": "There are 12 parts; each is 6, so split into 30 and 42."
+        },
+        {
+          "q": "Example 2. A deck has enough cards to give 4 players 15 cards each, using all the cards. If 6 players instead share the entire deck equally, how many cards does each receive?",
+          "sol": "Total 4×15=60; 60/6=10."
+        },
+        {
+          "q": "Example 3. If boys:girls=3:4 and there are 28 students, how many girls?",
+          "sol": "Seven parts; 4 parts=16 girls."
+        }
+      ],
+      "practice": {
+        "easy": "Divide 40 in ratio 3:5.",
+        "medium": "Positive quantities a,b,c satisfy a:b=2:3 and b:c=6:5. Find a:b:c.",
+        "challenge": "A class has boys:girls=2:3. Exactly 5 boys join, and nobody leaves. The new ratio is 1:1. How many students were originally in the class?"
+      },
+      "answers": {
+        "easy": "8 parts, value 5 each →15 and 25.",
+        "medium": "Scale first by 2 to 4:6; 4:6:5.",
+        "challenge": "2×k+5=3×k so k=5, originally 5×k=25."
+      },
+      "commonMistake": "Do not confuse part-to-part 3:5 with part-to-whole 3:8."
+    },
+    "2.3": {
+      "id": "2.3",
+      "title": "Percent changes",
+      "coverage": "Successive and reverse percentages",
+      "learningTarget": "A percent is “per 100”; convert 15% to factor 0.15. After a p% increase multiply by 1+p/100; after a p% decrease multiply by 1−p/100. Reverse percentages require DIVIDING by the factor. Consecutive changes multiply; they do not usually cancel by addition.",
+      "why": "Percent change is based on the CURRENT base. After a 20% increase, a 20% decrease applies to a larger number.",
+      "recognitionCue": "Discounts, taxes, growth/decay and “original price” reversal.",
+      "examples": [
+        {
+          "q": "Example 1. A $80 item is discounted by 25%. Find sale price.",
+          "sol": "Multiply 80×0.75=$60."
+        },
+        {
+          "q": "Example 2. A price after a 20% increase is $96. What was the original?",
+          "sol": "Original×1.2=96; divide to get $80."
+        },
+        {
+          "q": "Example 3. Start with $100, increase it by 10%, then decrease the new amount by 10%. What is the final amount?",
+          "sol": "100×1.1×0.9=$99, not $100."
+        }
+      ],
+      "practice": {
+        "easy": "Find 15% of 240.",
+        "medium": "After a 30% discount, an item costs $56. What was its original price?",
+        "challenge": "Price rises 25%; what percent decrease restores original price?"
+      },
+      "answers": {
+        "easy": "0.15×240=36.",
+        "medium": "56/0.7=$80.",
+        "challenge": "New is 1.25 old; decrease 0.25/1.25=20%."
+      },
+      "commonMistake": "Equal increase and decrease percentages generally do not undo each other."
+    },
+    "2.4": {
+      "id": "2.4",
+      "title": "Rates and mixtures",
+      "coverage": "Weighted averages; concentrations",
+      "learningTarget": "Rate is amount per unit time: distance=rate×time; for mixtures track amount of pure ingredient (concentration×volume). Weighted mean is total weighted contribution divided by total weight. Keep units consistent before calculating. In these liquid-mixture questions, percentages are by volume, liquids are well mixed, and the mixed volumes add without loss.",
+      "why": "A mean or concentration is conserved by accounting for TOTAL quantity and TOTAL relevant contribution, not averaging percentages unweighted.",
+      "recognitionCue": "Mixed liquids, speed and weighted scores.",
+      "examples": [
+        {
+          "q": "Example 1. Mix 2 liters of 20% juice with 3 liters of 40% juice. What percentage of the mixture is juice? Assume percentages are by volume and volumes add without loss.",
+          "sol": "Pure juice=0.4+1.2=1.6 L; total=5 L; 1.6/5=32%."
+        },
+        {
+          "q": "Example 2. A student scores 80 on the first test and 90 on the second. The second test counts twice as much as the first. What is the weighted average?",
+          "sol": "(80+2×90)/3=260/3≈86.7."
+        },
+        {
+          "q": "Example 3. A traveler covers 120 miles in 3 hours. What is the average speed in miles per hour?",
+          "sol": "120/3=40 miles per hour."
+        }
+      ],
+      "practice": {
+        "easy": "A walker travels 15 miles in 5 hours. What is the average speed in miles per hour?",
+        "medium": "Mix 4 liters of 25% solution with 6 liters of 50% solution of the same ingredient. What is the new concentration? Assume percentages are by volume and volumes add without loss.",
+        "challenge": "A course grade gives 30% weight to quizzes and 70% to tests. A student has a quiz average of 80 and test average of 95, both out of 100. What is the final weighted grade?"
+      },
+      "answers": {
+        "easy": "3 mph.",
+        "medium": "(1+3)/10=40%.",
+        "challenge": "0.3×80+0.7×95=90.5."
+      },
+      "commonMistake": "Averages of percentages only work unweighted when the quantities are equal."
+    },
+    "2.5": {
+      "id": "2.5",
+      "title": "Arithmetic shortcuts",
+      "coverage": "Estimation; cancellation; number sense",
+      "learningTarget": "Cancel common factors before multiplying, group terms to make tens/hundreds, and estimate before choosing an answer. Use distributive property to change hard products into easier pieces. An estimate should help detect mistakes, not replace exact work when answers are close.",
+      "why": "Commutativity and distributivity preserve arithmetic values; cross-cancellation is valid because numerator and denominator contain equal nonzero factors.",
+      "recognitionCue": "Large products, compound fractions, and close multiple-choice options.",
+      "examples": [
+        {
+          "q": "Example 1. Compute 25×48 mentally.",
+          "sol": "25×(50−2)=1250−50=1200."
+        },
+        {
+          "q": "Example 2. Simplify (18×35)/(21×30).",
+          "sol": "Cancel 18/30=3/5 and 35/21=5/3; product 1."
+        },
+        {
+          "q": "Example 3. Estimate 198×51.",
+          "sol": "About 200×50=10,000. Exact 198×(50+1)=10,098."
+        }
+      ],
+      "practice": {
+        "easy": "Compute 125×16.",
+        "medium": "Simplify (14×45)/(21×30).",
+        "challenge": "Compute 999×37 without long multiplication."
+      },
+      "answers": {
+        "easy": "(125×8)×2=1000×2=2000.",
+        "medium": "14/21×45/30=(2/3)×(3/2)=1.",
+        "challenge": "(1000−1)×37=37,000−37=36,963."
+      },
+      "commonMistake": "Never “cancel” terms across addition: (a+b)/a is not equal to b."
+    },
+    "3.1": {
+      "id": "3.1",
+      "title": "Expressions and identities",
+      "coverage": "Distributive property; difference of squares",
+      "learningTarget": "Distribute a(b+c)=a × b+ac; factor backwards by finding a common factor. Use a²−b²=(a−b)(a+b). Recognize familiar squared expressions, but do not assume a²+b²=(a+b)².",
+      "why": "The identities follow by multiplying out parentheses: (a−b)(a+b)=a²−b² because middle terms cancel.",
+      "recognitionCue": "Products around a round number, factored expressions, variable puzzles.",
+      "examples": [
+        {
+          "q": "Example 1. Compute 103×97 mentally.",
+          "sol": "(100+3)(100−3)=10000−9=9991."
+        },
+        {
+          "q": "Example 2. For a real number x, factor 12 × x+18.",
+          "sol": "GCD of coefficients 6; 6 × (2×x+3)."
+        },
+        {
+          "q": "Example 3. For a real number x, expand (x+4)².",
+          "sol": "x²+8×x+16; middle term is 2×x×4."
+        }
+      ],
+      "practice": {
+        "easy": "For a real number x, expand 3 × (x+5).",
+        "medium": "Compute 52²−48².",
+        "challenge": "Real numbers x and y satisfy x+y=17 and x−y=5. Find x²−y²."
+      },
+      "answers": {
+        "easy": "3×x+15.",
+        "medium": "(52−48)(52+48)=4×100=400.",
+        "challenge": "(x+y)(x−y)=17×5=85."
+      },
+      "commonMistake": "Be alert for a missing middle term in squared binomials."
+    },
+    "3.2": {
+      "id": "3.2",
+      "title": "Linear equations",
+      "coverage": "Equations with fractions; translation",
+      "learningTarget": "Translate each phrase into an equation, define a variable with units, then undo operations on both sides. Clear denominators by multiplying EVERY term by the least common denominator. Check by substitution into the story.",
+      "why": "An equation says two quantities are equal; applying the same reversible operation to both sides preserves equality.",
+      "recognitionCue": "“How many”, “greater than”, and simultaneous verbal constraints.",
+      "examples": [
+        {
+          "q": "Example 1. Solve 3×x+7=34. Here x is a real number.",
+          "sol": "Subtract 7: 3×x=27; divide by 3: x=9."
+        },
+        {
+          "q": "Example 2. Solve x/3+x/4=14. Here x is a real number.",
+          "sol": "Multiply all terms by 12: 4×x+3×x=168; x=24."
+        },
+        {
+          "q": "Example 3. Add 6 to a real number, then double the result to get 30. Find the original number.",
+          "sol": "2 × (x+6)=30 → x+6=15 → x=9."
+        }
+      ],
+      "practice": {
+        "easy": "Solve 5×x−8=27. Here x is a real number.",
+        "medium": "Solve (x+2)/3=(x−1)/2. Here x is a real number.",
+        "challenge": "A number is 7 less than twice another; their sum is 29. Find both."
+      },
+      "answers": {
+        "easy": "5×x=35, x=7.",
+        "medium": "2×x+4=3×x−3; x=7.",
+        "challenge": "Let second x, first 2×x−7. 3×x−7=29 → x=12; first=17."
+      },
+      "commonMistake": "If multiplying by an LCD, multiply both sides and every addend, not just the first fraction."
+    },
+    "3.3": {
+      "id": "3.3",
+      "title": "Systems of equations",
+      "coverage": "Substitution; elimination",
+      "learningTarget": "Two equations in two unknowns can be solved by substitution or elimination. Substitution is best when one variable is already isolated; elimination when coefficients match or can be made opposites. Always check BOTH equations.",
+      "why": "If two expressions equal the same quantity they equal each other; adding equations preserves equality and can remove a variable.",
+      "recognitionCue": "Two unknown prices, ages, counts, or digit values.",
+      "examples": [
+        {
+          "q": "Example 1. Solve x+y=14, x−y=4. Here x and y are real numbers.",
+          "sol": "Add: 2×x=18 so x=9; y=5."
+        },
+        {
+          "q": "Example 2. Solve 2×x+3×y=21 and x+y=8. Here x and y are real numbers.",
+          "sol": "From x=8−y, 16−2×y+3×y=21 → y=5, x=3."
+        },
+        {
+          "q": "Example 3. Two pens and one notebook cost $11. One pen and one notebook cost $7. Each type has a fixed price. What does one pen cost, and what does one notebook cost?",
+          "sol": "Subtract equations: pen=$4, notebook=$3."
+        }
+      ],
+      "practice": {
+        "easy": "x+y=10, x−y=2. Find x,y. Here x and y are real numbers.",
+        "medium": "2×a+b=17, a+b=11. Find a,b. Here a and b are real numbers.",
+        "challenge": "3×x+2×y=26, x+y=9. Find x,y. Here x and y are real numbers."
+      },
+      "answers": {
+        "easy": "x=6,y=4.",
+        "medium": "Subtract to get a=6, b=5.",
+        "challenge": "y=9−x; 3×x+18−2×x=26 → x=8,y=1."
+      },
+      "commonMistake": "Do not add equations if variables are not aligned; choose a deliberate elimination strategy."
+    },
+    "3.4": {
+      "id": "3.4",
+      "title": "Inequalities",
+      "coverage": "Bounds and integer solutions",
+      "learningTarget": "An inequality describes a range. Add and subtract as in equations; when multiplying/dividing by a NEGATIVE, reverse the inequality sign. If integer solutions are requested, identify the boundary and explicitly count allowable integers. Absolute value |x| is distance from zero.",
+      "why": "Multiplying by a negative flips the number line order: 2<3 but −2>−3. Strict inequalities exclude endpoints.",
+      "recognitionCue": "Range restrictions, integer counting, “at least/at most.”",
+      "examples": [
+        {
+          "q": "Example 1. Solve 5−2×x<13. Here x is a real number.",
+          "sol": "Subtract 5: −2×x<8. Divide by −2 and reverse: x>−4."
+        },
+        {
+          "q": "Example 2. How many integers satisfy 2<x≤7?",
+          "sol": "3,4,5,6,7: five integers."
+        },
+        {
+          "q": "Example 3. Solve |x|≤3 for integers.",
+          "sol": "Integers −3,−2,−1,0,1,2,3, seven values."
+        }
+      ],
+      "practice": {
+        "easy": "Solve x+7>12. Here x is a real number.",
+        "medium": "Solve 9−3×x≥0. Here x is a real number.",
+        "challenge": "Count integers x with −2≤2×x+1<9."
+      },
+      "answers": {
+        "easy": "x>5.",
+        "medium": "−3×x≥−9; reverse when dividing: x≤3.",
+        "challenge": "−3≤2×x<8; −1.5≤x<4 → −1,0,1,2,3: five."
+      },
+      "commonMistake": "Strict > is not ≥; do not include excluded endpoints."
+    },
+    "3.5": {
+      "id": "3.5",
+      "title": "Quadratics and factoring",
+      "coverage": "Simple quadratics; roots",
+      "learningTarget": "Factor easy quadratics to make a product zero. If (x−a)(x−b)=0 then x=a or b. Completing the square and quadratic formula are enrichment; AMC 8 often uses integer roots or square patterns. A word problem may exclude one algebraic root.",
+      "why": "A product of real numbers equals zero only if at least one factor is zero. Factoring rewrites a quadratic as a product without changing the equation.",
+      "recognitionCue": "Quadratic products, area formulas, consecutive products.",
+      "examples": [
+        {
+          "q": "Example 1. Find all real solutions x to x²−7 × x+12=0.",
+          "sol": "Factor (x−3)(x−4)=0; roots 3 and 4."
+        },
+        {
+          "q": "Example 2. Find all real solutions x to x²=49.",
+          "sol": "x=7 or x=−7; both square to 49."
+        },
+        {
+          "q": "Example 3. A rectangle has positive side lengths x cm and x+3 cm, and area 40 square cm. Find x.",
+          "sol": "x(x+3)=40; x²+3×x−40=(x+8)(x−5), so x=5."
+        }
+      ],
+      "practice": {
+        "easy": "Find all real solutions x to x²−9=0.",
+        "medium": "Find all real solutions x to x²−5 × x+6=0.",
+        "challenge": "Positive integer x satisfies x(x+1)=56. Find x."
+      },
+      "answers": {
+        "easy": "x=±3.",
+        "medium": "(x−2)(x−3)=0; x=2 or 3.",
+        "challenge": "7×8=56; x=7."
+      },
+      "commonMistake": "If solving x²=a, consider both signs unless the context says positive."
+    },
+    "3.6": {
+      "id": "3.6",
+      "title": "Functions and coordinates",
+      "coverage": "Input-output rules; graph reading",
+      "learningTarget": "A function rule assigns one output per input. Evaluate by substitution; find an input by working backwards. Coordinates are ordered pairs (x,y). Read the horizontal axis before vertical and distinguish x-intercept from y-intercept. For linear graphs, slope means change in y divided by change in x.",
+      "why": "A coordinate chart encodes an input-output relation; rate of change compares output difference with input difference.",
+      "recognitionCue": "Input-output tables and points on the coordinate plane.",
+      "examples": [
+        {
+          "q": "Example 1. For every real input x, f(x)=2 × x²−3. Find f(4).",
+          "sol": "2×16−3=29."
+        },
+        {
+          "q": "Example 2. For every real input x, g(x)=3 × x+5. Find the input x for which g(x)=20.",
+          "sol": "3×x+5=20 → x=5."
+        },
+        {
+          "q": "Example 3. Find the slope of the line through points (1,2) and (5,10).",
+          "sol": "(10−2)/(5−1)=8/4=2."
+        }
+      ],
+      "practice": {
+        "easy": "For every real input x, f(x)=x²+1. Find f(−2).",
+        "medium": "A line has equation y=4 × x−7. What is its x-coordinate when y=9?",
+        "challenge": "A line passes through (2,5) and (6,13). What is its y-coordinate when x=10?"
+      },
+      "answers": {
+        "easy": "4+1=5.",
+        "medium": "4×x−7=9 → x=4.",
+        "challenge": "Slope=8/4=2; y increases 8 more →21."
+      },
+      "commonMistake": "Do not confuse f(4) with f×4; graph coordinates must be read in order."
+    }
+  },
+  "labs": {
+    "NT-01": {
+      "id": "NT-01",
+      "title": "Divisibility from the final digits",
+      "studentsWill": "Choose the shortest divisibility test for 2, 4, 5, 8, and 10; explain why the final one, two, or three digits suffice.",
+      "warmup": {
+        "ask": "Explain why 7,827 and 827 have the same remainder upon division by 5.",
+        "instruction": "Keep place value visible: write 827 = 82×10 + 7. For the 8-test, students may divide the three-digit suffix normally; the shortcut reduces the size of the division, not the arithmetic principle."
+      },
+      "methods": [
+        {
+          "name": "Method A Tests for 2, 5, and 10",
+          "teach": "For division by 2, inspect whether the last digit is even. For 5, the final digit must be 0 or 5. For 10, it must be 0. To find the remainder modulo 5, divide ONLY the last digit by 5.",
+          "why": "Any nonnegative integer can be written as 10 × k + d, where k is a nonnegative integer and d is its ones digit from 0 to 9. The first term is divisible by both 2 and 5, so the remainder on division by either divisor depends only on d.",
+          "example": {
+            "q": "What is the remainder when 827 is divided by 5?",
+            "sol": "Write 827 = 820 + 7. The 820 contributes remainder 0; 7 = 5 + 2. Thus the remainder is 2. No long division is needed."
+          },
+          "mistake": "Do not apply the last-digit-only rule for division by 3, 7, or 9."
+        },
+        {
+          "name": "Method B Tests for 4 and 8",
+          "teach": "For 4 use the final two digits. For 8 use the final three digits. Divide this small ending by the divisor, even when the full number is enormous.",
+          "why": "100 is divisible by 4 and 1000 is divisible by 8. Therefore all earlier place-value blocks contribute remainder 0.",
+          "example": {
+            "q": "Is 53,624 divisible by 8?",
+            "sol": "Look only at 624. Since 624 = 8 × 78, the full number is divisible by 8. For division by 4, even the final 24 would suffice."
+          },
+          "mistake": "“The last digit is even” is not enough to conclude divisibility by 4 or 8."
+        },
+        {
+          "name": "Method C Combine requirements, then check the last digits",
+          "teach": "A number divisible by both 2 and 5 is divisible by 10. A number divisible by 8 is automatically divisible by 4 and 2. Decide what the stronger requirement already guarantees.",
+          "why": "Divisibility rules have logical overlap: each multiple of 8 is also a multiple of 4, but not every multiple of 4 is a multiple of 8.",
+          "example": {
+            "q": "What is the smallest nonnegative integer that can be added to 1,236 to make the result divisible by 8?",
+            "sol": "The final 236 leaves remainder 4 when divided by 8 (232 is a multiple of 8). Add 8 − 4 = 4, giving 1,240."
+          },
+          "mistake": "Never add the remainder itself unless it happens to equal the distance to the next multiple."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Is 7,438 divisible by 2?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "What is the remainder when 1,392 is divided by 5?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "Is 6,340 divisible by 10?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "Is 93,516 divisible by 4?"
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "What remainder does 28,750 leave when divided by 8?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "What is the greatest three-digit multiple of 10 less than 627?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "What smallest positive integer must be added to 9,998 to make a multiple of 8?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "How many three-digit numbers can be formed using three different digits chosen from 0, 2, 5, 8, with no leading zero, that are divisible by 10?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "A number ends in 344. Is it divisible by 8, 4, and 2?"
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "Yes — The final digit 8 is even."
+        },
+        {
+          "n": "02",
+          "a": "2 — Last digit 2 gives remainder 2 modulo 5."
+        },
+        {
+          "n": "03",
+          "a": "Yes — The last digit is 0."
+        },
+        {
+          "n": "04",
+          "a": "Yes — Last two digits 16 are divisible by 4."
+        },
+        {
+          "n": "05",
+          "a": "6 — Only 750 matters; 750 = 8×93 + 6."
+        },
+        {
+          "n": "06",
+          "a": "620 — Numbers divisible by 10 end in 0; 620 is the largest below 627."
+        },
+        {
+          "n": "07",
+          "a": "2 — The ending 998 leaves remainder 6 mod 8, so add 2."
+        },
+        {
+          "n": "08",
+          "a": "6 — The final digit is fixed at 0. Choose the hundreds digit 3 ways and tens digit 2 ways: 3×2=6."
+        },
+        {
+          "n": "09",
+          "a": "All three — 344 = 8×43, which guarantees divisibility by 8, 4, and 2."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "1994 AMC 8 — Problem 6",
+          "url": "https://live.poshenloh.com/past-contests/amc8/1994/problem/6"
+        },
+        {
+          "text": "2018 AMC 8 — Problem 7",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2018/problem/7"
+        },
+        {
+          "text": "2025 AMC 8 — Problem 6",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2025/problem/6"
+        }
+      ]
+    },
+    "NT-02": {
+      "id": "NT-02",
+      "title": "Digit sums: 3, 9, and combined divisibility",
+      "studentsWill": "Solve remainders modulo 3 and 9 quickly; distinguish digit-sum rules from general long division.",
+      "warmup": {
+        "ask": "Why does the digit-sum trick work for 9 but not generally for 7?",
+        "instruction": "Model with place-value blocks: 1000=999+1. Prompt students to explain how each digit migrates into the sum. For the counting question the 4-digit number \"36x4\" (digits 3, 6, x, 4 in order; each letter is a digit from 0 to 9, and repeated letters mean the same digit), carefully enumerate x=2,5,8."
+      },
+      "methods": [
+        {
+          "name": "Method A The digit-sum rule for 9",
+          "teach": "Add the decimal digits, then divide that sum by 9 and take its remainder from 0 through 8. You may repeatedly add digits to simplify, but a final digit sum of 9 means remainder 0, not 9.",
+          "why": "Because 10 = 9 + 1, every power of 10 has remainder 1 modulo 9. Hence 2026 and 2+0+2+6 have identical remainders.",
+          "example": {
+            "q": "Without long division, find the remainder when 2026 is divided by 9.",
+            "sol": "2+0+2+6 = 10, and 10 = 9+1, so 2026 mod 9 = 1. Check: 2026 = 9×225 + 1."
+          },
+          "mistake": "A digit sum that is a multiple of 9 gives remainder 0. The answer to a remainder question is never 9 when dividing by 9."
+        },
+        {
+          "name": "Method B Digit sums for 3",
+          "teach": "The same digit-sum shortcut works for division by 3, because 10 has remainder 1 modulo 3. If the digit sum is 15, the original number is divisible by 3.",
+          "why": "Any power of 10 is 1 modulo 3; expanded place value gives the same remainder as the digit sum.",
+          "example": {
+            "q": "Is 84,321 divisible by 3? What remainder does it leave when divided by 9?",
+            "sol": "The digit sum is 8+4+3+2+1 = 18. It is divisible by both 3 and 9; each remainder is 0."
+          },
+          "mistake": "Being divisible by 3 does not imply being divisible by 9 (e.g., 12)."
+        },
+        {
+          "name": "Method C Combine the 2/3 test to test 6; solve missing digits",
+          "teach": "Divisible by 6 means divisible by both 2 and 3. If a digit is missing, use the known digit sum as an equation, then check any additional final-digit requirement.",
+          "why": "Since 6=2×3 and 2 and 3 share no factor, divisibility by both is equivalent to divisibility by 6.",
+          "example": {
+            "q": "Find digit x so that the 3-digit number \"4x2\" (digits 4, x, 2 in order; each letter is a digit from 0 to 9, and repeated letters mean the same digit) is divisible by 9.",
+            "sol": "The digit sum is 4+x+2 = 6+x. Among x=0,...,9, 6+x must be 9 (or 18, but that would demand x=12). Thus x=3."
+          },
+          "mistake": "For a divisor such as 12, one must test both 3 and 4—not merely 2 and 3."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "What is the remainder when 2026 is divided by 9?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "Is 54,321 divisible by 3?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "What remainder does 6,318 leave upon division by 9?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "What remainder does 78,456 leave when divided by 3?"
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "Let x be a digit from 0 to 9. Find x so that the three-digit number \"52x\", with hundreds digit 5, tens digit 2, and ones digit x, is divisible by 9."
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "Is 8,154 divisible by 6?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "What is the remainder when 9,999,997 is divided by 9?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "How many digits x make the 4-digit number \"36x4\" (digits 3, 6, x, 4 in order; each letter is a digit from 0 to 9, and repeated letters mean the same digit) divisible by 6?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "Find the smallest digit x for which the 4-digit number \"7x56\" (digits 7, x, 5, 6 in order; each letter is a digit from 0 to 9, and repeated letters mean the same digit) is divisible by 9 and 2."
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "1 — Digit sum 10 has remainder 1 modulo 9."
+        },
+        {
+          "n": "02",
+          "a": "Yes — Digit sum 5+4+3+2+1=15, which is divisible by 3."
+        },
+        {
+          "n": "03",
+          "a": "0 — Digit sum 18 is a multiple of 9."
+        },
+        {
+          "n": "04",
+          "a": "0 — Digit sum 7+8+4+5+6=30, so remainder 0."
+        },
+        {
+          "n": "05",
+          "a": "2 — Digit sum is 7+x, so x=2."
+        },
+        {
+          "n": "06",
+          "a": "Yes — It ends even and digit sum 18 is divisible by 3."
+        },
+        {
+          "n": "07",
+          "a": "7 — Digit sum is 9+9+9+9+9+9+7=61; 61 mod 9=7."
+        },
+        {
+          "n": "08",
+          "a": "3 — Last digit 4 is even. 3+6+x+4=13+x is divisible by 3 for x=2, 5, or 8: three digits."
+        },
+        {
+          "n": "09",
+          "a": "0 — 7+x+5+6=18+x; x=0 or 9. Smallest x=0; ending 6 is even."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "2013 AMC 8 — Problem 1",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2013/problem/1"
+        },
+        {
+          "text": "2017 AMC 8 — Problem 8",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2017/problem/8"
+        },
+        {
+          "text": "2024 AMC 8 — Problem 5",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2024/problem/5"
+        }
+      ]
+    },
+    "NT-03": {
+      "id": "NT-03",
+      "title": "Place value, tests for 11, and missing digits",
+      "studentsWill": "Write two- and three-digit numbers algebraically; use the alternating digit-sum test for 11.",
+      "warmup": {
+        "ask": "What is the difference between a number 10×a+b and the sum of its digits a+b?",
+        "instruction": "Insist on writing the place-value equation before manipulating unknown digits. Some puzzles deliberately have no possible digit; students should be comfortable proving impossibility."
+      },
+      "methods": [
+        {
+          "name": "Method A Expanded decimal notation",
+          "teach": "In a two-digit numeral with tens digit a and ones digit b, a is a digit from 1 to 9 and b is a digit from 0 to 9. Its value is 10 × a + b. A three-digit numeral with digits a,b,c has value 100 × a + 10 × b + c, with a nonzero. Repeated letters in a numeral always mean the same digit.",
+          "why": "The symbols a,b are digits, not place-value-independent numbers. Replacing digits with variables turns a word puzzle into a short equation.",
+          "example": {
+            "q": "A two-digit number has digit sum 11 and tens digit 3 more than its ones digit. Find it. Each digit is from 0 to 9, and the tens digit is nonzero.",
+            "sol": "Let tens digit a and ones digit b. a+b=11, a−b=3. Adding gives 2×a=14, so a=7 and b=4. Number 74."
+          },
+          "mistake": "A leading digit cannot be 0; and 10×a+b differs from a+b."
+        },
+        {
+          "name": "Method B Divisibility by 11 using alternating sums",
+          "teach": "From the right, alternate adding and subtracting digits. If the alternating sum is a multiple of 11 (including 0), then the number is divisible by 11.",
+          "why": "Because 10 ≡ −1 (mod 11), place values alternate 1, −1, 1, −1, ... . This gives the alternating digit sum.",
+          "example": {
+            "q": "Is 4,851 divisible by 11?",
+            "sol": "Compute 1−5+8−4 = 0. Zero is divisible by 11, so 4,851 is divisible by 11 (11×441)."
+          },
+          "mistake": "Keep the plus/minus pattern consistent; start from either end provided signs alternate."
+        },
+        {
+          "name": "Method C Digit constraints and elimination",
+          "teach": "Combine a digit-sum constraint with divisibility. A missing digit is an integer from 0 to 9; test only values satisfying the appropriate modular condition.",
+          "why": "The same place-value expression can satisfy two restrictions. Narrow candidates algebraically, then check endpoints and digit bounds.",
+          "example": {
+            "q": "Find digit x for which the 3-digit number \"7x7\" (digits 7, x, 7 in order; each letter is a digit from 0 to 9, and repeated letters mean the same digit) is divisible by 11.",
+            "sol": "Alternating sum 7−x+7 = 14−x. The only multiple of 11 possible is 11, so x=3; 737 = 11×67."
+          },
+          "mistake": "If there are several candidate multiples of 11, do not assume the alternating sum must be 0."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Write a place-value expression for the two-digit number whose tens digit is a and ones digit is 6, where a is a digit from 1 to 9."
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "Is 1,331 divisible by 11?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "What number has tens digit 6 and ones digit 2?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "Let x be a digit from 0 to 9. Find x if the three-digit number \"5x2\", with hundreds digit 5, tens digit x, and ones digit 2, is divisible by 11."
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "Find the two-digit number whose digit sum is 9 and tens digit exceeds ones digit by 1. Each digit is from 0 to 9, and the tens digit is nonzero."
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "Is 27,896 divisible by 11?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "Find the largest three-digit multiple of 11 with identical first and last digits."
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "A two-digit number becomes 27 larger when its digits are reversed. By how much does its original ones digit exceed its tens digit? Both the original and reversed numbers have nonzero tens digits; each digit is from 0 to 9."
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "Let x be a digit from 0 to 9. Find all possible x for which the four-digit number \"8x53\", with digits 8,x,5,3 in that order, is divisible by 11."
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "10×a+6 — The tens contributes 10×a and ones contributes 6."
+        },
+        {
+          "n": "02",
+          "a": "Yes — 1−3+3−1=0."
+        },
+        {
+          "n": "03",
+          "a": "62 — Expanded notation: 10×6+2=62."
+        },
+        {
+          "n": "04",
+          "a": "7 — 2−x+5=7−x must be 0; x=7. 572=11×52."
+        },
+        {
+          "n": "05",
+          "a": "54 — a+b=9 and a−b=1, so a=5, b=4."
+        },
+        {
+          "n": "06",
+          "a": "Yes — 6−9+8−7+2 = 0, so it is divisible by 11."
+        },
+        {
+          "n": "07",
+          "a": "979 — Write the numeral as \"aba\", with digits a,b,a in that order, a from 1 to 9 and b from 0 to 9. Repeated a means the same digit. The alternating sum is 2 × a−b. The largest possible hundreds digit is a=9; divisibility by 11 then requires 18−b=11, so b=7. Thus 979=11 × 89 is the largest."
+        },
+        {
+          "n": "08",
+          "a": "3 — (10×b+a)−(10×a+b)=9 × (b−a)=27, so b−a=3."
+        },
+        {
+          "n": "09",
+          "a": "No possible digit — 3−5+x−8=x−10 ranges from −10 to −1 as x runs 0..9, so it cannot be a multiple of 11."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "2006 AMC 8 — Problem 11",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2006/problem/11"
+        },
+        {
+          "text": "2014 AMC 8 — Problem 8",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2014/problem/8"
+        },
+        {
+          "text": "2018 AMC 8 — Problem 14",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2018/problem/14"
+        }
+      ]
+    },
+    "NT-04": {
+      "id": "NT-04",
+      "title": "Primes and prime factorization",
+      "studentsWill": "Test small primes efficiently, factor integers systematically, and use the unique factorization idea to answer constraints.",
+      "warmup": {
+        "ask": "Why is it enough to test prime divisors only up to √N?",
+        "instruction": "Display a factor tree and its exponential form side-by-side. The perfect-cube problem is an extension of the same exponent idea, not a new memorized rule."
+      },
+      "methods": [
+        {
+          "name": "Method A Prime vs. composite; test up to the square root",
+          "teach": "A prime has exactly two positive divisors: 1 and itself. For a number N, only trial-divide by primes up to √N; if a composite factorization exists, one factor must be at most √N.",
+          "why": "If N=a×b and both a,b exceeded √N, their product would exceed N, which is impossible.",
+          "example": {
+            "q": "Is 97 prime?",
+            "sol": "√97 is less than 10. Check 2,3,5,7 only. 97 is odd; digit sum 16; last digit is not 0 or 5; 7×13=91, 7×14=98. None divides, so 97 is prime."
+          },
+          "mistake": "1 is not prime; do not check all numbers from 2 to N−1."
+        },
+        {
+          "name": "Method B Factor trees and exponent notation",
+          "teach": "Divide repeatedly by small primes until only primes remain. Write repetitions as powers, such as 360=2³×3²×5.",
+          "why": "Every integer greater than 1 has a prime factorization, unique up to rearrangement. Grouping factors does not change the final prime powers.",
+          "example": {
+            "q": "Prime-factorize 756.",
+            "sol": "756=2×378=2²×189=2²×3³×7. Check 4×27×7=756."
+          },
+          "mistake": "A factor such as 9 is composite; continue until every factor is prime."
+        },
+        {
+          "name": "Method C Use factorization to infer possible values",
+          "teach": "If positive integers a and b have product a × b with prime factors only 2, 3, and 7, neither factor can introduce a different prime. To make a product a perfect square, each prime exponent in its prime factorization must be even.",
+          "why": "Multiplying numbers adds their prime exponents. A perfect-square product needs even exponents across every prime.",
+          "example": {
+            "q": "What is the smallest positive integer k for which 90 × k is a perfect square?",
+            "sol": "90=2×3²×5. The 2 and 5 exponents are odd. Multiply by 2×5=10; 90×10=900=30²."
+          },
+          "mistake": "Do not multiply by the whole number again when only a few prime exponents need correction."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Is 29 prime?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "Prime-factorize 84."
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "Is 1 a prime number?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "Find the prime factorization of 540."
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "Is 91 prime?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "What is the smallest positive integer k for which 12 × k is a perfect square?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "What is the smallest positive integer k for which 72 × k is a perfect cube?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "A number has prime factorization 2³×3²×5. What is the number?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "Find the smallest prime greater than 100."
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "Yes — Only possible prime divisors ≤√29 are 2,3,5; none works."
+        },
+        {
+          "n": "02",
+          "a": "2² × 3 × 7 — 84=4×21=2²×3×7."
+        },
+        {
+          "n": "03",
+          "a": "No — Primes have exactly two positive divisors; 1 has only one."
+        },
+        {
+          "n": "04",
+          "a": "2² × 3³ × 5 — 540=54×10=(2×3³)(2×5)."
+        },
+        {
+          "n": "05",
+          "a": "No — 91=7×13; √91<10 and 7 divides."
+        },
+        {
+          "n": "06",
+          "a": "3 — 12=2²×3; add one factor of 3 to get 36."
+        },
+        {
+          "n": "07",
+          "a": "3 — 72=2³×3². For a cube exponents must be multiples of 3; multiply by 3 to get 216=6³."
+        },
+        {
+          "n": "08",
+          "a": "360 — 8×9×5=360."
+        },
+        {
+          "n": "09",
+          "a": "101 — 101 is not divisible by 2,3,5,7; √101 is about 10.05, so 101 is prime."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "2007 AMC 8 — Problem 3",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2007/problem/3"
+        },
+        {
+          "text": "2012 AMC 8 — Problem 18",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2012/problem/18"
+        },
+        {
+          "text": "2016 AMC 8 — Problem 9",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2016/problem/9"
+        }
+      ]
+    },
+    "NT-05": {
+      "id": "NT-05",
+      "title": "Counting factors, factor pairs, and squares",
+      "studentsWill": "Count divisors using prime exponents and avoid double-counting square-root factor pairs.",
+      "warmup": {
+        "ask": "Why does a perfect square have an odd number of positive divisors?",
+        "instruction": "For restrictions such as “multiples of 6,” impose the minimum exponents on BOTH primes; the product rule remains valid."
+      },
+      "methods": [
+        {
+          "name": "Method A Count the positive divisors",
+          "teach": "Let N be a positive integer with prime factorization p^a × q^b × ... , where p,q,... are distinct primes and a,b,... are nonnegative integers. A positive divisor chooses each exponent independently from 0 through the exponent in N. Multiply the numbers of choices: (a+1) × (b+1) × ... .",
+          "why": "Every combination of allowed prime exponents yields exactly one divisor. Product rule counts all such combinations once.",
+          "example": {
+            "q": "How many positive divisors does 72 have?",
+            "sol": "72=2³×3². A divisor can use 0,1,2,3 copies of 2 (4 choices), and 0,1,2 copies of 3 (3 choices). Total 4×3=12 divisors."
+          },
+          "mistake": "Do NOT add the prime exponents or omit the +1."
+        },
+        {
+          "name": "Method B Factor-pair reasoning",
+          "teach": "Divisors often appear in pairs d and N/d. For a nonsquare, each pair has two distinct divisors. For a square, one middle factor √N is paired with itself.",
+          "why": "When N is a square, exactly one divisor lies at the center of the pairing, so the number of divisors is odd.",
+          "example": {
+            "q": "List all positive factor pairs of 36, with the smaller factor first and each pair counted once.",
+            "sol": "(1,36), (2,18), (3,12), (4,9), (6,6). There are 9 distinct positive divisors because the last pair contributes 6 only once."
+          },
+          "mistake": "Counting ordered pairs (2,18) and (18,2) doubles factor pairs."
+        },
+        {
+          "name": "Method C Counting under restrictions",
+          "teach": "To count divisors with restrictions, control the allowed prime exponents. For even divisors the 2-exponent cannot be 0. For multiples of 3, the 3-exponent cannot be 0.",
+          "why": "A restriction removes exponent choices before multiplication; other primes retain their full ranges.",
+          "example": {
+            "q": "How many even divisors does 72 have?",
+            "sol": "72=2³×3². For even divisors the 2 exponent is 1,2,3 (3 choices); the 3 exponent is 0,1,2 (3 choices). Answer 9."
+          },
+          "mistake": "A number can be a divisor and a multiple of a specified smaller factor at the same time."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "How many positive divisors does 20 have?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "List the positive factor pairs of 18. Count each pair only once, writing its smaller factor first."
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "Does 49 have an odd or even number of positive divisors?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "How many positive divisors does 360 have?"
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "How many even divisors does 36 have?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "How many factor pairs of 100 use two different positive factors? Count each pair only once, writing its smaller factor first."
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "How many divisors of 144 are multiples of 6?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "Find the smallest positive integer with exactly 6 positive divisors."
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "How many positive divisors of 225 are perfect squares?"
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "6 — 20=2²×5, so (2+1)(1+1)=6."
+        },
+        {
+          "n": "02",
+          "a": "(1,18), (2,9), (3,6) — Every pair has product 18."
+        },
+        {
+          "n": "03",
+          "a": "Odd — 49 is a square: (1,49), (7,7), giving 3 divisors."
+        },
+        {
+          "n": "04",
+          "a": "24 — 360=2³×3²×5, so 4×3×2=24."
+        },
+        {
+          "n": "05",
+          "a": "6 — 36=2²×3²; choose 2-power 1 or 2 (2 choices) and 3-power 0,1,2 (3 choices): 6."
+        },
+        {
+          "n": "06",
+          "a": "4 — Pairs (1,100),(2,50),(4,25),(5,20); (10,10) uses equal factors."
+        },
+        {
+          "n": "07",
+          "a": "8 — 144=2⁴×3². Exponents of both primes must be positive: 4×2=8."
+        },
+        {
+          "n": "08",
+          "a": "12 — The possibilities are p⁵ or p²q with distinct primes. 12=2²×3 has 6 and is smaller than 2⁵=32 and other possibilities."
+        },
+        {
+          "n": "09",
+          "a": "4 — 225=3²×5². Square divisors choose exponents 0 or 2 for each prime: 2×2=4."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "1997 AMC 8 — Problem 11",
+          "url": "https://live.poshenloh.com/past-contests/amc8/1997/problem/11"
+        },
+        {
+          "text": "2015 AMC 8 — Problem 22",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2015/problem/22"
+        },
+        {
+          "text": "2025 AMC 8 — Problem 22",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2025/problem/22"
+        }
+      ]
+    }
+  },
+  "review": {
+    "lessonIds": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6",
+      "1.7",
+      "1.8",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6"
+    ],
+    "labIds": [
+      "NT-01",
+      "NT-02",
+      "NT-03",
+      "NT-04",
+      "NT-05"
+    ],
+    "notes": [
+      "Read every assigned base field and bridge field. Clarified numeral versus multiplication notation, digit bounds, repeated letters, leading zero rules, integer/real domains, inclusive ranges, factor-pair order, synchronized starts, units, mixture assumptions, and operation order.",
+      "Corrected NT-02 method A: a final digit sum of 9 represents remainder 0. All original task answers retained.",
+      "Added 57 original bridge practices, one per level per lesson. Verified original digit answers and new number-theory lists by independent enumeration; manually checked remaining fraction, ratio, rate, algebra, and coordinate calculations.",
+      "Targeted second pass removed blanket domain footnotes; wrote specific integer/real domains, full remainder questions, complete rate/grade questions, all possible school counts, larger-minus-smaller difference, and an integral 52-cm rectangle example (10 cm by 16 cm)."
+    ]
+  }
+}

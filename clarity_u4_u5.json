@@ -1,0 +1,1196 @@
+{
+  "lessons": {
+    "4.1": {
+      "id": "4.1",
+      "title": "Angles and lines",
+      "coverage": "Parallel lines; angle chasing",
+      "learningTarget": "Angles on a straight line sum to 180°, around a point to 360°. Vertical opposite angles are equal. For parallel lines cut by a transversal, corresponding and alternate interior angles match; same-side interior sum to 180°. Mark known equalities in the diagram before solving.",
+      "why": "A straight angle is a half-turn, a full angle is a full turn; parallel lines preserve relative direction.",
+      "recognitionCue": "Angle diagrams with intersecting or parallel lines.",
+      "examples": [
+        {
+          "q": "Example 1. An angle measures 43°. What is the measure of its supplementary angle (the angle that adds to it to make 180°)?",
+          "sol": "180−43=137°."
+        },
+        {
+          "q": "Example 2. Two distinct lines intersect. One of the four angles measures 68°. Find the angle vertically opposite it and each of its two adjacent angles.",
+          "sol": "Opposite=68°; adjacent=112°."
+        },
+        {
+          "q": "Example 3. Two parallel lines are crossed by a transversal. An interior angle at one intersection measures 75°. Find the interior angle at the other intersection on the same side of the transversal.",
+          "sol": "Same-side interior pair sum to 180°; 105°."
+        }
+      ],
+      "practice": {
+        "easy": "Two adjacent angles together form a straight angle. Their measures are 110° and x°. Find x.",
+        "medium": "Exactly three nonoverlapping angles fill a full turn around a point. Two measure 95° and 130°. Find the third.",
+        "challenge": "Two parallel lines are crossed by a transversal. A pair of corresponding angles measures (3×x+10)° and (5×x−18)°. Find x."
+      },
+      "answers": {
+        "easy": "70°.",
+        "medium": "360−95−130=135°.",
+        "challenge": "3×x+10=5×x−18 → 2×x=28 → x=14."
+      },
+      "commonMistake": "Equal angles require the correct parallel-line arrangement; adjacent angles are not generally equal."
+    },
+    "4.2": {
+      "id": "4.2",
+      "title": "Triangles",
+      "coverage": "Exterior angles; isosceles and equilateral",
+      "learningTarget": "A triangle has angle sum 180°. An exterior angle equals the sum of its two nonadjacent interior angles. Equal sides in isosceles triangles face equal angles. Equilateral triangles have three 60° angles. Check triangle inequality: any two sides sum to more than the third.",
+      "why": "The exterior-angle identity follows from the triangle angle sum and a straight-line pair; isosceles symmetry forces equal base angles.",
+      "recognitionCue": "Triangle angle-chasing and possible side lengths.",
+      "examples": [
+        {
+          "q": "Example 1. Two interior angles of a triangle measure 47° and 63°. Find the third interior angle.",
+          "sol": "180−47−63=70°."
+        },
+        {
+          "q": "Example 2. An isosceles triangle has angle 40° between its two equal sides. Find each of the other two angles.",
+          "sol": "Remaining 140° split equally: 70° each."
+        },
+        {
+          "q": "Example 3. Can a nondegenerate triangle have side lengths 3, 4, and 8 units? Explain.",
+          "sol": "No, since 3+4<8."
+        }
+      ],
+      "practice": {
+        "easy": "The interior angles of a triangle are 50°, 60°, and x°. Find x.",
+        "medium": "An exterior angle of a triangle is 125°. One of its two nonadjacent interior angles is 53°. Find the other.",
+        "challenge": "An isosceles triangle has base angles each measuring (4×x+5)° and vertex angle (2×x+10)°. Find x."
+      },
+      "answers": {
+        "easy": "70°.",
+        "medium": "125−53=72°.",
+        "challenge": "2×(4×x+5)+(2×x+10)=180 →10 × x+20=180 →x=16."
+      },
+      "commonMistake": "Do not assume a marked 40° in an isosceles triangle is the vertex angle unless stated."
+    },
+    "4.3": {
+      "id": "4.3",
+      "title": "Right triangles",
+      "coverage": "Pythagorean theorem; common triples",
+      "learningTarget": "A right triangle has two legs meeting at its right angle and a hypotenuse opposite that angle. For leg lengths a and b and hypotenuse c, a²+b²=c². Common integer triples are (3,4,5), (5,12,13), and (8,15,17), with the largest number the hypotenuse; multiplying every length by the same positive scale factor gives another right triangle. A 45°-45°-90° triangle has equal legs; a 30°-60°-90° triangle has short-leg-to-hypotenuse ratio 1:2 (enrichment).",
+      "why": "The Pythagorean theorem expresses the area relationship of squares built on the sides of a right triangle.",
+      "recognitionCue": "Diagonals, distances, and right-angle symbols.",
+      "examples": [
+        {
+          "q": "Example 1. A right triangle has legs of lengths 6 and 8 units. Find its hypotenuse length.",
+          "sol": "c²=36+64=100 → c=10."
+        },
+        {
+          "q": "Example 2. A right triangle has hypotenuse 13 units and one leg 5 units. Find the other leg.",
+          "sol": "b²=169−25=144 → b=12."
+        },
+        {
+          "q": "Example 3. A right triangle has side lengths 3, 4, and 5. Enlarge it uniformly until its shorter leg is 12. Find all three new side lengths.",
+          "sol": "Multiply all lengths by 4 → 12-16-20."
+        }
+      ],
+      "practice": {
+        "easy": "A right triangle has legs 9 and 12 units. Find its hypotenuse.",
+        "medium": "A right triangle has hypotenuse 17 units and one leg 8 units. Find its other leg.",
+        "challenge": "A square has diagonal length 10×√2 units. Find its side length."
+      },
+      "answers": {
+        "easy": "9-12-15 triple; 15.",
+        "medium": "√(289−64)=√225=15.",
+        "challenge": "Diagonal of square is s√2; s=10."
+      },
+      "commonMistake": "Always identify the hypotenuse (opposite the right angle), and check lengths before squaring."
+    },
+    "4.4": {
+      "id": "4.4",
+      "title": "Area and perimeter",
+      "coverage": "Composite shapes; rearrangement",
+      "learningTarget": "Compute area in square units: rectangle l×w, triangle b×h/2, parallelogram b×h, trapezoid (b₁+b₂)×h/2, where h is perpendicular height. Split composite figures into nonoverlapping parts or subtract holes. Perimeter follows the boundary; if a region has a hole, specify whether its inner boundary is included.",
+      "why": "Area counts unit squares while perimeter measures boundary distance; decomposing into nonoverlapping pieces preserves total area.",
+      "recognitionCue": "Shaded regions, L-shapes, and perimeter traps.",
+      "examples": [
+        {
+          "q": "Example 1. A 12-by-8 rectangle has a 3-by-2 rectangular hole entirely inside it. Find the remaining area.",
+          "sol": "96−6=90 square units."
+        },
+        {
+          "q": "Example 2. A triangle has base 14 units and perpendicular height 9 units. Find its area.",
+          "sol": "14×9/2=63."
+        },
+        {
+          "q": "Example 3. A 2-by-2 square is cut from one corner of a 10-by-6 rectangle, with its sides along the rectangle sides. Find the perimeter of the remaining L-shaped region.",
+          "sol": "Corner removal replaces two boundary segments with equally long inset segments; original perimeter 32 stays 32."
+        }
+      ],
+      "practice": {
+        "easy": "A trapezoid has parallel bases of lengths 6 and 10 units and perpendicular height 5 units. Find its area.",
+        "medium": "A 9-by-9 square has a 5-by-5 square hole entirely inside it. Find the remaining area.",
+        "challenge": "A 4-by-3 rectangular piece is removed from a corner of a 12-by-8 rectangle, with the cutout sides along the outer sides. Find the area and perimeter of the remaining L-shaped region."
+      },
+      "answers": {
+        "easy": "(6+10)×5/2=40.",
+        "medium": "81−25=56.",
+        "challenge": "Area 96−12=84; outer perimeter still 2×(12+8)=40 if the corner is at an exterior corner."
+      },
+      "commonMistake": "Do not use a slanted side as height unless perpendicular to the base."
+    },
+    "4.5": {
+      "id": "4.5",
+      "title": "Similarity and scaling",
+      "coverage": "Similar triangles; area ratios",
+      "learningTarget": "Similar shapes preserve angles and multiply all corresponding lengths by the same scale factor k. Areas scale by k² and volumes by k³. For similar triangles, line up corresponding sides BEFORE writing a proportion.",
+      "why": "Area has two length dimensions, so scaling both height and width by k multiplies area by k².",
+      "recognitionCue": "Nested similar triangles and enlargements.",
+      "examples": [
+        {
+          "q": "Example 1. Two similar triangles have corresponding sides of lengths 3 and 12. Find the scale factor from the smaller to the larger triangle and their larger-to-smaller area ratio.",
+          "sol": "k=4; areas ratio 16:1."
+        },
+        {
+          "q": "Example 2. A rectangle has width 8 and height 5. It is enlarged uniformly until its width is 20. Find its new height.",
+          "sol": "Scale 20/8=2.5; height 12.5."
+        },
+        {
+          "q": "Example 3. A plane figure has area 18 square units. All its lengths are multiplied by 3. Find the enlarged area.",
+          "sol": "18×9=162."
+        }
+      ],
+      "practice": {
+        "easy": "A segment of length 7 is enlarged by length scale factor 3. Find its new length.",
+        "medium": "Two similar triangles have a pair of corresponding sides of lengths 4 and 10. A different side in the smaller triangle is 6. Find its corresponding length in the larger triangle.",
+        "challenge": "The areas of two similar plane figures have ratio 25:9, in that order. Find the ratio of their corresponding lengths in the same order."
+      },
+      "answers": {
+        "easy": "21.",
+        "medium": "6×(10/4)=15.",
+        "challenge": "√25:√9=5:3."
+      },
+      "commonMistake": "Never use a length factor k when comparing areas; square it."
+    },
+    "4.6": {
+      "id": "4.6",
+      "title": "Circles",
+      "coverage": "Circumference; sectors; shaded area",
+      "learningTarget": "Circle circumference C=2πr; area A=πr². A sector with angle θ is θ/360 of the full circle, for BOTH area and arc length. A shaded region often equals large circle area minus small circle area; identify radii and diameters carefully.",
+      "why": "A sector takes the same fraction θ/360 of a circle’s area and circumference. Its full perimeter also includes its two radii.",
+      "recognitionCue": "Circles, shaded rings, pie-shaped sectors.",
+      "examples": [
+        {
+          "q": "Example 1. A circle has radius 7 units. Find its circumference and area in terms of π.",
+          "sol": "C=14π; A=49π."
+        },
+        {
+          "q": "Example 2. Find the area of a 90° sector of a circle of radius 4 units. Give an exact answer in terms of π.",
+          "sol": "(90/360)×16π=4π."
+        },
+        {
+          "q": "Example 3. Two concentric circles have radii 5 and 3 units. Find the area inside the larger circle and outside the smaller circle.",
+          "sol": "25π−9π=16π."
+        }
+      ],
+      "practice": {
+        "easy": "A circle has diameter 10 units. Find its area in terms of π.",
+        "medium": "A circle has radius 6 units. Find the length of the arc bounding a 60° sector, in terms of π.",
+        "challenge": "A semicircular region has radius 4 units. Find its full perimeter, including the straight diameter."
+      },
+      "answers": {
+        "easy": "Radius 5, area 25π.",
+        "medium": "(60/360)×2π×6=2π.",
+        "challenge": "Half circumference 4π plus diameter 8 → 4π+8."
+      },
+      "commonMistake": "The perimeter of a semicircle includes the straight diameter if the full boundary is requested."
+    },
+    "4.7": {
+      "id": "4.7",
+      "title": "Polygons",
+      "coverage": "Regular polygons; angle sums",
+      "learningTarget": "A convex n-sided polygon has interior-angle sum (n−2)×180°. Its exterior turning angles, all measured in the same direction, sum to 360°. A convex regular n-gon has exterior angle 360°/n and interior angle 180°−360°/n. Drawing diagonals from one vertex divides it into n−2 triangles.",
+      "why": "An n-sided polygon divides into n−2 triangles from one vertex; turning around its boundary makes one full 360° rotation.",
+      "recognitionCue": "Regular polygons, angle sums and side-count questions.",
+      "examples": [
+        {
+          "q": "Example 1. Find the measure of one interior angle of a convex regular octagon.",
+          "sol": "Interior sum=6×180=1080°; each angle 1080/8=135°."
+        },
+        {
+          "q": "Example 2. Each exterior turning angle of a convex regular polygon is 24°. How many sides does it have?",
+          "sol": "360/24=15 sides."
+        },
+        {
+          "q": "Example 3. Find the sum of the interior angles of a convex 11-sided polygon.",
+          "sol": "(11−2)×180=1620°."
+        }
+      ],
+      "practice": {
+        "easy": "Find the interior-angle sum of a convex pentagon.",
+        "medium": "Find one exterior turning angle of a convex regular decagon.",
+        "challenge": "Each interior angle of a convex regular polygon is 150°. How many sides does it have?"
+      },
+      "answers": {
+        "easy": "3×180=540°.",
+        "medium": "360/10=36°.",
+        "challenge": "Exterior 30°, n=360/30=12."
+      },
+      "commonMistake": "The 360° exterior sum requires using one consistent turning exterior angle per vertex."
+    },
+    "4.8": {
+      "id": "4.8",
+      "title": "3D and coordinate geometry",
+      "coverage": "Volume; surface area; nets; grids",
+      "learningTarget": "For a rectangular prism, volume=l×w×h and total surface area=2×(l×w+l×h+w×h). A net shows which faces share edges after folding; opposite faces share no edge. On an unobstructed unit square grid, the shortest edge-following route between (x₁,y₁) and (x₂,y₂) has length |x₂−x₁|+|y₂−y₁|. A straight-line route can be shorter when diagonal travel is allowed.",
+      "why": "Volume counts unit cubes; each pair of opposite faces contributes equal area. A grid route must move separately along horizontal and vertical streets.",
+      "recognitionCue": "3D nets, surface area and coordinate grid paths.",
+      "examples": [
+        {
+          "q": "Example 1. A rectangular prism has dimensions 3, 4, and 5 units. Find its volume and total surface area.",
+          "sol": "V=60; SA=2×(12+15+20)=94."
+        },
+        {
+          "q": "Example 2. On an unobstructed unit square street grid, walk along horizontal and vertical edges from (2,1) to (8,5). What is the shortest possible distance?",
+          "sol": "|8−2|+|5−1|=6+4=10."
+        },
+        {
+          "q": "Example 3. A cube has edge length 3 units. How many square units cover all six faces?",
+          "sol": "6×3²=54; a cube net has six faces."
+        }
+      ],
+      "practice": {
+        "easy": "Find the volume of a rectangular prism with dimensions 2, 5, and 7 units.",
+        "medium": "Find the total surface area of a cube with edge length 4 units.",
+        "challenge": "A rectangular prism has dimensions 2, 3, and 6 units. Find the combined area of its four side faces, excluding its two 2-by-3 end faces."
+      },
+      "answers": {
+        "easy": "70 cubic units.",
+        "medium": "6×4²=96 square units.",
+        "challenge": "Lateral area 2×(2×6)+2×(3×6)=24+36=60 square units."
+      },
+      "commonMistake": "A cube net has six squares but not every arrangement of six squares folds to a cube; test adjacency mentally."
+    },
+    "5.1": {
+      "id": "5.1",
+      "title": "Counting principle",
+      "coverage": "Addition and multiplication rules; slots",
+      "learningTarget": "Use the addition principle for exclusive alternatives (“this OR that”), and multiplication principle for sequential choices (“this AND then that”). Fill slots from the most restricted position first. Leading digits in a multi-digit number cannot be zero. Multiplication of options assumes each earlier choice leaves the stated later number of possibilities.",
+      "why": "Different outcomes can be mapped to sequences of choices; counting each legal sequence exactly once gives the product of choices.",
+      "recognitionCue": "Choosing several independent features or filling digit slots.",
+      "examples": [
+        {
+          "q": "Example 1. You own 3 different shirts and 4 different pairs of pants. An outfit uses one of each. How many outfits are possible?",
+          "sol": "Choose shirt (3) then pants (4): 3×4=12."
+        },
+        {
+          "q": "Example 2. How many three-digit positive integers use three different digits chosen from {0,1,2,3}? The hundreds digit cannot be 0.",
+          "sol": "Hundreds: 3 nonzero; tens: 3 remaining; ones: 2 remaining. Total 3×3×2=18."
+        },
+        {
+          "q": "Example 3. For a one-way trip, choose exactly one of 4 bus routes or exactly one of 3 train routes. All 7 routes are different. How many choices are there?",
+          "sol": "4+3=7 if the route choices are disjoint."
+        }
+      ],
+      "practice": {
+        "easy": "A meal uses exactly one of 5 different starters and one of 3 different desserts. Every pairing is allowed. How many meals are possible?",
+        "medium": "How many two-digit positive integers have different tens and ones digits? Use decimal digits 0 through 9; the tens digit cannot be 0.",
+        "challenge": "How many length-4 PIN strings use distinct digits from 0 through 9? An initial 0 is allowed."
+      },
+      "answers": {
+        "easy": "5×3=15.",
+        "medium": "Tens 9 choices, ones 9 remaining (including zero): 81.",
+        "challenge": "10×9×8×7=5040."
+      },
+      "commonMistake": "For a PIN, 0 can lead; for a four-digit integer, it cannot."
+    },
+    "5.2": {
+      "id": "5.2",
+      "title": "Permutations",
+      "coverage": "Arrangements and restrictions",
+      "learningTarget": "Permutations count arrangements when positions matter: P(n,k)=n(n−1)...(n−k+1). Restrictions are handled by fixing special people or positions first. For repeated identical letters, divide by the factorials of the repeat counts. Distinguish a lineup from a circular arrangement (advanced).",
+      "why": "Once an item occupies a slot it cannot be reused, so available choices decrease. Swapping two identical letters does NOT create a new arrangement.",
+      "recognitionCue": "Lineups, distinct-code arrangements and repeated letters.",
+      "examples": [
+        {
+          "q": "Example 1. How many ways can 4 different books be arranged in a row, using every book once?",
+          "sol": "4!=24 arrangements."
+        },
+        {
+          "q": "Example 2. How many different four-letter strings can be made using exactly A, A, B, and C? The two copies of A are identical.",
+          "sol": "4!/2!=12 distinct sequences."
+        },
+        {
+          "q": "Example 3. Five different students, including Kim, stand in a row. Kim must occupy the first position. How many lineups are possible?",
+          "sol": "Fix Kim then permute 4 others: 4!=24."
+        }
+      ],
+      "practice": {
+        "easy": "How many strings use each of A, B, and C exactly once?",
+        "medium": "From five different available letters, form a length-3 string without repeating a letter. How many strings are possible?",
+        "challenge": "How many different strings can be made by rearranging all five letters of LEVEL? Copies of the same letter are identical."
+      },
+      "answers": {
+        "easy": "3!=6.",
+        "medium": "5×4×3=60.",
+        "challenge": "5 letters with L twice and E twice: 5!/(2!×2!)=30."
+      },
+      "commonMistake": "Do not divide by factorials unless items are genuinely indistinguishable."
+    },
+    "5.3": {
+      "id": "5.3",
+      "title": "Combinations",
+      "coverage": "Choosing without order",
+      "learningTarget": "Combinations count selections when order does NOT matter: C(n,k)=n!/[k!×(n−k)!]. One selected set corresponds to k! different orders when all chosen objects differ. For choosing card types, multiply independent combinations (choose positions or ranks before suits).",
+      "why": "Each group of k objects appears k! times in an ordered list, so divide permutations by k! to count each set once.",
+      "recognitionCue": "Committees, card hands, and unordered groups.",
+      "examples": [
+        {
+          "q": "Example 1. How many three-person groups can be chosen from 7 different students? Order does not matter.",
+          "sol": "C(7,3)=7×6×5/(3×2×1)=35."
+        },
+        {
+          "q": "Example 2. There are 5 distinct red cards and 4 distinct blue cards. How many unordered selections contain exactly 2 red cards and 1 blue card?",
+          "sol": "C(5,2)×C(4,1)=10×4=40."
+        },
+        {
+          "q": "Example 3. How many two-person committees can be chosen from 6 different people? There are no committee roles.",
+          "sol": "C(6,2)=15, not P(6,2)=30."
+        }
+      ],
+      "practice": {
+        "easy": "Choose two different toppings from five distinct available toppings. How many unordered choices are possible?",
+        "medium": "How many unordered three-person teams can be chosen from 8 different students?",
+        "challenge": "From 5 girls and 6 boys, all different students, choose an unordered team of exactly 2 girls and 3 boys. How many teams are possible?"
+      },
+      "answers": {
+        "easy": "C(5,2)=10.",
+        "medium": "C(8,3)=56.",
+        "challenge": "C(5,2)×C(6,3)=10×20=200."
+      },
+      "commonMistake": "Asking “who is selected?” means combinations; asking “in which order?” means permutations."
+    },
+    "5.4": {
+      "id": "5.4",
+      "title": "Casework",
+      "coverage": "Systematic enumeration; double counting",
+      "learningTarget": "Casework splits the problem into mutually exclusive, exhaustive categories. Write cases with fixed defining features, then add their counts. For paths on a grid, use a small table or choose the move positions. For restrictions, guard against double counting: a case should not appear in two rows.",
+      "why": "When all outcomes belong to exactly one category, adding case counts counts each outcome exactly once.",
+      "recognitionCue": "Paths, integer solutions, and “list every possibility” tasks.",
+      "examples": [
+        {
+          "q": "Example 1. How many ordered pairs of positive integers (a,b) satisfy a+b=7?",
+          "sol": "a may be 1,2,3,4,5,6 with b determined: six solutions."
+        },
+        {
+          "q": "Example 2. Starting at (0,0), a grid path uses exactly two unit steps right and one unit step up. How many different orders of those steps are possible?",
+          "sol": "Three move strings: RRU, RUR, URR. Or C(3,1)=3."
+        },
+        {
+          "q": "Example 3. Two standard six-sided dice, one red and one blue, are rolled. How many ordered outcomes (red result, blue result) have sum 5?",
+          "sol": "(1,4),(2,3),(3,2),(4,1): four."
+        }
+      ],
+      "practice": {
+        "easy": "Count the ordered pairs of positive integers (a,b) satisfying a+b=5.",
+        "medium": "A grid path uses exactly three unit steps right and two unit steps up, in any order. How many different step sequences are possible?",
+        "challenge": "Count the ordered triples of positive integers (a,b,c) satisfying a+b+c=6."
+      },
+      "answers": {
+        "easy": "4 pairs: (1,4),(2,3),(3,2),(4,1).",
+        "medium": "Choose positions of U: C(5,2)=10.",
+        "challenge": "Split by a: if a=1 there are 4 possibilities for (b,c), then 3,2,1 as a=2,3,4. Total 4+3+2+1=10."
+      },
+      "commonMistake": "If dice are separate or moves are sequenced, outcomes are usually ordered."
+    },
+    "5.5": {
+      "id": "5.5",
+      "title": "Complementary counting",
+      "coverage": "Total minus unwanted cases",
+      "learningTarget": "Complementary counting means count ALL possibilities and subtract the unwanted ones. It is especially useful for “at least one,” “not all,” or “contains a particular property.” Ensure the unwanted set is easy to count and the total sample space uses the same restrictions.",
+      "why": "The desired and undesired outcomes partition the universe with no overlap, so desired = total−undesired.",
+      "recognitionCue": "“At least one” and “not every” statements.",
+      "examples": [
+        {
+          "q": "Example 1. How many length-3 strings using only 0 and 1 contain at least one 1? Repetition and initial zeros are allowed.",
+          "sol": "2³ total minus 000 = 8−1=7."
+        },
+        {
+          "q": "Example 2. A group has 6 different people, including Alice. How many unordered four-person committees include Alice?",
+          "sol": "Total C(6,4)=15 minus without Alice C(5,4)=5 →10. Or choose 3 of 5."
+        },
+        {
+          "q": "Example 3. How many two-digit positive integers contain the digit 7 at least once? The tens digit cannot be 0.",
+          "sol": "Total 90 minus numbers without 7: tens 8 (1–9 except 7), ones 9 (0–9 except7); 90−72=18."
+        }
+      ],
+      "practice": {
+        "easy": "A coin is tossed three times. How many ordered head-tail sequences contain at least one head?",
+        "medium": "From 5 boys and 4 girls, all different people, choose an unordered group of 3 containing at least one girl. How many groups are possible?",
+        "challenge": "How many length-4 PIN strings use decimal digits 0 through 9 and contain at least one 0? Repeated digits and an initial 0 are allowed."
+      },
+      "answers": {
+        "easy": "2³−1=7.",
+        "medium": "C(9,3)−C(5,3)=84−10=74.",
+        "challenge": "10⁴−9⁴=10000−6561=3439."
+      },
+      "commonMistake": "Complementary counting requires a precisely defined total: integers and PIN strings have different leading-zero rules."
+    },
+    "5.6": {
+      "id": "5.6",
+      "title": "Advanced counting",
+      "coverage": "Stars and bars; symmetry; basic inclusion-exclusion",
+      "learningTarget": "For nonnegative integers n and a positive integer k, stars and bars counts ordered nonnegative integer solutions of x₁+...+xₖ=n as C(n+k−1,k−1). For positive integer solutions, first reserve one unit for each variable. Inclusion-exclusion gives |A∪B|=|A|+|B|−|A∩B|. Symmetry can shorten casework when exchanging choices preserves all restrictions.",
+      "why": "Stars represent identical objects and bars separate labeled boxes. In inclusion-exclusion, outcomes in both sets were counted twice, so subtract their count once to leave one copy.",
+      "recognitionCue": "Distributing identical objects and “divisible by A OR B.”",
+      "examples": [
+        {
+          "q": "Example 1. How many ordered triples of nonnegative integers (x,y,z) satisfy x+y+z=5? Zero values are allowed.",
+          "sol": "Arrange five stars and two bars: C(7,2)=21."
+        },
+        {
+          "q": "Example 2. How many ordered triples of positive integers (a,b,c) satisfy a+b+c=7? Each value must be at least 1.",
+          "sol": "Give each 1; distribute remaining 4: C(6,2)=15."
+        },
+        {
+          "q": "Example 3. How many integers from 1 through 30, including both endpoints, are divisible by 2 or 3 (including those divisible by both)?",
+          "sol": "Multiples of 2:15, of 3:10, of 6:5; union 15+10−5=20."
+        }
+      ],
+      "practice": {
+        "easy": "How many ordered pairs of nonnegative integers (a,b) satisfy a+b=6?",
+        "medium": "How many ordered triples of positive integers (x,y,z) satisfy x+y+z=8?",
+        "challenge": "How many integers from 1 through 60, including both endpoints, are divisible by 4 or 6 (including those divisible by both)?"
+      },
+      "answers": {
+        "easy": "a=0,...,6 gives 7 solutions; formula C(7,1)=7.",
+        "medium": "Reduce to five leftover: C(7,2)=21.",
+        "challenge": "15+10−5 (multiples of 12) =20."
+      },
+      "commonMistake": "If boxes are unlabeled or each has a capacity limit, basic stars-and-bars needs adjustment."
+    }
+  },
+  "labs": {
+    "NT-06": {
+      "id": "NT-06",
+      "title": "GCD: largest shared factor",
+      "studentsWill": "Find GCD from lists, prime exponents, and the Euclidean algorithm; translate “largest equal grouping” stories.",
+      "warmup": {
+        "ask": "How can you tell whether a word problem needs GCD rather than LCM?",
+        "instruction": "After computing the GCD in a context problem, always answer the quantity asked: section length, number of groups, or number of tiles."
+      },
+      "methods": [
+        {
+          "name": "Method A Common primes with smaller exponents",
+          "teach": "Factor both numbers. For each prime present in both, choose the smaller exponent. Multiply those prime powers for the GCD.",
+          "why": "A common divisor cannot contain more copies of any prime than either original number contains.",
+          "example": {
+            "q": "Find gcd(84,126).",
+            "sol": "84=2²×3×7; 126=2×3²×7. Take 2¹×3¹×7¹=42."
+          },
+          "mistake": "The GCD uses minimum prime exponents, not maximum ones."
+        },
+        {
+          "name": "Method B The Euclidean algorithm",
+          "teach": "For positive integers a and b, divide the larger by the smaller and replace the pair with (smaller number, remainder). Repeat until the remainder is 0. At that final division, the divisor is the GCD.",
+          "why": "Every number dividing both a and b also divides a−qb. Therefore replacing a with the remainder keeps exactly the same common divisors.",
+          "example": {
+            "q": "Find gcd(252,105).",
+            "sol": "252=2×105+42; 105=2×42+21; 42=2×21+0. The last nonzero remainder is 21."
+          },
+          "mistake": "Continue until a remainder is 0. Then report the divisor from that last division, not 0."
+        },
+        {
+          "name": "Method C Equal groups and largest square tile",
+          "teach": "For same-color bags, a common bag size must divide each color’s bead count. For square tiles aligned with rectangular edges, the tile side must divide both side lengths. A request for the largest such size leads to the GCD. Distinguish size per group from the number of groups.",
+          "why": "If a length is cut into equal units, the unit length must divide all given lengths. The largest eligible unit is the GCD.",
+          "example": {
+            "q": "Tile a 60-by-84 rectangle with congruent square tiles whose sides are parallel to its edges, without gaps, overlap, or cutting. Find the largest possible tile side length and the resulting number of tiles.",
+            "sol": "gcd(60,84)=12, so side length 12. The rectangle holds (60/12)×(84/12)=5×7=35 tiles."
+          },
+          "mistake": "The greatest tile SIDE is 12, not the total number of tiles."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Find gcd(18,24)."
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "Find gcd(35,64)."
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "Find gcd(48,18) with a remainder step."
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "Find gcd(360,252)."
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "Pack 48 red beads and 72 blue beads into bags. Every bag must contain the same number of beads, each bag holds only one color, and no beads remain. What is the greatest possible number of beads per bag?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "Find gcd(2⁴×3², 2²×3³×5)."
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "A rectangular wall is 90 inches by 126 inches. Tile it completely with congruent square tiles whose sides are parallel to the wall edges, with no gaps, overlap, or cutting. Using the largest possible tile side length, how many tiles are needed?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "Find gcd(1001,143)."
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "Three ropes are 84, 126, and 210 inches long. Cut all three into sections of one common length, leaving no rope unused. If that common length is as long as possible, how many sections are produced in total?"
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "6 — Shared primes: 18=2×3², 24=2³×3, so gcd=2×3=6."
+        },
+        {
+          "n": "02",
+          "a": "1 — 35=5×7, 64=2⁶: no common prime."
+        },
+        {
+          "n": "03",
+          "a": "6 — 48=2×18+12; 18=12+6; 12=2×6."
+        },
+        {
+          "n": "04",
+          "a": "36 — 360=1×252+108; 252=2×108+36; 108=3×36."
+        },
+        {
+          "n": "05",
+          "a": "24 — The bag size divides both 48 and 72; gcd=24."
+        },
+        {
+          "n": "06",
+          "a": "36 — Take smaller exponents: 2²×3²=36."
+        },
+        {
+          "n": "07",
+          "a": "35 — gcd(90,126)=18; 90/18=5 and 126/18=7, so 35."
+        },
+        {
+          "n": "08",
+          "a": "143 — 1001=143×7, so one number divides the other."
+        },
+        {
+          "n": "09",
+          "a": "10 — gcd is 42; sections 84/42+126/42+210/42=2+3+5=10."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "1993 AMC 8 — Problem 2",
+          "url": "https://live.poshenloh.com/past-contests/amc8/1993/problem/2"
+        },
+        {
+          "text": "2009 AMC 8 — Problem 11",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2009/problem/11"
+        },
+        {
+          "text": "2024 AMC 8 — Problem 23",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2024/problem/23"
+        }
+      ]
+    },
+    "NT-07": {
+      "id": "NT-07",
+      "title": "LCM: first shared multiple",
+      "studentsWill": "Find LCM using maximum prime exponents; solve repeat-schedule problems and connect GCD to LCM.",
+      "warmup": {
+        "ask": "When would the “first shared time” be LCM rather than GCD?",
+        "instruction": "Always annotate units. Explain why “next” excludes the starting moment but “simultaneously now” is the reference."
+      },
+      "methods": [
+        {
+          "name": "Method A Prime exponents: choose the maximum",
+          "teach": "An LCM must be divisible by each given number. For each prime appearing anywhere, use the larger required exponent.",
+          "why": "The chosen prime powers must cover the full prime factorization of every input; choosing extra powers would not be least.",
+          "example": {
+            "q": "Find lcm(18,24).",
+            "sol": "18=2×3²; 24=2³×3. Use 2³×3²=72. Both 18 and 24 divide 72."
+          },
+          "mistake": "The GCD uses minimum exponents; LCM uses maximum exponents."
+        },
+        {
+          "name": "Method B The first time schedules align",
+          "teach": "When events repeat every a and b days and occur together now, the next positive time they coincide is lcm(a,b).",
+          "why": "The shared future time must be a multiple of both repetition periods.",
+          "example": {
+            "q": "Two bells ring every 6 and 8 minutes and ring now. When do they next ring together?",
+            "sol": "Multiples of 6: 6,12,18,24; multiples of 8: 8,16,24. They next align in 24 minutes."
+          },
+          "mistake": "If the problem asks “including now,” then 0 is a shared time; “next” means a positive time."
+        },
+        {
+          "name": "Method C Fast LCM from gcd × lcm = product",
+          "teach": "For two positive integers a and b, gcd(a,b)×lcm(a,b)=a×b. Divide a by the GCD first, then multiply by b to compute the LCM with smaller intermediate numbers.",
+          "why": "In prime powers, adding the smaller and larger exponent for each prime equals adding the two original exponents.",
+          "example": {
+            "q": "Find lcm(84,126) using gcd.",
+            "sol": "gcd(84,126)=42. Then lcm=84×126/42=2×126=252."
+          },
+          "mistake": "This identity holds for two numbers; do not directly generalize as a simple product formula for three."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Find lcm(6,10)."
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "Two alarms sound regularly every 4 minutes and every 9 minutes, respectively. Both sound now. How many minutes from now will they next sound together?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "Find lcm(8,12)."
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "Find lcm(18,45)."
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "Bus A arrives every 12 minutes and Bus B every 18 minutes. Both arrive now and keep those schedules. How many minutes from now is their next simultaneous arrival?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "If gcd(48,180)=12, find lcm(48,180)."
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "Three clocks chime regularly every 6, 10, and 15 minutes, respectively. All three chime now. How many minutes from now will all three next chime together?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "Two positive integers have gcd 8 and product 1152. What is their LCM?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "Find the smallest positive integer divisible by 12, 15, and 18."
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "30 — 6=2×3, 10=2×5; use 2×3×5=30."
+        },
+        {
+          "n": "02",
+          "a": "36 minutes — lcm(4,9)=36."
+        },
+        {
+          "n": "03",
+          "a": "24 — Maximum prime exponents: 2³×3=24."
+        },
+        {
+          "n": "04",
+          "a": "90 — 18=2×3² and 45=3²×5; lcm=2×3²×5=90."
+        },
+        {
+          "n": "05",
+          "a": "36 minutes — lcm(12,18)=36."
+        },
+        {
+          "n": "06",
+          "a": "720 — 48×180/12=4×180=720."
+        },
+        {
+          "n": "07",
+          "a": "30 minutes — lcm(6,10,15)=2×3×5=30."
+        },
+        {
+          "n": "08",
+          "a": "144 — gcd×lcm=product: lcm=1152/8=144."
+        },
+        {
+          "n": "09",
+          "a": "180 — LCM uses 2²×3²×5=180."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "2003 AMC 8 — Problem 19",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2003/problem/19"
+        },
+        {
+          "text": "2013 AMC 8 — Problem 16",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2013/problem/16"
+        },
+        {
+          "text": "2017 AMC 8 — Problem 24",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2017/problem/24"
+        }
+      ]
+    },
+    "NT-08": {
+      "id": "NT-08",
+      "title": "Reduce before arithmetic: sums, products, and differences",
+      "studentsWill": "Compute remainders of complicated expressions without calculating their full values.",
+      "warmup": {
+        "ask": "When finding the remainder of a sum after division by 5, why may the term 827 be replaced by 2?",
+        "instruction": "Work the same expression using full arithmetic once, then show how much computation is saved. Emphasize reduction works for products, not ordinary division. Here “mod n” means the standard remainder r with 0≤r<n; n is a positive integer."
+      },
+      "methods": [
+        {
+          "name": "Method A Remainder of sums and differences",
+          "teach": "For a positive integer divisor n, replace each integer by its remainder upon division by n, add or subtract these smaller values, then reduce again to the range 0 through n−1. Negative intermediate values are allowed.",
+          "why": "If a=kn+r and b=mn+s, then a+b=(k+m)n+(r+s). Whole multiples of n never affect the remainder.",
+          "example": {
+            "q": "What is the standard nonnegative remainder when (827+346+159) is divided by 5?",
+            "sol": "The numbers leave remainders 2,1,4. Their sum 2+1+4=7 leaves remainder 2, so the original large sum also leaves remainder 2."
+          },
+          "mistake": "A sum of remainders can itself exceed the divisor, so reduce once more."
+        },
+        {
+          "name": "Method B Remainder of products",
+          "teach": "For a positive integer modulus n, replace each factor by its remainder before multiplying: (a×b) mod n = ((a mod n)×(b mod n)) mod n.",
+          "why": "Expand (kn+r)(mn+s): every term except rs contains factor n, so only the small product rs matters.",
+          "example": {
+            "q": "What is the standard nonnegative remainder when (48×73) is divided by 7?",
+            "sol": "48 mod 7=6 and 73 mod 7=3; 6×3=18; 18 mod 7=4."
+          },
+          "mistake": "This multiplication rule works, but dividing two remainders is NOT automatically allowed."
+        },
+        {
+          "name": "Method C Factor out whole multiples and regroup",
+          "teach": "When part of an expression is an obvious multiple of n, erase its effect immediately. Group convenient terms before doing the remaining arithmetic.",
+          "why": "Adding or subtracting a whole multiple of n leaves a remainder unchanged. In a sum, a term containing a factor n contributes remainder 0; multiplying the entire expression by n generally changes its remainder.",
+          "example": {
+            "q": "What is the standard nonnegative remainder when (1001×37+999) is divided by 9?",
+            "sol": "1001 mod 9=2; 37 mod 9=1; 999 mod 9=0. Result 2×1+0=2."
+          },
+          "mistake": "The digit sum of 1001 is 2, so its remainder upon division by 9 is 2, not 1."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "What is the standard nonnegative remainder when (19+28) is divided by 5?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "What is the standard nonnegative remainder when (14×17) is divided by 5?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "What is the standard nonnegative remainder when (103−18) is divided by 7?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "What is the standard nonnegative remainder when (68+79+92) is divided by 5?"
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "What is the standard nonnegative remainder when (28×33) is divided by 5?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "What is the standard nonnegative remainder when (700+234+66) is divided by 9?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "What is the standard nonnegative remainder when (2026×827+45) is divided by 9?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "What is the standard nonnegative remainder when (1234×5678−89) is divided by 5?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "What is the standard nonnegative remainder when 99,999−7,777+1,234 is divided by 9?"
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "2 — 19 mod5=4, 28 mod5=3, and 4+3=7 mod5=2."
+        },
+        {
+          "n": "02",
+          "a": "3 — 4×2=8 mod5=3."
+        },
+        {
+          "n": "03",
+          "a": "1 — 103 mod7=5 and 18 mod7=4; 5−4=1."
+        },
+        {
+          "n": "04",
+          "a": "4 — 3+4+2=9 leaves remainder 4."
+        },
+        {
+          "n": "05",
+          "a": "4 — 3×3=9 mod5=4."
+        },
+        {
+          "n": "06",
+          "a": "1 — 700 mod9=7, 234 mod9=0, 66 mod9=3; sum 10 mod9=1."
+        },
+        {
+          "n": "07",
+          "a": "8 — 2026 mod9=1; 827 digit sum 17 so remainder 8; 45 remainder 0; total 1×8+0=8."
+        },
+        {
+          "n": "08",
+          "a": "3 — The last digits give 4×3−4=8, remainder 3."
+        },
+        {
+          "n": "09",
+          "a": "0 — Digit sums are 45, 28, and 10. Compute 45−28+10=27, a multiple of 9, so remainder 0."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "2008 AMC 8 — Problem 15",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2008/problem/15"
+        },
+        {
+          "text": "2018 AMC 8 — Problem 13",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2018/problem/13"
+        },
+        {
+          "text": "2025 AMC 8 — Problem 13",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2025/problem/13"
+        }
+      ]
+    },
+    "NT-09": {
+      "id": "NT-09",
+      "title": "Negative remainders and nearest multiples",
+      "studentsWill": "Interpret negative modulo correctly and use nearby multiples to avoid long division.",
+      "warmup": {
+        "ask": "Do 9 and −2 leave the same standard nonnegative remainder when divided by 11? Explain.",
+        "instruction": "On a number line, mark ... −11, 0, 11, 22 to show “adding 11” does not change position in the remainder class. Distinguish a signed residue from a nonnegative remainder. Here “mod n” means the standard remainder r with 0≤r<n; n is a positive integer."
+      },
+      "methods": [
+        {
+          "name": "Method A Convert negative residues to standard remainders",
+          "teach": "For a positive integer divisor n, the standard remainder is an integer from 0 through n−1. A negative value can represent the same remainder class: add n repeatedly until the result is in that range. For example, −2 becomes 9 when n=11.",
+          "why": "Because −2−9=−11 is a multiple of 11, −2 and 9 are congruent modulo 11. The standard remainder must be nonnegative and less than 11.",
+          "example": {
+            "q": "What is the standard nonnegative remainder when −2 is divided by 11?",
+            "sol": "Add 11 once: −2+11=9. Since 0≤9<11, standard remainder is 9. Check with floor-style division: −2=(−1)×11+9."
+          },
+          "mistake": "A negative intermediate remainder is useful notation but is not the final standard remainder."
+        },
+        {
+          "name": "Method B Choose the nearby multiple, not full division",
+          "teach": "A number near a known multiple is easy to reduce. 98=99−1, so modulo 11 it is −1, which becomes 10. Use a multiple just BELOW a positive number to obtain the standard remainder directly.",
+          "why": "Subtracting any multiple of n changes a number by 0 modulo n. The closest multiple often leaves a tiny positive or negative difference.",
+          "example": {
+            "q": "What is the remainder of 1,001 on division by 7?",
+            "sol": "1,001 = 7×143, so the remainder is 0. Nearby known multiples are often easier than long division."
+          },
+          "mistake": "If you subtract a multiple ABOVE the number, your first answer may be negative and needs adjustment."
+        },
+        {
+          "name": "Method C Handle negative results in a longer expression",
+          "teach": "Subtract small residues, then add the modulus until the result lies from 0 to n−1. Equivalent residues can be chosen for convenience.",
+          "why": "If a≡r and b≡s (mod n), then a−b≡r−s. Adding n to the result preserves its congruence class.",
+          "example": {
+            "q": "What is the standard nonnegative remainder when (15−38) is divided by 11?",
+            "sol": "15 mod11=4, 38 mod11=5; difference 4−5=−1. Add 11 to obtain remainder 10."
+          },
+          "mistake": "You cannot report −1 as the usual “remainder” in an AMC answer asking for a nonnegative remainder."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "What is the standard nonnegative remainder when −7 is divided by 5?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "What is the standard nonnegative remainder when −2 is divided by 11?"
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "What is the standard nonnegative remainder when 100 is divided by 9?"
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "What is the standard nonnegative remainder when 98 is divided by 11?"
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "What is the standard nonnegative remainder when 499 is divided by 7?"
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "What is the standard nonnegative remainder when (3−17) is divided by 8?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "What is the standard nonnegative remainder when −23 is divided by 7?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "What is the standard nonnegative remainder when (1,000−2,026) is divided by 9?"
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "What is the standard remainder of −41 when divided by 13?"
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "3 — −7+10=3, in the standard range 0..4."
+        },
+        {
+          "n": "02",
+          "a": "9 — −2+11=9."
+        },
+        {
+          "n": "03",
+          "a": "1 — 100=99+1."
+        },
+        {
+          "n": "04",
+          "a": "10 — 98=99−1, so −1 mod11=10."
+        },
+        {
+          "n": "05",
+          "a": "2 — 499=7×71+2."
+        },
+        {
+          "n": "06",
+          "a": "2 — 3−17=−14; add 16 to obtain 2."
+        },
+        {
+          "n": "07",
+          "a": "5 — −23+28=5."
+        },
+        {
+          "n": "08",
+          "a": "0 — Difference is −1,026=−9×114, so remainder 0."
+        },
+        {
+          "n": "09",
+          "a": "11 — −41+4×13=11 (0≤11<13)."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "1998 AMC 8 — Problem 22",
+          "url": "https://live.poshenloh.com/past-contests/amc8/1998/problem/22"
+        },
+        {
+          "text": "2016 AMC 8 — Problem 5",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2016/problem/5"
+        },
+        {
+          "text": "2019 AMC 8 — Problem 14",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2019/problem/14"
+        }
+      ]
+    },
+    "NT-10": {
+      "id": "NT-10",
+      "title": "Last-digit cycles for powers",
+      "studentsWill": "Find ones digits of huge powers using a correctly indexed repeating cycle, including exponents divisible by the cycle length.",
+      "warmup": {
+        "ask": "If an exponent is divisible by 4, which entry of a 4-step cycle do we choose?",
+        "instruction": "Have students label the cycle with exponent numbers 1,2,3,4 and explain index rules aloud. Challenge them to find two independent ways to check 7²⁰²⁶."
+      },
+      "methods": [
+        {
+          "name": "Method A Write the cycle starting at exponent 1",
+          "teach": "For positive integer exponents, powers of 7 have ones digits 7,9,3,1 beginning at exponents 1,2,3,4, and then repeat. Divide the exponent by 4: remainders 1,2,3 select the corresponding position, and remainder 0 selects the fourth position.",
+          "why": "Multiplying by the same base changes only the last digit based on the current last digit. There are finitely many last digits, so eventually a pattern repeats.",
+          "example": {
+            "q": "What is the ones digit of 7²⁰²⁶?",
+            "sol": "Cycle indexed by exponents 1,2,3,4 is [7,9,3,1]. 2026 = 4×506+2; residue 2 means the SECOND entry: 9. You do NOT subtract 1 from 2026 when you start at exponent 1."
+          },
+          "mistake": "Subtracting 1 is appropriate only for a zero-based index. Mixing zero- and one-based indexing causes errors."
+        },
+        {
+          "name": "Method B Cycle lengths can be 1, 2, or 4",
+          "teach": "For positive integer exponents, a base ending in 0, 1, 5, or 6 has that same final digit in every power. Bases ending in 4 or 9 have a 2-step cycle; bases ending in 2, 3, 7, or 8 have a 4-step cycle. The exponent 0 must be handled separately.",
+          "why": "Multiplication modulo 10 repeats according to the last digit. The correct cycle depends on the base, not automatically on 4.",
+          "example": {
+            "q": "Find the ones digit of 9¹⁰¹.",
+            "sol": "Cycle [9,1] (length 2). Because 101 is odd, use first position; ones digit 9."
+          },
+          "mistake": "Do not force a 4-step cycle on base 9 or 6."
+        },
+        {
+          "name": "Method C Combine last digits without enormous powers",
+          "teach": "Compute the ones digit of each power separately, then add/multiply/subtract small endings and reduce modulo 10.",
+          "why": "Remainders modulo 10 follow the addition and multiplication laws explained in lab NT-08.",
+          "example": {
+            "q": "Find the ones digit of 3¹⁰⁰ + 2¹⁰⁰.",
+            "sol": "3-cycle [3,9,7,1]; exponent 100 ends cycle at 1. 2-cycle [2,4,8,6]; exponent 100 ends at 6. Sum 1+6=7."
+          },
+          "mistake": "The ones digit of a sum is NOT generally the sum of the last digits without reducing modulo 10."
+        }
+      ],
+      "questions": [
+        {
+          "tier": "Foundation",
+          "n": "01",
+          "q": "Find the ones digit of 3⁷."
+        },
+        {
+          "tier": "Foundation",
+          "n": "02",
+          "q": "Find the ones digit of 9¹¹."
+        },
+        {
+          "tier": "Foundation",
+          "n": "03",
+          "q": "Find the ones digit of 6⁵⁷."
+        },
+        {
+          "tier": "Application",
+          "n": "04",
+          "q": "Find the ones digit of 7²⁰²⁶."
+        },
+        {
+          "tier": "Application",
+          "n": "05",
+          "q": "Find the ones digit of 4¹⁰²."
+        },
+        {
+          "tier": "Application",
+          "n": "06",
+          "q": "Find the ones digit of 2⁵³ + 3⁵⁴."
+        },
+        {
+          "tier": "Challenge",
+          "n": "07",
+          "q": "Find the ones digit of 8⁷⁷ × 7⁷⁸."
+        },
+        {
+          "tier": "Challenge",
+          "n": "08",
+          "q": "Find the ones digit of 3¹⁰⁰ + 2¹⁰⁰."
+        },
+        {
+          "tier": "Challenge",
+          "n": "09",
+          "q": "Find the ones digit of 7²⁰²⁸."
+        }
+      ],
+      "answerKey": [
+        {
+          "n": "01",
+          "a": "7 — Cycle of 3 is [3,9,7,1]; exponent 7 has position 3."
+        },
+        {
+          "n": "02",
+          "a": "9 — 9-cycle is [9,1]; odd exponent gives 9."
+        },
+        {
+          "n": "03",
+          "a": "6 — 6 is a fixed ones-digit cycle."
+        },
+        {
+          "n": "04",
+          "a": "9 — 2026 mod4=2; second entry in [7,9,3,1] is 9."
+        },
+        {
+          "n": "05",
+          "a": "6 — Cycle [4,6]; even exponent gives 6."
+        },
+        {
+          "n": "06",
+          "a": "1 — 2⁵³→2 (position1); 3⁵⁴→9 (position2); 2+9=11 ends in 1."
+        },
+        {
+          "n": "07",
+          "a": "2 — 8⁷⁷ ends in 8 (77 mod4=1); 7⁷⁸ ends 9 (78 mod4=2); 8×9=72 so last digit 2."
+        },
+        {
+          "n": "08",
+          "a": "7 — 3¹⁰⁰ ends 1 and 2¹⁰⁰ ends 6; sum ends 7."
+        },
+        {
+          "n": "09",
+          "a": "1 — 2028 mod4=0; a zero remainder means LAST entry in [7,9,3,1], which is 1."
+        }
+      ],
+      "assessment": [
+        {
+          "text": "1986 AMC 8 — Problem 8",
+          "url": "https://live.poshenloh.com/past-contests/amc8/1986/problem/8"
+        },
+        {
+          "text": "1999 AMC 8 — Problem 24",
+          "url": "https://live.poshenloh.com/past-contests/amc8/1999/problem/24"
+        },
+        {
+          "text": "2024 AMC 8 — Problem 1",
+          "url": "https://live.poshenloh.com/past-contests/amc8/2024/problem/1"
+        }
+      ]
+    }
+  },
+  "review": {
+    "lessonIds": [
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7",
+      "4.8",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6"
+    ],
+    "labIds": [
+      "NT-06",
+      "NT-07",
+      "NT-08",
+      "NT-09",
+      "NT-10"
+    ],
+    "notes": [
+      "All lesson fields, worked examples, practice answers, lab methods, questions and answer keys reviewed. Geometry positions and counting domains made explicit. Decimal numeral digits are integers 0 through 9. Full lesson records exclude bridge for separate integration."
+    ]
+  }
+}

@@ -1,0 +1,1330 @@
+{
+  "4.1": {
+    "goal": "Use straight angles, intersecting lines, and parallel-line angle relationships to turn complex diagrams into equations.",
+    "examples": [
+      {
+        "q": "Rays OA and OD point in opposite directions. Rays OB and OC lie strictly within the same half-plane bounded by line AD, in the order OA, OB, OC, OD through a half-turn. Angles AOB and COD are equal, and angle BOC is 36° larger than angle AOB. Find angle BOC.",
+        "hint": "Treat the two equal end angles as equal shares.",
+        "solution": "Split the straight angle into three parts. Let each end angle be x. Then 3×x+36=180, so x=48. The middle angle is 84°, and all three sum to 180°.",
+        "trap": "36 is the difference between angles, not an angle's measure."
+      },
+      {
+        "q": "Two parallel lines are crossed by a transversal. Choose the pair of interior angles at the two intersections on the same side of the transversal. Bisect each of these angles internally, and extend each bisector to a line. Find the smaller angle between the two bisector lines.",
+        "hint": "First find the sum of the original angles.",
+        "solution": "Let the same-side interior angles be a and b. Parallel lines give a+b=180°. Their halves sum to (a+b)/2=90°, so the bisector lines are perpendicular. The answer is 90°.",
+        "trap": "Do not assume the original angles are equal."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Opposite rays OA and OD form a straight angle. Rays OB and OC divide one half-turn from OA to OD in the order OA, OB, OC, OD. Angles AOB and COD are equal, and angle BOC is 70°. Find angle AOC.",
+        "hint": "Find the equal end angles, then combine the required parts.",
+        "bigHint": "The end angles total 110°, so each is 55°.",
+        "solution": "Subtracting 70° from 180° leaves 110° for the equal end angles, or 55° each. AOC includes one end angle and the middle angle: 55+70=125°.",
+        "trap": "AOC contains more than one of the smaller angles."
+      },
+      {
+        "level": 1,
+        "q": "Two lines cross at O. One angle is 58 degrees. A ray inside an adjacent angle divides that adjacent angle in the ratio 2:3. Find the smaller part.",
+        "hint": "First find the supplementary angle.",
+        "bigHint": "The angle being divided is 122°, split into five equal shares.",
+        "solution": "The adjacent angle is 180−58=122°. A ratio of 2:3 gives five shares, so the smaller part is 122×2/5=48.8°. The two parts still sum to 122°.",
+        "trap": "Do not divide the 58° angle in the given ratio."
+      },
+      {
+        "level": 1,
+        "q": "Rays OA and OD point in opposite directions. Rays OB and OC lie between them, in the order OA, OB, OC, OD through a half-turn. The bisector of angle AOB and the bisector of angle BOC make an angle of 65° inside angle AOC. Find angle COD.",
+        "hint": "Combine the two half-angles.",
+        "bigHint": "Half of AOC equals 65°.",
+        "solution": "The angle between the bisectors is half of AOB plus half of BOC, so AOC=130°. The remaining angle COD=180°−130°=50°.",
+        "trap": "The angle between these bisectors is half of the combined angle, not half of their difference."
+      },
+      {
+        "level": 2,
+        "q": "Two parallel lines are crossed by a transversal. Their interior angles on the same side of the transversal measure (3×x+12)° and (5×x−8)°. Find the positive difference between their measures.",
+        "hint": "Use supplementary angles to find x, then compare their measures.",
+        "bigHint": "8×x+4=180, so x=22.",
+        "solution": "Same-side interior angles sum to 180°, so 8×x+4=180 and x=22. The angles are 78° and 102°, whose difference is 24°.",
+        "trap": "Substitute x back into the angle expressions."
+      },
+      {
+        "level": 2,
+        "q": "Three different lines through O form six positive angles. Three consecutive angles, each between neighboring rays, measure x°, (x+20)°, and (2×x−8)°. Find the largest of all six angles.",
+        "hint": "Three consecutive angles form a straight angle; vertically opposite angles repeat.",
+        "bigHint": "Solve 4×x+12=180, then compare the three measures.",
+        "solution": "The three consecutive angles sum to 180°, giving x=42. Their measures are 42°, 62°, and 76°. The other three are vertically opposite to these, so the largest is 76°.",
+        "trap": "The six angles are not six independent unknowns."
+      },
+      {
+        "level": 2,
+        "q": "Three different lines meet at O, forming six positive angles. In counterclockwise order, the first two angles are 2×x degrees and 3×x degrees. The smallest of all six angles is 20°. What is the largest possible angle?",
+        "hint": "The third angle and the three opposite angles determine the whole picture.",
+        "bigHint": "The three distinct positions have measures 2×x, 3×x, and 180−5×x. One of these must equal 20.",
+        "solution": "Opposite angles repeat, so the three measures are 2×x, 3×x, and 180−5×x. If 2×x=20, they are 20°,30°,130°. If 3×x=20, the first is below 20°, impossible. If 180−5×x=20, x=32 and they are 64°,96°,20°. The largest possible angle is 130°.",
+        "trap": "Do not assume that the first listed angle must be the smallest."
+      },
+      {
+        "level": 3,
+        "q": "A convex quadrilateral ABCD has vertices named in order around its boundary and has AB parallel to CD. Its interior angles at A and C are equal. Its interior angle at B is 28° larger than at A. Find its interior angle at D.",
+        "hint": "Use same-side interior angles along the nonparallel sides.",
+        "bigHint": "B+C=180 and A+D=180; also A=C.",
+        "solution": "Since AB is parallel to CD, B+C=180°. With C=A, we get A+B=180°. Substituting B=A+28 gives A=C=76°, so D=180−A=104°.",
+        "trap": "There is no need to assume the quadrilateral is a rectangle."
+      },
+      {
+        "level": 3,
+        "q": "A straight angle is divided into three positive angles whose degree measures are distinct multiples of 10. The largest is twice the smallest. How many possible unordered triples are there?",
+        "hint": "Use 10° as one unit and call the smallest measure a.",
+        "bigHint": "The middle measure 18−3×a must lie strictly between a and 2×a.",
+        "solution": "In units of 10°, the angles are a, 18−3×a, and 2×a. The inequalities a<18−3×a<2×a give 3.6<a<4.5. The only integer is a=4, yielding (40°,60°,80°). There is 1 triple.",
+        "trap": "The angles are distinct, and the middle one must be strictly between the others."
+      },
+      {
+        "level": 3,
+        "q": "Four different rays OA, OB, OC, and OD occur in that counterclockwise order during one full turn. Angles AOB, BOC, COD, and DOA are all less than 180°. AOB=COD, BOC=DOA, and AOB is twice BOC. A fifth ray OE bisects angle AOB internally, and OF bisects angle BOC internally. Find the smaller angle between ray OE and the ray opposite OF.",
+        "hint": "Use the full turn to find both repeated angle measures, then locate the two bisectors.",
+        "bigHint": "The four angles are 120°,60°,120°,60°. The angle EOF through OB is 90°.",
+        "solution": "Let BOC=DOA=x. Then AOB=COD=2×x, so 6×x=360° and x=60°. From OE to OB is half of 120°, or 60°, and from OB to OF is half of 60°, or 30°. Thus EOF=90°. Replacing OF by its opposite ray gives supplement 180°−90°=90°.",
+        "trap": "The requested second ray is opposite OF. First locate the actual bisectors before taking the supplement."
+      }
+    ]
+  },
+  "4.2": {
+    "goal": "Combine the triangle angle sum, exterior-angle theorem, and isosceles-triangle properties, checking that all conditions are compatible.",
+    "examples": [
+      {
+        "q": "In triangle ABC, AB=AC. Extend BC beyond C to D. Angle ACD is 118 degrees. Find angle BAC.",
+        "hint": "Recover the interior base angle from the exterior angle, then use the equal sides.",
+        "solution": "The exterior angle of 118° is supplementary to C, so C=62°. Since AB=AC, angles B and C are equal. Thus A=180−62−62=56°. Identify the vertex angle before using the equal base angles.",
+        "trap": "The exterior angle is not a base angle of the triangle."
+      },
+      {
+        "q": "Triangle ABC has AB=AC and angle A=36 degrees. Point D lies strictly inside segment AC with BD=BC. Find angle ABD.",
+        "hint": "Consider the two isosceles triangles separately.",
+        "solution": "In ABC, B=C=72°. Since D lies on AC, angle BCD is also 72°. In BCD, BD=BC gives angle BDC=72°, so DBC=36°. Subtracting from ABC gives ABD=72−36=36°.",
+        "trap": "The vertex between the equal sides BD and BC is B."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "In an isosceles triangle, an exterior angle at a base vertex is three times the vertex angle. Find the vertex angle.",
+        "hint": "An exterior angle equals the sum of the two remote interior angles.",
+        "bigHint": "Let the vertex angle be x; each base angle is (180−x)/2.",
+        "solution": "Let the vertex angle be x. Each base angle is (180−x)/2. The base exterior angle equals the vertex angle plus the other base angle, so 3×x=x+(180−x)/2. Thus 5×x=180 and x=36°.",
+        "trap": "The three-to-one relationship concerns the exterior angle."
+      },
+      {
+        "level": 1,
+        "q": "Two sides of a triangle are 6 and 10. The third side is an integer, and the perimeter is even. How many third-side lengths are possible?",
+        "hint": "Apply both the triangle inequality and the parity condition.",
+        "bigHint": "The third side is an even integer strictly between 4 and 16.",
+        "solution": "The third side c satisfies 10−6<c<10+6, or 4<c<16. Since 6+10 is even, an even perimeter requires c to be even. The choices are 6, 8, 10, 12, and 14: 5 possibilities.",
+        "trap": "The endpoints 4 and 16 give degenerate triangles."
+      },
+      {
+        "level": 1,
+        "q": "Triangle ABC has AB=AC. Point D lies strictly between B and C. If angle BAD is 25° and angle DAC is 35°, find angle ADB.",
+        "hint": "First recover the whole vertex angle.",
+        "bigHint": "A=60°, so both base angles are 60°.",
+        "solution": "Angle BAC=25°+35°=60°. Since AB=AC, B=C=(180°−60°)/2=60°. In triangle ABD, ADB=180°−25°−60°=95°.",
+        "trap": "D is on the base, so angle ABD is the original angle ABC."
+      },
+      {
+        "level": 2,
+        "q": "In triangle ABC, angle B is twice angle A. An exterior angle at C is 105 degrees. The bisector of angle B meets AC at D. Find angle BDC.",
+        "hint": "Use the exterior angle to find A and B, then consider BDC.",
+        "bigHint": "A+B=105, B=70, and DBC=35.",
+        "solution": "The exterior-angle theorem gives A+B=105°. Since B=2A, A=35° and B=70°, so C=75°. BD bisects B, giving DBC=35°. Hence BDC=180−75−35=70°.",
+        "trap": "Angle BCD is the original angle C."
+      },
+      {
+        "level": 2,
+        "q": "Triangle ABC has AB=AC and angle BAC=40°. Can there be a point D anywhere on the closed segment BC, including its endpoints, satisfying AD=BD? Explain.",
+        "hint": "Find angle B, then match the angles opposite the equal sides in ABD.",
+        "bigHint": "B=70°. AD=BD would require BAD=70°; is that possible?",
+        "solution": "The base angles of ABC are 70°. For D inside BC, angle ABD=70°. Since AD=BD, BAD must also be 70°, but BAD cannot exceed the whole angle A=40°. Thus no such D exists. The endpoints do not work either.",
+        "trap": "Check whether all the conditions can hold simultaneously."
+      },
+      {
+        "level": 2,
+        "q": "A triangle has three different positive integer side lengths and perimeter 15. How many unordered side-length triples are possible?",
+        "hint": "Put the sides in increasing order and bound the largest.",
+        "bigHint": "The largest side is at most 7. Try largest sides 6 and 7.",
+        "solution": "Write a<b<c. The triangle inequality gives c<15/2, so c≤7. Distinct smaller positive sides cannot total 15−c when c≤5. For c=6, (a,b)=(4,5). For c=7, the pairs are (2,6) and (3,5). Thus the triples are (4,5,6), (2,6,7), and (3,5,7): 3 total.",
+        "trap": "The pair (1,7) repeats the largest side, and equality in the triangle inequality is forbidden."
+      },
+      {
+        "level": 3,
+        "q": "An isosceles triangle has integer side lengths and perimeter 20. Its unequal side is longer than either equal side. How many different side-length triples are possible?",
+        "hint": "Let each equal side be a and the base be 20−2×a.",
+        "bigHint": "Require both 20−2×a>a and 20−2×a<2×a.",
+        "solution": "Let the equal sides be a and the base be 20−2×a. A longer base requires a<20/3, while the triangle inequality gives a>5. The only integer is a=6, with base 8. There is 1 triple: (6,6,8).",
+        "trap": "Checking only the perimeter can leave degenerate triangles."
+      },
+      {
+        "level": 3,
+        "q": "Triangle ABC has AB=AC and angle BAC=100°. Point D lies strictly between B and C and satisfies AD=CD. Find angle BAD.",
+        "hint": "Find the base angles, then use the equal angles in ACD.",
+        "bigHint": "C=40°, and AD=CD gives CAD=40°.",
+        "solution": "Each base angle of ABC is (180−100)/2=40°. In ACD, equal sides AD and CD have equal opposite angles, so CAD=40°. Therefore BAD=100−40=60°.",
+        "trap": "The equal angles opposite AD and CD are at C and A, not D."
+      },
+      {
+        "level": 3,
+        "q": "In triangle ABC, AB=AC and angle BAC=20°. Point D is strictly between A and C and satisfies BD=BC. Point E is strictly between B and C and satisfies DE=BE. Find angle ADE.",
+        "hint": "First use the two isosceles triangles involving D, then triangle BDE.",
+        "bigHint": "ABC has base angles 80°. In BCD, angle DBC=20°. In BDE, angle BDE=20°.",
+        "solution": "The base angles of ABC are 80°. Since BD=BC, triangle BCD has angles BCD=BDC=80° and DBC=20°. As E lies on BC, DBE=20°. DE=BE makes BDE=20°. Because DA and DC are opposite rays, ADB=180°−80°=100°. Ray DE lies inside angle BDC, so ADE=ADB+BDE=100°+20°=120°.",
+        "trap": "Locate the rays at D before adding or subtracting angles; ADE is not 80°−20°."
+      }
+    ]
+  },
+  "4.3": {
+    "goal": "Identify the legs and hypotenuse of a right triangle, then use squares or familiar Pythagorean triples to find missing lengths.",
+    "examples": [
+      {
+        "q": "A 10-meter ladder rests on horizontal ground against a vertical wall. Its foot is initially 6 meters from the wall. The foot slides 2 meters farther from the wall, with the top remaining against the wall. How far vertically does the top descend?",
+        "hint": "Find both heights instead of treating the horizontal movement as the drop.",
+        "solution": "The ladder remains the hypotenuse. Initially the height is √(100−36)=8 meters. When the foot is 8 meters from the wall, the height is √(100−64)=6 meters. The top descends 8−6=2 meters.",
+        "trap": "Horizontal and vertical movements are generally different."
+      },
+      {
+        "q": "A rectangle has diagonal 20 and one side 12. Join the midpoints of its four sides. Find the perimeter of the new quadrilateral.",
+        "hint": "Segments between adjacent midpoints are hypotenuses of small right triangles.",
+        "solution": "The other rectangle side is √(400−144)=16. Each midpoint segment is the hypotenuse of a right triangle with legs 6 and 8, so its length is 10. All four are equal, giving perimeter 40 units.",
+        "trap": "The new side is not the average of the original side lengths."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A right triangle has side lengths 9, 12, and 15. Find the altitude to the side of length 15.",
+        "hint": "Express the same area using a different base.",
+        "bigHint": "Half the product of the legs also equals 15×h/2.",
+        "solution": "Since 9²+12²=15², the legs are 9 and 12, giving area 54. With base 15, the altitude h satisfies 15×h/2=54, so h=108/15=7.2.",
+        "trap": "The altitude to the hypotenuse is different from either leg."
+      },
+      {
+        "level": 1,
+        "q": "A square has area 98. Find the square of its diagonal length.",
+        "hint": "There is no need to find the side length as a radical.",
+        "bigHint": "The diagonal squared is twice the side length squared.",
+        "solution": "Let the side length be s, so s²=98. The diagonal d is the hypotenuse of a triangle with legs s and s. Thus d²=s²+s²=196. The requested answer is 196.",
+        "trap": "You do not need to find d before squaring it."
+      },
+      {
+        "level": 1,
+        "q": "A 6-by-8 rectangular garden has paths along its sides and one straight diagonal path. A walker goes from one corner to the opposite corner. How much shorter is the diagonal path than a route along two sides?",
+        "hint": "Compare two permitted routes.",
+        "bigHint": "The side route is 14 units; the diagonal is the hypotenuse.",
+        "solution": "The diagonal is √(6²+8²)=10 units. The side route is 6+8=14, so the diagonal saves 4 units.",
+        "trap": "A diagonal length is not the sum of the side lengths."
+      },
+      {
+        "level": 2,
+        "q": "A rectangle is 16 by 6. A point P is the midpoint of a 16-unit side. Find the distance from P to either opposite vertex.",
+        "hint": "Place the segment from the midpoint to the vertex in a right triangle; do not use the full 16-unit side.",
+        "bigHint": "The horizontal distance is half of 16, and the vertical distance is 6. Use legs 8 and 6.",
+        "solution": "From P to either opposite vertex, the horizontal and vertical distances are 8 and 6. The distance squared is 8²+6²=100, so the distance is 10. Symmetry gives the same result for both vertices.",
+        "trap": "The horizontal distance is 8, not 16. Find the segment length, not the sum of the two legs."
+      },
+      {
+        "level": 2,
+        "q": "A right triangle has hypotenuse 25 and one leg 15. A similar triangle has area 24. Find its hypotenuse.",
+        "hint": "Find the original area, then obtain the length ratio from the area ratio.",
+        "bigHint": "The other leg is 20, the original area is 150, and the area ratio is 4/25.",
+        "solution": "The other leg is √(625−225)=20, so the original area is 15×20/2=150. The new-to-original area ratio is 24/150=4/25, giving length ratio 2/5. The new hypotenuse is 25×2/5=10.",
+        "trap": "Take the square root of the area ratio to get the length ratio."
+      },
+      {
+        "level": 2,
+        "q": "A rectangle has diagonal 17 units and perimeter 46 units. Find its area without first finding its two side lengths.",
+        "hint": "Square the sum of the sides.",
+        "bigHint": "a+b=23 and a²+b²=289. Expand (a+b)².",
+        "solution": "If the sides are a and b, a+b=23 and a²+b²=17²=289. Thus 23²=289+2×a×b, giving 2×a×b=240. The area is 120 square units.",
+        "trap": "The perimeter is twice the side sum; the diagonal gives the sum of squares, not the square of the sum."
+      },
+      {
+        "level": 3,
+        "q": "A rectangle has integer side lengths and diagonal 13. How many different positive areas can it have? Rotating a rectangle does not make it different.",
+        "hint": "Only test shorter sides up to 9.",
+        "bigHint": "a²+b²=169, with a≤b.",
+        "solution": "Let the shorter side be a. Then 2×a²≤169, so a≤9. Among a=1 through 9, only a=5 makes 169−a² a square: 144=12². The only rectangle is 5 by 12, with area 60. There is 1 possible area.",
+        "trap": "Rotating a rectangle does not create another area."
+      },
+      {
+        "level": 3,
+        "q": "Points A=(0,3) and B=(8,3) lie above the line y=0. A path consists of straight segments AP and PB, where P may be any point on y=0. What is the smallest possible total path length?",
+        "hint": "Reflect A across the horizontal line to turn the broken path into a straight-line distance.",
+        "bigHint": "The reflection is (0,−3), with horizontal and vertical separations 8 and 6 from B. Their connecting line crosses at (4,0).",
+        "solution": "Reflect A to A′=(0,−3). For every P on y=0, AP=A′P, so the total path is at least A′B=√(8²+6²)=10. Segment A′B passes through (4,0); choosing that point as P achieves 10. The minimum is 10.",
+        "trap": "The direct distance AB=8 does not satisfy the requirement to touch y=0."
+      },
+      {
+        "level": 3,
+        "q": "Two vertical poles stand on level ground with their bases 12 meters apart. The poles are 4 meters and 20 meters tall. A straight cable joins their tops. Find the cable length and the area enclosed by the poles, cable, and ground in the vertical plane containing both poles.",
+        "hint": "Use the difference between the pole heights, not the taller pole height, as a leg of a right triangle.",
+        "bigHint": "The cable spans a horizontal distance of 12 meters and a vertical difference of 16 meters. For the enclosed area, split the region into a 12-by-4 rectangle and a right triangle above it.",
+        "solution": "The height difference is 20−4=16 meters. The cable length is √(12²+16²)=20 meters. The enclosed area is 12 × 4 + (12 × 16)/2 =48+96=144 square meters.",
+        "trap": "Using 20 meters as the vertical leg ignores the shorter pole. Cable length is measured in meters; area is measured in square meters."
+      }
+    ]
+  },
+  "4.4": {
+    "goal": "Split composite figures into nonoverlapping regions for area, and follow the boundary carefully for perimeter.",
+    "examples": [
+      {
+        "q": "A 12-by-8 rectangle has a rectangular notch cut inward from a 12-unit side. The notch opening is 3 units wide along that side and is 2 units deep perpendicular to it; the opening is strictly between the side’s endpoints. Find the perimeter of the remaining region.",
+        "hint": "The notch's back edge replaces an equal original segment; its two depth edges are added.",
+        "solution": "The original perimeter is 2×(12+8)=40. Removing a segment of length 3 and adding the notch's back edge of length 3 cancel. The two new edges of length 2 add 4, giving perimeter 44.",
+        "trap": "A notch along a side changes perimeter differently from a corner cutout."
+      },
+      {
+        "q": "Rectangle ABCD has vertices named in order, AB=14 and BC=8. Point P lies strictly between A and B. Find the sum of the areas of triangles APD and PBC.",
+        "hint": "The two triangles have the same altitude.",
+        "solution": "Using bases AP and PB, both altitudes are 8. Their total area is 8×(AP+PB)/2. Since AP+PB=14, the sum is always 56 square units, regardless of P's position.",
+        "trap": "The exact location of P is unnecessary."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A rectangle has perimeter 34 and length 3 more than width. A square of side equal to its width is removed. Find the remaining area.",
+        "hint": "Use the sum and difference to find the side lengths.",
+        "bigHint": "Length plus width is 17; the width is 7 and length is 10.",
+        "solution": "Let the width be w and length w+3. Half the perimeter gives 2×w+3=17, so the dimensions are 7 and 10. Removing a square of side 7 leaves area 70−49=21 square units.",
+        "trap": "Divide the perimeter by 2 first."
+      },
+      {
+        "level": 1,
+        "q": "A 2-by-3 rectangle is removed from one corner of a square of side 9, with cutout sides along the square sides. What is the ratio of the remaining region’s perimeter to the original perimeter?",
+        "hint": "Follow the edges that replace the removed boundary.",
+        "bigHint": "Lengths 2 and 3 are removed and equal lengths 3 and 2 are added.",
+        "solution": "The corner cut removes boundary segments of lengths 2 and 3 and adds two new segments of lengths 3 and 2. The perimeter stays 36, so the ratio is 1.",
+        "trap": "A decrease in area need not decrease perimeter."
+      },
+      {
+        "level": 1,
+        "q": "A 10-by-6 rectangle is cut into two rectangles by a straight cut parallel to a 6-unit side. The sum of the perimeters of the two pieces is how much greater than the original perimeter?",
+        "hint": "The cut becomes boundary on both pieces.",
+        "bigHint": "The cut has length 6 and is counted twice.",
+        "solution": "The outside boundary remains once, while the cut contributes two new edges of length 6. The perimeter sum increases by 12 units.",
+        "trap": "This asks for the sum of both piece perimeters, not their combined outside boundary."
+      },
+      {
+        "level": 2,
+        "q": "A 10-by-8 rectangle has a rectangular hole entirely inside it. The remaining area is 62 and the hole's length is twice its width. Find the total boundary length, including the hole.",
+        "hint": "Use the missing area to find the hole's dimensions.",
+        "bigHint": "The hole has area 18; with width w, 2×w²=18.",
+        "solution": "The hole's area is 80−62=18. With width w and length 2×w, 2×w²=18, so its dimensions are 3 and 6 and perimeter is 18. The outer perimeter is 36, giving total boundary length 36+18=54.",
+        "trap": "Include the hole's boundary as requested."
+      },
+      {
+        "level": 2,
+        "q": "In triangle ABC, point D lies strictly between B and C with BD:DC=2:3. Point E is the midpoint of segment AD. If triangle ABC has area 60, find the area of triangle BDE.",
+        "hint": "First use equal altitudes and the base ratio, then a shared base and the altitude ratio.",
+        "bigHint": "ABD has 2/5 of the whole area; E is half as far from BC as A is.",
+        "solution": "Triangles ABD and ABC have the same altitude from A, so ABD has area 60×2/5=24. Since E is the midpoint of AD and D lies on BC, E's altitude to BC is half of A's. Thus BDE has area 24/2=12.",
+        "trap": "AE=ED does not make all related triangles equal in area."
+      },
+      {
+        "level": 2,
+        "q": "In triangle ABC, D is the midpoint of BC and E is the midpoint of AD. Triangle BEC has area 18 square units. Find the combined area of triangles ABE and ACE.",
+        "hint": "Compare heights above line BC, then partition the original triangle.",
+        "bigHint": "E is half as far from BC as A is.",
+        "solution": "Triangle BEC has the same base BC and half the altitude of ABC, so ABC has area 36. Segments BE and CE partition ABC into BEC, ABE, and ACE. The requested sum is 36−18=18 square units.",
+        "trap": "The midpoint is on AD, not necessarily on a perpendicular altitude."
+      },
+      {
+        "level": 3,
+        "q": "A rectangle has integer side lengths greater than 1 unit and area 48 square units. A 1-by-1 square is removed from one corner with cutout sides along the rectangle sides. What is the smallest possible perimeter of the remaining region?",
+        "hint": "The corner cut preserves perimeter, so optimize the original rectangle.",
+        "bigHint": "The allowed factor pairs are (2,24), (3,16), (4,12), and (6,8).",
+        "solution": "The allowed factor pairs for side lengths greater than 1 are (2,24), (3,16), (4,12), and (6,8), whose perimeters are 52,38,32,28. A corner cutout aligned with the rectangle sides replaces two boundary segments with equal total length, so the perimeter stays the same. The minimum is 28 units.",
+        "trap": "Do not subtract 4 from the perimeter."
+      },
+      {
+        "level": 3,
+        "q": "A rectangular garden is 12 units long and 10 units wide. A rectangular path 2 units wide runs along the full 12-unit length. Another rectangular path 3 units wide runs along the full 10-unit width. Both paths lie entirely inside the garden and cross at right angles. Find the area not covered by either path.",
+        "hint": "Do not subtract the overlap of the paths twice.",
+        "bigHint": "The covered area is 12×2+10×3−2×3.",
+        "solution": "The two paths have areas 24 and 30. Their overlap, 2×3=6, has been counted twice, so their combined area is 24+30−6=48. The uncovered area is 120−48=72 square units.",
+        "trap": "Subtracting both full path areas removes the overlap twice."
+      },
+      {
+        "level": 3,
+        "q": "Rectangle ABCD has vertices named in order, AB=12 and BC=8. Point P lies on AB with AP=4, and point Q lies on CD with CQ=3. Segments PQ and BD intersect at X. Find the ratio of the area of triangle APX to the area of triangle CQX.",
+        "hint": "Use the similar triangles with bases BP and DQ to compare distances from X to the parallel sides.",
+        "bigHint": "BP=8 and DQ=9. The heights from X to AB and CD are in ratio 8:9.",
+        "solution": "Triangles BPX and DQX are similar because BP is parallel to DQ, B,X,D are collinear, and P,X,Q are collinear. Thus the perpendicular distances from X to AB and CD are in ratio BP:DQ=8:9. Triangles APX and CQX have bases 4 and 3 on those same parallel lines, so their area ratio is 4×8 : 3×9 = 32:27.",
+        "trap": "The diagonal used is BD. Do not claim that A, X, and C are collinear."
+      }
+    ],
+    "references": [
+      {
+        "year": 2019,
+        "problem": 24,
+        "url": "https://live.poshenloh.com/past-contests/amc8/2019/problem/24",
+        "connection": "Link several equal-height triangle area ratios before solving for a small region.",
+        "prerequisites": "Midpoints; common-altitude area ratios; one-variable equations."
+      }
+    ]
+  },
+  "4.5": {
+    "goal": "Match corresponding sides of similar figures, then use a common scale factor to relate lengths and areas.",
+    "examples": [
+      {
+        "q": "In triangle ABC, points D and E lie strictly between A and B, and between A and C, respectively. Segment DE is parallel to BC, and AD:DB=2:3. Triangle ADE has area 12. Find the area of quadrilateral DBCE.",
+        "hint": "The small triangle corresponds to the whole side AB, not just DB.",
+        "solution": "Parallel lines make ADE and ABC similar. AD:DB=2:3 gives AD/AB=2/5, so the area ratio is 4/25. ABC has area 12×25/4=75, leaving quadrilateral area 75−12=63.",
+        "trap": "2:3 is not the small-to-large triangle side ratio."
+      },
+      {
+        "q": "Two similar solid blocks have volumes 54 and 128. The smaller block has surface area 45. Find the larger block's surface area.",
+        "hint": "Take the cube root of the volume ratio before finding the surface-area ratio.",
+        "solution": "The volume ratio 54:128=27:64 gives length ratio 3:4. Surface areas scale by the square of length, so the larger area is 45×16/9=80.",
+        "trap": "Surface area and volume use different powers of the scale factor."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A photograph is enlarged uniformly so that its area increases by 44%. Its original width is 15 cm. Find its new width.",
+        "hint": "What length factor corresponds to an area factor of 1.44?",
+        "bigHint": "1.2²=1.44.",
+        "solution": "The area becomes 1.44 times the original, so the length factor is √1.44=1.2. The new width is 15×1.2=18 cm.",
+        "trap": "A 44% increase in area does not mean a 44% increase in width."
+      },
+      {
+        "level": 1,
+        "q": "Two similar triangles have perimeters 18 and 30. The larger has area 75. Find the smaller area.",
+        "hint": "The perimeter ratio equals the corresponding-side ratio.",
+        "bigHint": "The length ratio is 3/5 and area ratio is 9/25.",
+        "solution": "All corresponding lengths scale equally, so the perimeter ratio 18:30=3:5 is also the side ratio. The area ratio is (3/5)²=9/25, giving smaller area 75×9/25=27.",
+        "trap": "Do not multiply area directly by the perimeter ratio."
+      },
+      {
+        "level": 1,
+        "q": "A square photograph is enlarged uniformly. The new photograph can be cut into 9 squares, each congruent to the original photograph. What percent increase occurred in the photograph’s perimeter?",
+        "hint": "Turn the area factor into a length factor.",
+        "bigHint": "A length factor of 3 gives area factor 9.",
+        "solution": "The new area is 9 times the original, so each length and the perimeter is 3 times as large. The increase is 3−1=2 times the original perimeter, or 200%.",
+        "trap": "Three times as large is a 200% increase, not a 300% increase."
+      },
+      {
+        "level": 2,
+        "q": "A person 1.5 meters tall and a vertical tree cast shadows of lengths 2 and 10 meters, respectively, at the same time on level ground. The sunlight rays are parallel. The tree is drawn at scale 1:100 (drawing length : actual length). How tall is the drawing in centimeters?",
+        "hint": "Use the shadows to find the actual height, then convert units and apply the drawing scale.",
+        "bigHint": "The tree is 7.5 meters tall, or 750 cm.",
+        "solution": "The sunlight forms similar right triangles, so tree height/1.5=10/2. The tree is 7.5 meters, or 750 cm, tall. At scale 1:100 its drawn height is 7.5 cm.",
+        "trap": "Use matching units before applying the scale."
+      },
+      {
+        "level": 2,
+        "q": "A triangle has area 80. A segment parallel to its base cuts off a smaller triangle whose corresponding side is three quarters of the original. Find the area of the remaining trapezoid.",
+        "hint": "Find the small triangle's area and subtract it.",
+        "bigHint": "The small triangle has 9/16 of the original area.",
+        "solution": "The parallel segment creates a similar triangle with length ratio 3/4 and area ratio 9/16. Its area is 80×9/16=45, leaving trapezoid area 80−45=35.",
+        "trap": "The trapezoid's area does not scale by the remaining length fraction 1/4."
+      },
+      {
+        "level": 2,
+        "q": "In triangle ABC, D and E lie strictly inside AB and AC, respectively, and DE is parallel to BC. The area of triangle ADE is one third the area of quadrilateral DBCE. Find AD:AB.",
+        "hint": "Compare the small triangle with the whole triangle.",
+        "bigHint": "The area ratio ADE:ABC is 1:4.",
+        "solution": "If ADE has area S, the quadrilateral has area 3×S, so ABC has area 4×S. Similar triangles have squared side ratio 1:4, hence AD:AB=1:2.",
+        "trap": "The quadrilateral is not the whole triangle."
+      },
+      {
+        "level": 3,
+        "q": "Two similar rectangles have integer side lengths. The smaller is 6 by 10. The larger has area less than 400, and its scale factor is greater than 2. How many larger rectangles are possible?",
+        "hint": "Reduce the side ratio to 3:5, then apply the integer and area restrictions.",
+        "bigHint": "Write the larger dimensions as 3×n and 5×n; require n>4 and 15n²<400.",
+        "solution": "The side ratio is 3:5. Since 3 and 5 are relatively prime and both dimensions are integers, they are 3×n and 5×n for integer n. The scale factor n/2>2 gives n≥5; 15n²<400 gives n≤5. Only the 15-by-25 rectangle works.",
+        "trap": "The scale factor need not be an integer."
+      },
+      {
+        "level": 3,
+        "q": "Two similar triangular tiles have areas 16 and 36 square units. The sum of the individual perimeters of three small tiles and two large tiles is 120 units. Find the perimeter of one small tile.",
+        "hint": "Find the perimeter ratio from the area ratio, then write the total-perimeter equation.",
+        "bigHint": "The small-to-large perimeter ratio is 2:3; write the perimeters as 2×t and 3×t.",
+        "solution": "The area ratio is 16:36=4:9, so the length and perimeter ratio is 2:3. With perimeters 2×t and 3×t, the total is 3×(2×t)+2×(3×t)=120. Thus t=10, and a small tile's perimeter is 20.",
+        "trap": "The total is the sum of individual perimeters, not the outside boundary of joined tiles."
+      },
+      {
+        "level": 3,
+        "q": "Three nested similar triangles share a vertex and have parallel bases. Their corresponding heights, in increasing order, form an arithmetic sequence. The smallest triangle has area 16 and the largest has area 100. Find the area inside the largest but outside the middle triangle.",
+        "hint": "Area square roots are proportional to corresponding heights.",
+        "bigHint": "The heights are proportional to 4, 7, and 10.",
+        "solution": "Let the common area-to-height-squared constant be k. The extreme heights are proportional to √16=4 and √100=10. Their arithmetic mean is 7, so the middle triangle has area 7²=49 in the same area scale. The requested area is 100−49=51 square units.",
+        "trap": "The triangle areas themselves do not form an arithmetic sequence."
+      }
+    ],
+    "references": [
+      {
+        "year": 2018,
+        "problem": 22,
+        "url": "https://live.poshenloh.com/past-contests/amc8/2018/problem/22",
+        "connection": "Relate similar triangles inside a square, then subtract a small triangle from a larger region.",
+        "prerequisites": "Corresponding sides; squared scale factors; triangle areas."
+      }
+    ]
+  },
+  "4.6": {
+    "goal": "Use radii and fractions of a full circle to calculate circumferences, arc lengths, circle areas, and sector areas.",
+    "examples": [
+      {
+        "q": "A semicircular sheet of radius 6 has a semicircle of radius 2 cut from it. Both semicircles lie on the same side of their common diameter line, and the smaller diameter lies strictly inside the larger diameter. Find the full perimeter of the remaining sheet.",
+        "hint": "Count the two curved boundaries and the remaining straight segments separately.",
+        "solution": "The larger semicircular arc is 6π and the new inner arc is 2π. The original diameter is 12; removing a diameter of 4 leaves straight boundary 8. The full perimeter is 8π+8.",
+        "trap": "The smaller arc is added to the boundary, not subtracted."
+      },
+      {
+        "q": "A circular track has inner radius 10 and outer radius 14. A runner completes one lap on each boundary. How much farther is the outer lap, and what is the track's area?",
+        "hint": "Calculate the circumference difference and area difference separately.",
+        "solution": "The outer lap is longer by 2π×14−2π×10=8π. The track area is π(196−100)=96π. The width 4 is not the radius in a circle-area formula.",
+        "trap": "An annulus does not have area π times its width squared."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A circle has circumference 18π. A sector has arc length 3π. Find the sector's area.",
+        "hint": "Find the radius, then the fraction of the full circle.",
+        "bigHint": "The radius is 9 and the sector is 1/6 of the circle.",
+        "solution": "From 2πr=18π, r=9, so the circle has area 81π. The arc is 3π/(18π)=1/6 of the circumference, so the sector area is 81π/6=13.5π.",
+        "trap": "The arc-length fraction also gives the area fraction only for the same radius."
+      },
+      {
+        "level": 1,
+        "q": "A wheel of radius 20 cm rolls along a straight, horizontal surface without slipping and makes 15 complete turns. How many meters does its center travel?",
+        "hint": "Each full turn advances the wheel by one circumference.",
+        "bigHint": "Calculate 15×40π cm, then divide by 100.",
+        "solution": "Without slipping, each turn advances the center 2π×20=40π cm. Fifteen turns give 600π cm, or 6π meters.",
+        "trap": "The radius is not the distance traveled per turn."
+      },
+      {
+        "level": 1,
+        "q": "A wire forms a circle of radius 3 cm. Without stretching or cutting it, the wire is reshaped into a semicircular boundary consisting of one arc and its diameter. Find the new radius exactly.",
+        "hint": "Equal wire length means equal full perimeters.",
+        "bigHint": "The original length is 6×π; the new length is (π+2)×r.",
+        "solution": "The original wire length is 2×π×3=6×π cm. A semicircle’s full boundary has length π×r+2×r. Thus r=6×π/(π+2) cm.",
+        "trap": "The semicircular boundary includes its straight diameter."
+      },
+      {
+        "level": 2,
+        "q": "A 90-degree sector has area 25π. Find its full perimeter, including both radii.",
+        "hint": "Find the radius from the area, then add the straight sides to the arc.",
+        "bigHint": "r²/4=25, so r=10.",
+        "solution": "The sector area is πr²/4=25π, giving r=10. The quarter-circle arc has length 2π×10/4=5π. Add two radii totaling 20 to get perimeter 20+5π.",
+        "trap": "A sector's perimeter includes more than its arc."
+      },
+      {
+        "level": 2,
+        "q": "A square of side 12 contains an inscribed circle tangent to all four sides. A smaller square has its four vertices on this circle. Find the area inside the circle but outside the smaller square.",
+        "hint": "The smaller square's diagonal is the circle's diameter.",
+        "bigHint": "The radius is 6; the smaller square has diagonal 12 and area 72.",
+        "solution": "The circle has radius 6 and area 36π. The smaller square has diagonal 12, so its area is 12²/2=72 by the Pythagorean theorem. The requested area is 36π−72.",
+        "trap": "The smaller square's side is not the circle's diameter."
+      },
+      {
+        "level": 2,
+        "q": "A square of side 10 has a semicircle drawn inward on each side as diameter. Consider just the semicircles on the bottom and top sides. What is their combined area inside the square, counting any overlap only once?",
+        "hint": "Decide whether the two interiors overlap.",
+        "bigHint": "Each radius is 5; their centers are 10 units apart.",
+        "solution": "Both semicircles lie within the square. Their centers are 10 units apart, equal to the sum of their radii, so the two regions meet only at the square’s center and have no overlapping area. Their combined area is two halves of a radius-5 disk, or 25×π square units.",
+        "trap": "Touching at a point does not create overlap with positive area."
+      },
+      {
+        "level": 3,
+        "q": "Two concentric circles form a ring of area 80π. The outer radius is 4 greater than the inner radius. Find the outer circumference.",
+        "hint": "Factor the difference of squares into the sum and difference of the radii.",
+        "bigHint": "R²−r²=(R−r)(R+r)=80.",
+        "solution": "The annulus gives R²−r²=80. Since R−r=4, R+r=20. Solving gives R=12 and r=8, so the outer circumference is 24π. Check: 144π−64π=80π.",
+        "trap": "Find the radius before calculating circumference."
+      },
+      {
+        "level": 3,
+        "q": "A circular paper disk of radius 6 is cut into three sectors. Their angles are distinct positive multiples of 30 degrees, and one sector has angle 180 degrees. What is the largest possible perimeter of either remaining sector?",
+        "hint": "The two remaining angles sum to 180° and are distinct positive multiples of 30°.",
+        "bigHint": "The possible pairs are 30° and 150°, or 60° and 120°.",
+        "solution": "The remaining angles can only be (30°,150°) or (60°,120°). With a fixed radius, a larger angle gives a longer arc and perimeter, so choose 150°. The perimeter is 12+(150/360)×12π=12+5π.",
+        "trap": "90° and 90° are not distinct, and 0° is not positive."
+      },
+      {
+        "level": 3,
+        "q": "Two concentric circles have radii r and R, with 0<r<R. The ring between them has the same area as a circle whose diameter is the outer circle’s radius. What fraction of the outer disk’s area lies inside the inner circle?",
+        "hint": "The comparison circle’s radius is half the outer radius.",
+        "bigHint": "The ring is one quarter of the outer disk.",
+        "solution": "The comparison circle has radius R/2 and area π×R²/4. Thus the ring is one quarter of the outer disk, leaving three quarters inside the inner circle. The fraction is 3/4. This also gives r²=3×R²/4.",
+        "trap": "The given comparison is a diameter, not a radius."
+      }
+    ]
+  },
+  "4.7": {
+    "goal": "Use triangulation or a full turn to find polygon angles, distinguishing the interior-angle sum from one interior angle.",
+    "examples": [
+      {
+        "q": "A regular polygon has each interior angle five times its exterior turning angle. How many diagonals does it have?",
+        "hint": "Use supplementary angles to find the exterior angle, then count nonadjacent vertex pairs.",
+        "solution": "Let the exterior angle be x and the interior angle 5×x. Their sum is 180°, so x=30° and the polygon has 12 sides. Each vertex connects to 9 nonadjacent vertices; each diagonal is counted twice. There are 12×9/2=54 diagonals.",
+        "trap": "Finding the number of sides is only an intermediate step."
+      },
+      {
+        "q": "At one vertex of an edge-to-edge tiling, exactly one equilateral triangle, one square, and one convex regular polygon meet with no gap or overlap. How many sides does that polygon have?",
+        "hint": "Angles around a point sum to 360°.",
+        "solution": "The triangle and square contribute 60° and 90°, leaving 210°. A convex regular polygon's interior angle is less than 180°, so no such polygon exists. A negative turning angle cannot give a valid side count here.",
+        "trap": "Check that the calculated angle is possible."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A convex hexagon has five interior angles equal to 120, 125, 130, 115, and 110 degrees. Find its remaining exterior turning angle.",
+        "hint": "Find the missing interior angle, then its supplement.",
+        "bigHint": "The interior angles total 720°; the known angles total 600°.",
+        "solution": "A hexagon's interior-angle sum is (6−2)×180=720°. Subtracting the known total 600° leaves 120°. The corresponding exterior turning angle is 180−120=60°.",
+        "trap": "Do not subtract known interior angles directly from an exterior-angle sum."
+      },
+      {
+        "level": 1,
+        "q": "A regular polygon has 4 more sides than another regular polygon. Their interior-angle sums differ by 720 degrees. Does this information determine the smaller polygon's number of sides?",
+        "hint": "Express the difference in angle sums using the difference in side counts.",
+        "bigHint": "Any difference of 4 sides gives an angle-sum difference of 4×180°.",
+        "solution": "If the smaller polygon has n sides, the larger has n+4. Their angle-sum difference is [(n+2)−(n−2)]×180=720° for every n≥3. The conditions repeat the same information, so n cannot be determined.",
+        "trap": "Two conditions can express the same fact."
+      },
+      {
+        "level": 1,
+        "q": "Two diagonals from one vertex divide a convex polygon into triangles, and these are all the diagonals from that vertex. What is the sum of the polygon’s interior angles?",
+        "hint": "Relate the number of diagonals from a vertex to the number of sides.",
+        "bigHint": "For n sides there are n−3 such diagonals.",
+        "solution": "The equation n−3=2 gives n=5. The diagonals form 3 triangles, so the angle sum is 3×180°=540°.",
+        "trap": "Two diagonals create three triangles, not two."
+      },
+      {
+        "level": 2,
+        "q": "A regular polygon has exterior angle 24 degrees. How many triangles result when all diagonals from one vertex are drawn, and how many diagonals are drawn?",
+        "hint": "Find the number of sides, then distinguish the triangles from the diagonals.",
+        "bigHint": "n=15; there are n−2 triangles and n−3 diagonals from one vertex.",
+        "solution": "The exterior angle gives n=360/24=15. From one vertex, there are 15−3=12 diagonals to nonadjacent vertices, creating 15−2=13 triangles. The answers are 13 triangles and 12 diagonals.",
+        "trap": "The number of triangles is one more than the number of drawn diagonals."
+      },
+      {
+        "level": 2,
+        "q": "Two regular polygons have exterior angles 30 and 45 degrees. Find the difference between their total numbers of diagonals.",
+        "hint": "Find each side count and apply the same diagonal formula.",
+        "bigHint": "The side counts are 12 and 8, with 54 and 20 diagonals.",
+        "solution": "The polygons have 360/30=12 and 360/45=8 sides. Their diagonal counts are 12×9/2=54 and 8×5/2=20. The difference is 34.",
+        "trap": "The difference in side counts is not the difference in diagonal counts."
+      },
+      {
+        "level": 2,
+        "q": "At a point, one square and two congruent convex regular polygons meet edge to edge with no gap or overlap. How many sides does each of the congruent polygons have?",
+        "hint": "The three interior angles total one full turn.",
+        "bigHint": "Each regular polygon contributes (360°−90°)/2=135°.",
+        "solution": "The square contributes 90°, leaving 270° shared equally by the two other polygons. Each has interior angle 135°, exterior angle 45°, and 360/45=8 sides.",
+        "trap": "Use interior angles at the meeting point, not exterior angles."
+      },
+      {
+        "level": 3,
+        "q": "At one vertex, two convex regular hexagons and one convex regular n-sided polygon meet edge to edge, with disjoint interiors and no gap around the point. Find n.",
+        "hint": "Subtract the two hexagon interior angles from a full turn.",
+        "bigHint": "Each hexagon contributes 120°, leaving 120°.",
+        "solution": "A regular hexagon has interior angle 180−360/6=120°. Two leave 360−240=120° for the other polygon. Its exterior angle is 60°, giving n=360/60=6.",
+        "trap": "The meeting angles must total 360°."
+      },
+      {
+        "level": 3,
+        "q": "A regular polygon has an integer exterior angle in degrees, between 20 and 50 inclusive. Its number of sides is odd. What is the largest possible interior angle?",
+        "hint": "The odd side count must divide 360 and satisfy the angle bounds.",
+        "bigHint": "20≤360/n≤50 gives 8≤n≤18.",
+        "solution": "The side count n is between 8 and 18. An integer exterior angle requires n to divide 360. Among the odd candidates 9,11,13,15,17, only 9 and 15 work. The larger side count gives the larger interior angle, so n=15 yields 156°.",
+        "trap": "A smaller exterior angle means a larger interior angle."
+      },
+      {
+        "level": 3,
+        "q": "A convex regular polygon has twice as many diagonals as sides. A second convex regular polygon has one more side than the first. How many more diagonals does the second polygon have?",
+        "hint": "Count a diagonal from each endpoint, then divide by two.",
+        "bigHint": "n×(n−3)/2=2×n.",
+        "solution": "Each vertex connects to n−3 nonneighbors, so the diagonal count is n×(n−3)/2. Setting this equal to 2×n and using n>0 gives n−3=4, so n=7. The first has 14 diagonals; the 8-sided second has 8×5/2=20. The difference is 6.",
+        "trap": "A new vertex creates several diagonals; the diagonal increase is not just one."
+      }
+    ]
+  },
+  "4.8": {
+    "goal": "Pair opposite faces to calculate rectangular-prism surface area and volume, and add horizontal and vertical steps for grid-route lengths.",
+    "examples": [
+      {
+        "q": "A 3-by-4-by-5 solid block is painted on all six faces and cut into unit cubes. How many unit cubes have exactly two painted faces?",
+        "hint": "Cubes with exactly two painted faces lie on edges, excluding corners.",
+        "solution": "There are four edges in each of the three directions, with lengths 3,4,5. Excluding the two corner cubes on each edge gives 4[(3−2)+(4−2)+(5−2)]=24 cubes.",
+        "trap": "Corner cubes have three painted faces and must be excluded."
+      },
+      {
+        "q": "On an unobstructed unit square street grid, a route starts at (0,0), ends at (4,3), and uses only unit steps east or north. It must pass through (2,1). How many different step sequences are possible?",
+        "hint": "The required point splits each route into two parts.",
+        "solution": "The first part needs 2 east and 1 north steps, giving C(3,1)=3 routes. The second needs 2 east and 2 north, giving C(4,2)=6. Every first part combines with every second part uniquely, so there are 3×6=18 routes.",
+        "trap": "Equal route lengths do not imply a single route."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Two cubes of side 3 are glued together along an entire face. Find the surface area of the new solid.",
+        "hint": "The contact face appears once in each cube's original surface area.",
+        "bigHint": "Start with 108 and subtract two faces of area 9.",
+        "solution": "Each cube has surface area 6×9=54, totaling 108. Gluing makes both contact faces internal, so subtract 2×9=18. The new surface area is 90 square units.",
+        "trap": "Subtracting only one contact face overcounts by 9."
+      },
+      {
+        "level": 1,
+        "q": "A rectangular box without a lid has base 6 by 4 and height 3. How much material is needed, ignoring thickness and overlap?",
+        "hint": "There is no top face, and the base is counted once.",
+        "bigHint": "The base is 24; the side faces total 2×18+2×12.",
+        "solution": "The base area is 6×4=24. The two longer sides total 2×6×3=36, and the shorter sides total 2×4×3=24. The required material is 24+36+24=84 square units.",
+        "trap": "Do not use the surface area of a closed rectangular prism."
+      },
+      {
+        "level": 1,
+        "q": "A 2-by-3-by-4 rectangular prism is cut into two identical 2-by-3-by-2 prisms. How much greater is the sum of the pieces’ surface areas than the original surface area?",
+        "hint": "Only the new cut faces change the total.",
+        "bigHint": "Each piece gains one exposed face of area 2×3.",
+        "solution": "The old outside faces are counted once in total. The cut creates two new 2-by-3 faces, adding 2×6=12 square units.",
+        "trap": "The cut face is exposed on both resulting pieces."
+      },
+      {
+        "level": 2,
+        "q": "A 4-by-4-by-4 cube has a straight square tunnel of cross-section 1 by 1 cut completely through it, perpendicular to two opposite faces. The tunnel’s four walls are parallel to the cube’s other four faces, which the tunnel does not touch. Find the surface area of the remaining solid, including the tunnel walls.",
+        "hint": "Remove the two openings, then add the tunnel's four walls.",
+        "bigHint": "Start with 96, subtract 2, and add 4×4.",
+        "solution": "The original area is 6×16=96. Each opening removes 1 square unit. The four tunnel walls each have area 1×4, adding 16. The new surface area is 96−2+16=110 square units.",
+        "trap": "Surface area can increase when volume decreases."
+      },
+      {
+        "level": 2,
+        "q": "A grid route from (1,2) to (6,6) must visit (3,5). Travel is only along horizontal and vertical unit edges. How many more steps than a shortest unrestricted grid route are necessary?",
+        "hint": "Compare the coordinate changes along the two required parts with the direct minimum.",
+        "bigHint": "The route through the point has length 5+4, compared with 9 directly.",
+        "solution": "Reaching (3,5) takes at least 2+3=5 steps; continuing to (6,6) takes 3+1=4. The total is 9, equal to the unrestricted shortest length 5+4=9. Thus 0 extra steps are necessary.",
+        "trap": "Visiting an intermediate point need not add distance."
+      },
+      {
+        "level": 2,
+        "q": "A 3-by-3-by-3 cube made of unit cubes is painted on all six outside faces. The central unit cube is removed through a tunnel made by also removing the middle unit cube of the top face. How many unit-square faces are exposed on the remaining solid, including inside the opening?",
+        "hint": "Count removed old faces, added new faces, and the shared face between the two removed cubes.",
+        "bigHint": "The removed pair has ten faces on its boundary; one was on the old outer surface.",
+        "solution": "The two removed cubes share one face, so together their boundary has 12−2=10 unit squares. Exactly one of those was on the original outside surface; its removal subtracts 1. The other nine border remaining cubes and become exposed. The new area is 54−1+9=62 square units.",
+        "trap": "The shared face of the removed cubes is empty on both sides and is not a surface of the remaining solid."
+      },
+      {
+        "level": 3,
+        "q": "A rectangular prism has positive integer dimensions, volume 24 cubic units, and one dimension 2 units. What is its smallest possible total surface area?",
+        "hint": "The other two dimensions multiply to 12; compare factor pairs.",
+        "bigHint": "The factor pairs are (1,12), (2,6), and (3,4).",
+        "solution": "Let the other dimensions be a,b, so ab=12. Surface area is 2[12+2×(a+b)], minimized by the smallest a+b. The factor-pair sums are 13,8,7, so choose 3 and 4. The area is 2×(12+14)=52.",
+        "trap": "The integer-dimension restriction rules out noninteger optima."
+      },
+      {
+        "level": 3,
+        "q": "A cube net consists of four squares in a horizontal row labeled A,B,C,D from left to right, with square E directly above B and F directly below B. After folding, which face is opposite A, and which is opposite E?",
+        "hint": "Use B as the base and fold its four neighbors upward.",
+        "bigHint": "A and C are on opposite sides of B, as are E and F.",
+        "solution": "With B as the base, A,C,E,F become the four side faces, and D folds from C to form the top. Opposite pairs are A–C, E–F, and B–D. The requested faces are C and F.",
+        "trap": "Faces that do not touch in the flat net are not necessarily opposite."
+      },
+      {
+        "level": 3,
+        "q": "A unit square grid has all edges available except the horizontal unit edge from (1,1) to (2,1). How many shortest grid paths from (0,0) to (3,2) avoid that edge? Each step is one unit east or north.",
+        "hint": "Subtract paths forced through the missing edge.",
+        "bigHint": "There are 10 unrestricted shortest paths. A forbidden path reaches (1,1), crosses the edge, then continues from (2,1).",
+        "solution": "All shortest paths use 3 east and 2 north steps, giving C(5,2)=10. Reaching (1,1) has 2 orders; from (2,1) to (3,2) also has 2 orders. Exactly 2×2=4 paths cross the missing edge. Therefore 10−4=6 remain.",
+        "trap": "Passing through an endpoint of the missing edge is allowed; crossing the edge is forbidden."
+      }
+    ],
+    "references": [
+      {
+        "year": 2019,
+        "problem": 21,
+        "url": "https://live.poshenloh.com/past-contests/amc8/2019/problem/21",
+        "connection": "Find line intersections to describe a triangle, then use a convenient horizontal base.",
+        "prerequisites": "Coordinates; simple linear equations; perpendicular height."
+      }
+    ]
+  },
+  "5.1": {
+    "goal": "Distinguish successive choices from disjoint cases, count legal options at each step, and handle restrictions such as a nonzero first digit.",
+    "examples": [
+      {
+        "q": "How many three-digit multiples of 5 use distinct digits from 0,1,2,3,4,5?",
+        "hint": "Split by final digit 0 or 5 because the first-digit counts differ.",
+        "solution": "With final digit 0, there are 5 choices for the hundreds digit and 4 for the tens digit: 20. With final digit 5, there are 4 choices for each of the other positions: 16. The disjoint cases total 36.",
+        "trap": "The two final-digit cases do not have the same first-digit count."
+      },
+      {
+        "q": "A meal consists of one of 4 mains and one of 3 drinks, with an optional one of 2 desserts. One main cannot be paired with one particular drink. How many meals are possible?",
+        "hint": "Count legal main-and-drink pairs, then choose a dessert option.",
+        "solution": "There are 4×3=12 main-and-drink pairs, of which one is forbidden, leaving 11. Each permits no dessert or either of two desserts: 3 options. The total is 11×3=33.",
+        "trap": "No dessert is also an option."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "A code has two letters chosen from A,B,C followed by one digit from 0,1,2,3. The two letters must differ, and the digit cannot be 0 if the first letter is A. How many codes are possible?",
+        "hint": "Split by whether the first letter is A.",
+        "bigHint": "First letter A gives 2×3; the other first letters give 2×2×4.",
+        "solution": "If the first letter is A, there are 2 second letters and 3 digits, giving 6. If it is B or C, there are 2 second letters and 4 digits, giving 16 altogether. The total is 22.",
+        "trap": "The digit choices depend on the first letter."
+      },
+      {
+        "level": 1,
+        "q": "For a round trip, choose one of 3 different bus routes outward and a different one of those 3 routes home. Alternatively, choose one of 2 distinct train-only round-trip plans. These are the only allowed plans. How many travel plans are possible?",
+        "hint": "Multiply the two bus-choice stages, then add the separate train plans.",
+        "bigHint": "There are 3×2 bus plans and 2 additional train plans.",
+        "solution": "The outward bus has 3 choices and the return bus 2 different choices, giving 6 ordered plans. Add the 2 train-only round trips for 8 plans.",
+        "trap": "Outward and return trips are distinct roles, so do not divide by 2."
+      },
+      {
+        "level": 1,
+        "q": "A three-symbol code uses one letter from {A,B}, then one digit from {0,1,2}, then one letter from {A,B}. Exactly one of the two letters must be A. How many codes are possible?",
+        "hint": "First decide the two letter positions together.",
+        "bigHint": "The letter pairs are AB and BA.",
+        "solution": "Exactly one A means the letter pair is AB or BA: 2 choices. Each permits 3 middle digits, so there are 2×3=6 codes.",
+        "trap": "Do not allow AA or BB; the two letter positions are ordered."
+      },
+      {
+        "level": 2,
+        "q": "How many three-digit odd numbers use distinct digits from 0,1,2,3,4,5 and are less than 400? Use decimal notation: digits are integers from 0 through 9, restricted further if stated, and the first digit is nonzero.",
+        "hint": "The final-digit choices differ for first digits 1,2,3.",
+        "bigHint": "First digit 1 or 3 gives 2×4 each; first digit 2 gives 3×4.",
+        "solution": "With first digit 1 or 3, the final digit is one of the other two odd digits, and the tens digit has 4 choices. These cases total 16. With first digit 2, there are 3 odd endings and 4 tens digits, giving 12. Total: 28.",
+        "trap": "An odd first digit reduces the available odd final digits."
+      },
+      {
+        "level": 2,
+        "q": "A password is a length-4 string using digits from {0,1,2,3,4}, with repetition and an initial 0 allowed. Its first and last digits must differ, and its two middle digits must be equal. How many passwords are possible?",
+        "hint": "The two equal positions represent a single choice.",
+        "bigHint": "There are 5 first digits, 4 different last digits, and 5 shared middle digits.",
+        "solution": "Choose the first digit in 5 ways and a different last digit in 4 ways. Choose the shared middle digit in 5 ways; it may equal an endpoint. The total is 5×4×5=100.",
+        "trap": "The equal middle digits need not differ from the endpoints."
+      },
+      {
+        "level": 2,
+        "q": "A robot starts at (0,0). It makes one horizontal move of either 1 or 2 units east, then one vertical move of either 1 or 2 units north, then repeats those two choices once more. How many different final positions can it reach?",
+        "hint": "Different choice sequences can lead to the same position.",
+        "bigHint": "Each final coordinate can be 2, 3, or 4.",
+        "solution": "The two horizontal moves total 2, 3, or 4; the two vertical moves independently total 2, 3, or 4. Every coordinate pair is reachable, giving 3×3=9 final positions. There are 16 move sequences, but some end together.",
+        "trap": "The question counts final positions, not move sequences."
+      },
+      {
+        "level": 3,
+        "q": "How many four-digit even integers use each of 0,1,2,3 exactly once and exceed 2000? Use decimal notation: digits are integers from 0 through 9, restricted further if stated, and the first digit is nonzero.",
+        "hint": "Split by first digit 2 or 3, then consider even endings.",
+        "bigHint": "With first digit 2, only final digit 0 works. With first digit 3, final digit 0 or 2 works.",
+        "solution": "If the first digit is 2, the final digit must be 0, and the two middle digits have 2 orders. If the first digit is 3, either even ending leaves 2 middle orders, giving 4. Total: 6.",
+        "trap": "The first and last positions cannot reuse a digit."
+      },
+      {
+        "level": 3,
+        "q": "A license code is either two distinct letters from A,B,C,D followed by an even digit from 0 through 9, or one letter from A,B,C,D followed by two distinct odd digits. How many codes contain the letter A?",
+        "hint": "Count the two formats separately, requiring A in the letter portion.",
+        "bigHint": "The first format has 2×3 letter choices; the second must use A as its sole letter.",
+        "solution": "In the first format, A has 2 positions, the other letter has 3 choices, and the even digit has 5: 30 codes. In the second, the letter is A and the distinct odd digits have 5×4=20 orders. Total: 50.",
+        "trap": "The formats are disjoint because they have different numbers of letters."
+      },
+      {
+        "level": 3,
+        "q": "A lock accepts length-4 digit strings using only {0,1,2,3}. Initial zeros are allowed. The first two digits form a two-digit string, as do the last two. Those two strings must differ in both positions. At least one of the four digits must be 0. How many accepted strings are there?",
+        "hint": "Count all strings with the position restrictions, then subtract those without 0.",
+        "bigHint": "If the digits are a,b,c,d, the restrictions are a≠c and b≠d.",
+        "solution": "Choose a and b in 4 ways each, then c≠a and d≠b in 3 ways each: 4²×3²=144 strings. Without 0 there are only 3 symbols, giving 3²×2²=36. The answer is 144−36=108.",
+        "trap": "The two halves must differ in each corresponding position, not merely be unequal as whole strings."
+      }
+    ]
+  },
+  "5.2": {
+    "goal": "Use permutations when changing order produces a new result. Handle fixed or restricted positions before arranging the remaining objects.",
+    "examples": [
+      {
+        "q": "Six different books, including exactly two math books and one history book, are arranged in a row on a shelf. The math books must be adjacent, and the history book must be at either end. How many orders are possible?",
+        "hint": "Place the history book at an end, then treat the math books as a block.",
+        "solution": "The history book has 2 end choices. Among the remaining five books, the two math books form a block, giving 4 units with 4! orders. The math books have 2 internal orders. Total: 2×24×2=96.",
+        "trap": "The distinct math books can be swapped within their block."
+      },
+      {
+        "q": "How many distinct arrangements of A,A,B,B,C have no two A's adjacent?",
+        "hint": "Arrange the non-A letters first, then choose gaps for the A's.",
+        "solution": "The letters B,B,C have 3!/2!=3 orders. Each has 4 gaps including the ends. Choose 2 different gaps for the identical A's in C(4,2)=6 ways. Total: 3×6=18.",
+        "trap": "The A's are identical, so do not multiply by 2."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Five distinct cards A,B,C,D,E are put in a row. A must be at an end and B must not be next to A. How many arrangements are possible?",
+        "hint": "Choose A's end, then restrict B's position.",
+        "bigHint": "A has 2 positions, B has 3, and the remaining cards have 3! orders.",
+        "solution": "A has 2 end choices. For either, B cannot occupy the one adjacent position, leaving 3 choices. Arrange the remaining three cards in 3!=6 ways. Total: 2×3×6=36.",
+        "trap": "An end position has only one neighboring position."
+      },
+      {
+        "level": 1,
+        "q": "How many distinct arrangements of P,P,Q,R have Q before R?",
+        "hint": "Swapping Q and R pairs up the arrangements.",
+        "bigHint": "There are 4!/2!=12 arrangements, and half have Q somewhere before R.",
+        "solution": "Ignoring the order restriction gives 4!/2!=12 arrangements because the P's are identical. Swapping Q and R pairs each arrangement with a different one, with exactly one of each pair having Q before R. The answer is 6.",
+        "trap": "Before does not mean immediately before."
+      },
+      {
+        "level": 1,
+        "q": "Four different students A, B, C, and D stand in a row. A must be somewhere to the left of B, and C must be somewhere to the left of D. How many lineups are possible?",
+        "hint": "Use swapping to divide all lineups into four equally sized classes.",
+        "bigHint": "There are 24 total orders. Swapping A with B and C with D changes the two relative orders independently.",
+        "solution": "The 4!=24 lineups split equally among the four possible relative-order choices for pairs A,B and C,D. Exactly one choice satisfies both conditions, so the answer is 24/4=6.",
+        "trap": "To the left need not mean immediately next to."
+      },
+      {
+        "level": 2,
+        "q": "Six students A,B,C,D,E,F line up. A and B must stand together, but C cannot be at either end. How many lineups are possible?",
+        "hint": "Count arrangements with the AB block, then subtract those with C at an end.",
+        "bigHint": "The total is 2×5!; forbidden orders number 2×2×4!.",
+        "solution": "Treat A and B as a block with 2 internal orders, giving 2×5!=240 lineups. With C at an end, there are 2 end choices, 4! orders for the other units, and 2 internal block orders: 96. The answer is 240−96=144.",
+        "trap": "C's restriction refers to the ends of the actual lineup."
+      },
+      {
+        "level": 2,
+        "q": "How many distinct arrangements of A,A,B,C,D have the two A's separated by exactly one letter?",
+        "hint": "Choose the A positions, then arrange the other distinct letters.",
+        "bigHint": "The position pairs are (1,3), (2,4), and (3,5).",
+        "solution": "The A positions differ by 2, giving 3 pairs. For each, B,C,D have 3!=6 orders in the remaining positions. Total: 3×6=18. Swapping identical A's does not create a new order.",
+        "trap": "One letter between the A's means a position difference of 2."
+      },
+      {
+        "level": 2,
+        "q": "How many distinct arrangements of A,A,A,B,B have no two B’s adjacent and do not begin with B?",
+        "hint": "Place the A’s first, then use available gaps.",
+        "bigHint": "After AAA there are four gaps, but the first gap is forbidden.",
+        "solution": "Write _A_A_A_. To avoid adjacent B’s, place the two identical B’s in two different gaps. Beginning with B is forbidden, so only the three gaps after an A are available. Choose 2 of them in C(3,2)=3 ways: ABAAB, AABAB, and ABABA.",
+        "trap": "Do not multiply by two for exchanging identical B’s."
+      },
+      {
+        "level": 3,
+        "q": "Six different books include M and N. They are arranged in a row with exactly two books between M and N, and M must be before N. How many orders are possible?",
+        "hint": "The positions differ by 3, and their order is fixed.",
+        "bigHint": "Use pairs (1,4), (2,5), (3,6), then arrange the other books in 4! ways.",
+        "solution": "With M before N and exactly two books between, their position pairs are (1,4), (2,5), and (3,6). For each, the remaining four books have 4!=24 orders. Total: 72.",
+        "trap": "Do not multiply by 2 to swap M and N."
+      },
+      {
+        "level": 3,
+        "q": "How many distinct arrangements of A,A,B,B,C,C have no identical adjacent letters and begin with A?",
+        "hint": "After fixing the first A, use symmetry between second letters B and C.",
+        "bigHint": "Count legal suffixes after AB, then double the count.",
+        "solution": "With prefix AB, the remaining letters are A,B,C,C. Valid suffixes are ACBC, CABC, CACB, CBAC, and CBCA: 5. Interchanging B and C gives the same count for prefix AC, so the total is 10.",
+        "trap": "Identical letters cannot be treated as distinct objects."
+      },
+      {
+        "level": 3,
+        "q": "Five different people A, B, C, D, and E sit around a round table. Rotations count as the same seating; mirror images count as different. A and B must not sit next to one another. How many seatings are possible?",
+        "hint": "Fix A to remove rotation, then subtract neighboring B positions.",
+        "bigHint": "There are 4!=24 total seatings. B has two forbidden neighbor seats.",
+        "solution": "Fix A in one seat. Arrange the other four in 24 ways. For a forbidden seating, B occupies one of A’s two neighboring seats, and C,D,E fill the rest in 3!=6 ways. Thus 24−2×6=12 seatings satisfy the restriction.",
+        "trap": "The first and last positions in a list around a table are adjacent."
+      }
+    ],
+    "references": [
+      {
+        "year": 2018,
+        "problem": 16,
+        "url": "https://live.poshenloh.com/past-contests/amc8/2018/problem/16",
+        "connection": "Group required adjacent objects into blocks, while counting internal orders separately.",
+        "prerequisites": "Permutations of distinct objects; multiplication rule."
+      }
+    ]
+  },
+  "5.3": {
+    "goal": "Remove repeated orders when only the selected set matters, and multiply independent group selections.",
+    "examples": [
+      {
+        "q": "Choose an unordered team of 4 from 5 different beginners and 4 different experienced students, with exactly two of each type. Designate one of the two selected experienced students as captain. How many teams with designated captains are possible?",
+        "hint": "Choose the team without order, then assign the role to an eligible member.",
+        "solution": "Choose 2 of 5 beginners in 10 ways and 2 of 4 experienced members in 6 ways. Either selected experienced member can be captain. The total is 10×6×2=120 teams with captains.",
+        "trap": "The captain cannot be chosen from all four team members."
+      },
+      {
+        "q": "Eight distinct points lie on a circle, four colored red and four blue. How many triangles with vertices chosen from these points have at least one red and at least one blue vertex? Each three-vertex set counts once.",
+        "hint": "Subtract the two monochromatic cases from all triangles.",
+        "solution": "Any three points on a circle form a triangle, so there are C(8,3)=56. All-red and all-blue triangles each number C(4,3)=4. Subtracting gives 56−4−4=48, with no overlap between the removed cases.",
+        "trap": "Both colors allows either two red and one blue or one red and two blue."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "Seven different students include A and B. How many unordered three-person groups contain A but not B?",
+        "hint": "Include the required person and exclude the forbidden person first.",
+        "bigHint": "Choose the other two members from the remaining five.",
+        "solution": "A is already included and B is excluded, leaving 5 eligible people for 2 seats. There are C(5,2)=10 groups. Members are not ordered, so do not multiply by 3!.",
+        "trap": "Including the required A introduces no extra choice factor."
+      },
+      {
+        "level": 1,
+        "q": "Six distinct toppings include cheese and olives. Choose three toppings, with cheese and olives either both included or both excluded. How many choices are possible?",
+        "hint": "Split into the two disjoint cases.",
+        "bigHint": "Both included gives C(4,1); both excluded gives C(4,3).",
+        "solution": "If both cheese and olives are included, choose 1 of the other 4 toppings: 4 choices. If both are excluded, choose 3 of the other 4: 4 choices. The disjoint cases total 8.",
+        "trap": "Do not count choices containing just one of cheese and olives."
+      },
+      {
+        "level": 1,
+        "q": "Six different students are available. Choose an unordered pair to paint and, from the remaining students, an unordered pair to clean. The two jobs are different, and no student does both. How many assignments are possible?",
+        "hint": "Choose the two teams in job order.",
+        "bigHint": "Choose the painters from 6, then cleaners from 4.",
+        "solution": "There are C(6,2)=15 painting pairs. Each leaves C(4,2)=6 cleaning pairs, giving 15×6=90 assignments.",
+        "trap": "Exchanging the job teams changes the assignment; do not divide by 2."
+      },
+      {
+        "level": 2,
+        "q": "There are 4 distinct red cards and 5 distinct blue cards. Choose an unordered set of four cards with exactly two of each color, then mark one of the two selected blue cards. How many different results (selected set and marked card) are possible?",
+        "hint": "Choose the cards, then mark a selected blue card.",
+        "bigHint": "C(4,2)×C(5,2)×2.",
+        "solution": "Choose red cards in C(4,2)=6 ways and blue cards in C(5,2)=10 ways. Each selected set has 2 blue cards that can be marked. Total: 6×10×2=120 results.",
+        "trap": "Different marks give different results, but the other cards are unordered."
+      },
+      {
+        "level": 2,
+        "q": "Nine different students include siblings A and B. Choose an unordered committee of four containing exactly one of A and B, then designate one of its other three members as chair. How many committees with chairs are possible?",
+        "hint": "Choose the sibling, then the other members and chair.",
+        "bigHint": "2×C(7,3)×3.",
+        "solution": "There are 2 choices for the one included sibling. Choose the other 3 members from 7 people in 35 ways. The chair is one of those 3 nonsiblings. Total: 2×35×3=210.",
+        "trap": "The selected sibling cannot be chair."
+      },
+      {
+        "level": 2,
+        "q": "Draw every diagonal of a convex hexagon. No three diagonals cross at the same point strictly inside it. How many different intersection points of diagonals lie strictly inside the hexagon?",
+        "hint": "Identify the four endpoints belonging to a crossing pair.",
+        "bigHint": "Any four vertices, in their boundary order, form one quadrilateral whose two diagonals cross inside.",
+        "solution": "Each interior crossing uses four different vertices. Conversely, each choice of four of the six vertices gives one crossing: the intersection of that quadrilateral’s diagonals. Because no three diagonals are concurrent inside, different four-vertex choices give different intersection points. There are C(6,4)=15 points.",
+        "trap": "Polygon vertices are not interior crossings. Counting diagonal pairs without checking their order includes pairs that do not cross."
+      },
+      {
+        "level": 3,
+        "q": "Ten distinct points lie on a circle, five red and five blue. Choose an unordered set of four vertices with exactly two of each color, form their convex quadrilateral, and distinguish one selected red vertex. How many results are possible?",
+        "hint": "Any four points on a circle determine a convex quadrilateral.",
+        "bigHint": "Choose 2 red and 2 blue vertices, then distinguish one red vertex.",
+        "solution": "Choose red vertices in C(5,2)=10 ways and blue vertices in 10 ways. Each set determines one convex quadrilateral; no vertex ordering is needed. Either red vertex can be distinguished, giving 10×10×2=200.",
+        "trap": "The cyclic order is already determined, not an extra choice."
+      },
+      {
+        "level": 3,
+        "q": "Choose an unordered team of four from 5 girls and 4 boys, all different students. It must contain at least two girls. Designate one selected girl as captain. How many teams with captains are possible?",
+        "hint": "Split by 2,3,4 girls; the captain-choice count differs in each case.",
+        "bigHint": "C(5,2)C(4,2)×2+C(5,3)C(4,1)×3+C(5,4)×4.",
+        "solution": "Two girls and two boys give 10×6×2=120. Three girls and one boy give 10×4×3=120. Four girls give 5×4=20. The disjoint cases total 260 teams with captains.",
+        "trap": "You cannot multiply every selected team by the same captain count."
+      },
+      {
+        "level": 3,
+        "q": "A school has 4 pairs of siblings, all 8 students different. Choose an unordered committee of 3 students. How many committees contain no complete sibling pair?",
+        "hint": "Choose represented families first.",
+        "bigHint": "Choose 3 of the 4 families, then one sibling from each.",
+        "solution": "With no complete pair, the three members must come from three different families. Choose those families in C(4,3)=4 ways and choose one of two siblings from each in 2³=8 ways. The count is 4×8=32.",
+        "trap": "Choosing families first avoids counting the same committee in several member orders."
+      }
+    ]
+  },
+  "5.4": {
+    "goal": "Divide possibilities into disjoint, exhaustive cases, count each case, and add the results.",
+    "examples": [
+      {
+        "q": "How many ordered triples of positive integers (a,b,c) satisfy a+b+c=10 and a<b?",
+        "hint": "Fix c; once a+b is known, count the allowed smaller values of a.",
+        "solution": "For fixed c, write a+b=s, with s from 2 through 9. Since a<b, a ranges over positive integers strictly below s/2. The counts are 0,1,1,2,2,3,3,4, totaling 16. Each pair determines c uniquely.",
+        "trap": "Equality a=b is forbidden, so simply halving all triples does not work."
+      },
+      {
+        "q": "How many ways can exactly 11 cents be paid using 1-cent, 2-cent, and 5-cent coins? Any nonnegative number of each denomination is available; only the counts of each denomination matter, not coin order.",
+        "hint": "Split by using 0,1,2 five-cent coins.",
+        "solution": "With no five-cent coins, the number of two-cent coins ranges from 0 to 5: 6 ways. With one five-cent coin, 6 cents remain: 4 ways. With two, 1 cent remains: 1 way. Pennies fill the remainder uniquely. Total: 11.",
+        "trap": "Changing the order of coins does not create a new payment."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "How many unordered pairs of different integers from 1 through 9 have an even sum greater than 10?",
+        "hint": "List pairs by the smaller number, or list same-parity pairs with sufficiently large sums.",
+        "bigHint": "The odd pairs are (3,9), (5,7), (5,9), and (7,9).",
+        "solution": "An even sum requires matching parity. The valid odd pairs are (3,9), (5,7), (5,9), (7,9): 4. The valid even pairs are (4,8), (6,8): 2. Total: 6. Pairs summing to exactly 10 are excluded.",
+        "trap": "The sum must exceed 10, not equal it."
+      },
+      {
+        "level": 1,
+        "q": "A standard six-sided die, with faces labeled 1 through 6, is rolled twice. How many ordered outcomes (first result, second result) have product 12 or sum 8, including outcomes meeting both conditions?",
+        "hint": "List both cases and check their overlap.",
+        "bigHint": "There are 4 product-12 outcomes and 5 sum-8 outcomes, with 2 in both.",
+        "solution": "Product 12 gives (2,6),(3,4),(4,3),(6,2): 4 outcomes. Sum 8 gives (2,6),(3,5),(4,4),(5,3),(6,2): 5. Two occur in both lists, so the total is 4+5−2=7.",
+        "trap": "For an or condition, overlapping cases cannot simply be added."
+      },
+      {
+        "level": 1,
+        "q": "Choose an unordered pair of different integers from {1,2,3,4,5,6}. How many pairs have an odd sum and have the larger number divisible by the smaller?",
+        "hint": "An odd sum requires one odd number and one even number.",
+        "bigHint": "First handle pairs containing 1; then test odd smaller numbers 3 and 5.",
+        "solution": "Pairs containing 1 work with even partners 2,4,6: three pairs. If the smaller number is even and the larger odd, divisibility is impossible because every multiple of an even number is even. For odd smaller numbers above 1, only 3 has an even multiple at most 6, giving (3,6). The total is 4 pairs.",
+        "trap": "Divisibility is about the larger number being an integer multiple of the smaller; merely being opposite parities is insufficient."
+      },
+      {
+        "level": 2,
+        "q": "How many ordered triples of nonnegative integers (a,b,c) satisfy a+2×b+3×c=8? Zero values are allowed.",
+        "hint": "Split by c=0,1,2, then count b.",
+        "bigHint": "For c=0,1,2, there are respectively 5,3,2 choices for b.",
+        "solution": "Only c=0,1,2 are possible. The remaining equations are a+2×b=8,5,2. Thus b ranges from 0 to 4, 0 to 2, or 0 to 1, giving 5,3,2 choices; each fixes a. Total: 10 triples.",
+        "trap": "Do not apply ordinary stars and bars directly to an equation with unequal coefficients."
+      },
+      {
+        "level": 2,
+        "q": "How many grid paths from (0,0) to (3,3), using only unit steps east or north, pass through exactly one of the two points (1,1) and (2,2)? Different step sequences count as different paths.",
+        "hint": "Count paths through each point, then account for paths through both.",
+        "bigHint": "Each point lies on 12 paths; both lie on 8.",
+        "solution": "Paths through (1,1) number C(2,1)×C(4,2)=12; through (2,2) also 12. Through both, each of three segments uses one east and one north step, giving 2³=8. Exactly one point gives 12+12−2×8=8 paths.",
+        "trap": "For exactly one, subtract the intersection twice."
+      },
+      {
+        "level": 2,
+        "q": "How many ordered triples of positive integers (a,b,c) satisfy a+b+c=9 and have exactly two equal entries?",
+        "hint": "Split by the repeated value, then choose the position of the different value.",
+        "bigHint": "Write the entries as r,r,9−2×r, with r≥1 and 9−2×r≥1. Exclude r=3.",
+        "solution": "The repeated value r can be 1,2,3,4. At r=3 all three entries equal 3, which is forbidden. The other 3 repeated values each permit 3 positions for the different entry. Thus 3×3=9 triples.",
+        "trap": "All-equal triples have more than exactly two equal entries."
+      },
+      {
+        "level": 3,
+        "q": "How many three-digit integers with distinct digits from 0,1,2,3,4,5 have digit sum 6? Use decimal notation: digits are integers from 0 through 9, restricted further if stated, and the first digit is nonzero.",
+        "hint": "List the three-digit sets, then exclude leading-zero orders.",
+        "bigHint": "The possible sets are {0,1,5}, {0,2,4}, and {1,2,3}.",
+        "solution": "The only three-element digit sets summing to 6 are {0,1,5}, {0,2,4}, and {1,2,3}. Each set containing zero gives 3!−2!=4 three-digit numbers. The other gives 6. Total: 14.",
+        "trap": "Equal digit sums do not imply equal counts of valid orders."
+      },
+      {
+        "level": 3,
+        "q": "A staircase has 8 steps. Each move climbs 1 or 2 steps. How many move sequences use an even number of 2-step moves?",
+        "hint": "Split by using 0,2,4 two-step moves.",
+        "bigHint": "These cases have 8,6,4 total moves, respectively.",
+        "solution": "The even counts of two-step moves are 0,2,4. No two-step moves gives 1 sequence. Two two-step and four one-step moves give C(6,2)=15 sequences. Four two-step moves give 1. Total: 1+15+1=17.",
+        "trap": "Positions correspond to moves, not staircase steps."
+      },
+      {
+        "level": 3,
+        "q": "A 2-by-3 rectangular array of six unit squares is colored using red and blue. How many colorings have exactly three red squares, with no two red squares sharing an edge? Rows and columns have fixed positions; rotations and reflections count as different.",
+        "hint": "Split by the number of red squares in the top row.",
+        "bigHint": "A row of three can contain at most two reds; two reds force positions 1 and 3.",
+        "solution": "Three reds must split between the two rows as 2+1 or 1+2. In the row containing two reds, they must occupy columns 1 and 3. In the other row, its single red must occupy column 2 to avoid vertical adjacency. Thus there is 1 coloring for each row split, or 2 total.",
+        "trap": "Diagonal contact is allowed; only a shared edge is forbidden."
+      }
+    ]
+  },
+  "5.5": {
+    "goal": "For conditions such as at least one or not all, subtract an easier complementary set from the total.",
+    "examples": [
+      {
+        "q": "How many four-digit integers with distinct digits contain 0? Use decimal notation: digits are integers from 0 through 9, restricted further if stated, and the first digit is nonzero.",
+        "hint": "Both the total and complement must use distinct digits and a nonzero first digit.",
+        "solution": "All four-digit integers with distinct digits number 9×9×8×7=4536. Those without zero use four distinct digits from 1 through 9, giving 9×8×7×6=3024. The answer is 4536−3024=1512.",
+        "trap": "Do not subtract a complement that allows repeated digits."
+      },
+      {
+        "q": "How many length-6 strings using only A, B, and C contain all three letters at least once? Repetition is allowed, and different letter orders count as different strings.",
+        "hint": "Subtract strings missing a letter, then restore those subtracted twice.",
+        "solution": "There are 3⁶=729 total strings. For each of 3 missing letters, 2⁶ strings remain, so subtract 192. Each constant string lies in two missing-letter sets and must be added back once; there are 3. Total: 729−192+3=540.",
+        "trap": "Containing every letter is different from merely containing A."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "How many three-digit integers do not have all digits equal? Use decimal notation: digits are integers from 0 through 9, restricted further if stated, and the first digit is nonzero.",
+        "hint": "Identify the complement of not all equal.",
+        "bigHint": "There are 900 three-digit integers and 9 with all digits equal.",
+        "solution": "There are 999−100+1=900 three-digit integers. All-equal digits give 111,222,...,999: 9 integers; 000 is not three-digit. The answer is 900−9=891.",
+        "trap": "Not all equal permits exactly two equal digits."
+      },
+      {
+        "level": 1,
+        "q": "Eight different people include A and B. How many unordered four-person committees contain at least one of A and B? Committees containing both are allowed.",
+        "hint": "The complement contains neither A nor B.",
+        "bigHint": "C(8,4)−C(6,4).",
+        "solution": "All committees number C(8,4)=70. Committees containing neither A nor B choose 4 of the other 6 people: 15. The answer is 70−15=55, including committees with both A and B.",
+        "trap": "At least one allows both."
+      },
+      {
+        "level": 1,
+        "q": "Five different children each choose exactly one of two activities, chess or drawing. An assignment is allowed only if both activities are chosen by at least one child. How many assignments are allowed?",
+        "hint": "Remove the two assignments that use just one activity.",
+        "bigHint": "There are 2⁵ total assignments.",
+        "solution": "Each of five children has 2 choices, giving 32 assignments. Exclude the all-chess and all-drawing assignments, leaving 30.",
+        "trap": "Children are distinct; assignments with different participating children count separately."
+      },
+      {
+        "level": 2,
+        "q": "How many length-5 strings using only digits {0,1,2} contain at least one 0 and at least one 1? Repetition and initial zeros are allowed; different orders count as different strings.",
+        "hint": "Subtract strings missing 0 or missing 1, then restore strings missing both.",
+        "bigHint": "3⁵−2×2⁵+1.",
+        "solution": "There are 243 total strings. Those missing 0 number 32, as do those missing 1. The all-2 string is subtracted twice, so add it back once. The answer is 243−32−32+1=180.",
+        "trap": "Both at-least-one conditions must hold."
+      },
+      {
+        "level": 2,
+        "q": "A box holds 4 distinct red balls and 5 distinct blue balls. One red ball is labeled R. How many unordered selections of 4 balls contain R and at least one blue ball?",
+        "hint": "Fix R, then subtract all-red selections from all selections containing R.",
+        "bigHint": "Choose 3 of the other 8 balls, then subtract the one selection of all 3 remaining red balls.",
+        "solution": "With R fixed, the other 3 balls can be chosen in C(8,3)=56 ways. Exactly one selection has no blue ball: all 3 remaining reds. Thus 56−1=55 selections satisfy the conditions.",
+        "trap": "The initial total must already include the required R."
+      },
+      {
+        "level": 2,
+        "q": "A length-4 string uses only A, B, and C. Repetition is allowed. How many strings contain both A and B and have different first and last letters?",
+        "hint": "First count strings with different endpoints, then exclude missing letters.",
+        "bigHint": "Total 3×2×3²=54. Missing A or missing B each gives 2×1×2²=8.",
+        "solution": "Different endpoints give 3 choices for the first, 2 for the last, and 3 for each middle position: 54. Strings missing A have 2×1×2²=8 possibilities, as do those missing B. A string missing both would be CCCC, which violates the endpoint rule, so the overlap is empty. Thus 54−8−8=38.",
+        "trap": "Keep the endpoint restriction when counting both the total and the unwanted sets."
+      },
+      {
+        "level": 3,
+        "q": "How many four-digit even integers with no repeated digits contain at least one of 0 or 2? Use decimal notation: digits are integers from 0 through 9, restricted further if stated, and the first digit is nonzero.",
+        "hint": "Handle the first-digit restriction in both the total and complement.",
+        "bigHint": "Ending in 0 gives 9×8×7; ending in 2,4,6,8 gives 4×8×8×7.",
+        "solution": "Ending in 0 gives 504 integers; a nonzero even ending gives 1792, totaling 2296. Without 0 or 2, the last digit is 4,6,8, and the preceding positions have 7,6,5 choices. This complement has 630 integers. The answer is 2296−630=1666.",
+        "trap": "The complement must still be even and have distinct digits."
+      },
+      {
+        "level": 3,
+        "q": "Choose an unordered committee of 4 from 6 girls and 5 boys, all different students. A specified girl is named G, and a specified boy is named B. How many committees contain at least one girl and at least one boy but do not contain both G and B?",
+        "hint": "Count mixed committees, then subtract those containing both specified students.",
+        "bigHint": "Mixed: C(11,4)−C(6,4)−C(5,4). Forbidden: C(9,2).",
+        "solution": "Mixed committees number 330−15−5=310. Committees containing G and B are automatically mixed; choose their other 2 members from 9 in 36 ways. The answer is 310−36=274.",
+        "trap": "The forbidden committees already contain both genders."
+      },
+      {
+        "level": 3,
+        "q": "Choose an unordered set of 3 numbers from {1,2,3,4,5,6,7,8}. How many selections contain at least one pair of consecutive integers?",
+        "hint": "Count the complement with gaps of at least two.",
+        "bigHint": "For nonconsecutive a<b<c, map the selection to a<b−1<c−2 in {1,2,3,4,5,6}.",
+        "solution": "There are C(8,3)=56 total selections. For a nonconsecutive selection a<b<c, subtract 0,1,2 respectively to obtain a strictly increasing triple from 1 through 6. This is reversible, so the complement has C(6,3)=20 selections. The answer is 56−20=36.",
+        "trap": "A selection with two consecutive pairs must be counted once, making subtraction easier than direct pair counting."
+      }
+    ],
+    "references": [
+      {
+        "year": 2018,
+        "problem": 23,
+        "url": "https://live.poshenloh.com/past-contests/amc8/2018/problem/23",
+        "connection": "Count the complement of an adjacency condition on polygon vertices.",
+        "prerequisites": "Unordered selections; gap counting; equally likely selections."
+      }
+    ]
+  },
+  "5.6": {
+    "goal": "Use stars and bars for nonnegative integer solutions, inclusion-exclusion for overlapping sets, and symmetry when choices can be exchanged.",
+    "examples": [
+      {
+        "q": "How many ways can 9 identical tokens be distributed among three labeled boxes if each box receives at least one and the first receives at most 4?",
+        "hint": "Count all positive distributions, then subtract those exceeding the first box's limit.",
+        "solution": "All positive distributions number C(8,2)=28. For an invalid distribution, give the first box 5 tokens and each other box 1, leaving 2 tokens to distribute freely among 3 boxes in C(4,2)=6 ways. The answer is 28−6=22.",
+        "trap": "The forbidden first-box count begins at 5, not 4."
+      },
+      {
+        "q": "How many integers from 1 through 100 are divisible by 4 or 6 but not by 12?",
+        "hint": "The intersection consists exactly of the excluded multiples of 12.",
+        "solution": "There are 25 multiples of 4, 16 of 6, and 8 of 12. Each multiple of 12 is counted twice and must be excluded entirely. The answer is 25+16−2×8=25.",
+        "trap": "An or condition that excludes the intersection requires subtracting it twice from the separate counts."
+      }
+    ],
+    "practice": [
+      {
+        "level": 1,
+        "q": "How many ordered triples of nonnegative integers (x,y,z) satisfy x+y+z=7 and x is at least 2?",
+        "hint": "Reserve 2 units for x first.",
+        "bigHint": "Let u=x−2, giving u+y+z=5.",
+        "solution": "Set u=x−2≥0. The solutions correspond exactly to u+y+z=5. Arranging 5 stars and 2 bars gives C(7,2)=21 solutions.",
+        "trap": "Only x has a minimum of 2; the other variables may be zero."
+      },
+      {
+        "level": 1,
+        "q": "How many integers from 1 through 72 are divisible by 6 or 9, but not both?",
+        "hint": "Common multiples are multiples of lcm(6,9)=18.",
+        "bigHint": "12+8−2×4.",
+        "solution": "There are 12 multiples of 6 and 8 of 9. Their intersection has 4 multiples of 18. Excluding that intersection entirely gives 12+8−2×4=12.",
+        "trap": "The intersection consists of multiples of 18, not just multiples of 54."
+      },
+      {
+        "level": 1,
+        "q": "Seven identical counters are put into three labeled boxes A, B, and C. Box A must contain more counters than B and C combined. How many distributions are possible? Empty boxes are allowed.",
+        "hint": "A must contain at least 4 counters.",
+        "bigHint": "For A=4,5,6,7, count ways to divide the remainder between B and C.",
+        "solution": "Since A+B+C=7 and A>B+C, A≥4. The remaining totals for B+C are 3,2,1,0, giving 4,3,2,1 ordered pairs. The total is 10 distributions.",
+        "trap": "The boxes are labeled, so B=1,C=2 differs from B=2,C=1."
+      },
+      {
+        "level": 2,
+        "q": "How many ordered triples of nonnegative integers (x,y,z) satisfy both x+y+z=9 and x≤3?",
+        "hint": "Count all solutions, then shift x down by 4 in the forbidden set.",
+        "bigHint": "C(11,2)−C(7,2).",
+        "solution": "All nonnegative solutions number C(11,2)=55. For x≥4, set u=x−4 to obtain u+y+z=5, with C(7,2)=21 solutions. Thus 55−21=34 satisfy the bound.",
+        "trap": "x=3 is allowed; the subtracted cases begin at 4."
+      },
+      {
+        "level": 2,
+        "q": "How many distributions of 8 identical candies to three labeled children give the first child an even number and each other child at least one?",
+        "hint": "Split by the first child's even amount, then count positive allocations to the others.",
+        "bigHint": "The first child may receive 0,2,4,6 candies.",
+        "solution": "For first-child amounts 0,2,4,6, the other children share 8,6,4,2 candies, with each receiving at least 1. These give 7,5,3,1 ordered allocations. Total: 16.",
+        "trap": "The first child cannot take 8, since both others must receive candy."
+      },
+      {
+        "level": 2,
+        "q": "How many ordered triples of nonnegative integers (x,y,z) satisfy x+y+z=8 and have exactly one zero entry?",
+        "hint": "Choose the zero entry, then keep the other two positive.",
+        "bigHint": "Each zero position leaves 7 positive ordered pairs summing to 8.",
+        "solution": "There are 3 choices for the sole zero entry. The other two entries are positive and sum to 8, giving (1,7) through (7,1): 7 choices. Thus 3×7=21.",
+        "trap": "If a second entry is zero, the condition fails; do not use nonnegative counting for the remaining pair."
+      },
+      {
+        "level": 3,
+        "q": "How many ordered triples of nonnegative integers (x,y,z) satisfy x+y+z=10, x≤4, and y≤4?",
+        "hint": "The two sets exceeding the bounds overlap, so use inclusion-exclusion.",
+        "bigHint": "C(12,2)−2×C(7,2)+1.",
+        "solution": "There are C(12,2)=66 total solutions. Each of x≥5 and y≥5 shifts to a nonnegative sum of 5, giving 21 solutions. Their intersection contains only (5,5,0), which must be restored. The answer is 66−42+1=25.",
+        "trap": "Both variables can exceed their bounds at once."
+      },
+      {
+        "level": 3,
+        "q": "How many distributions of 10 identical tokens to four labeled boxes give each box at least one and the first two boxes equal numbers of tokens?",
+        "hint": "Let the first two boxes each have k tokens, then count positive allocations to the last two.",
+        "bigHint": "k ranges from 1 to 4; the last two boxes total 10−2×k.",
+        "solution": "Let each of the first two boxes have k≥1 tokens. The others need at least 1 each, so k≤4. For k=1,2,3,4, the remaining totals are 8,6,4,2, giving 7,5,3,1 allocations. Total: 16. The boxes are labeled, so do not divide by 2.",
+        "trap": "Equal amounts in the first two boxes do not make the boxes unlabeled."
+      },
+      {
+        "level": 3,
+        "q": "Twelve identical tokens are distributed among four labeled boxes A, B, C, and D. Each box receives at least one token, and A and B each receive at most 4. How many distributions are possible?",
+        "hint": "Remove one required token from every box, then use inclusion-exclusion on the two caps.",
+        "bigHint": "After shifting, the sum is 8, and either forbidden first-box amount starts at 4.",
+        "solution": "Set a=A−1, b=B−1, c=C−1, d=D−1. The variables are nonnegative and sum to 8, with a,b≤3. All distributions number C(11,3)=165. Each bad set a≥4 or b≥4 has C(7,3)=35 distributions after reserving 4. Their intersection has only (4,4,0,0). Restore that one: 165−35−35+1=96.",
+        "trap": "Shift both the total and the upper bounds; A≤4 becomes a≤3."
+      }
+    ],
+    "references": [
+      {
+        "year": 2018,
+        "problem": 23,
+        "url": "https://live.poshenloh.com/past-contests/amc8/2018/problem/23",
+        "connection": "Encode unchosen vertices in positive gaps and correct for the choice of starting vertex.",
+        "prerequisites": "Positive integer distributions; circular overcounting."
+      }
+    ]
+  }
+}
